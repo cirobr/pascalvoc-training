@@ -12,9 +12,9 @@ cd(@__DIR__)
 # envpath     = "../"
 # cudadevice  = 1
 # epochs      = 100
-# train_batch = 4
-# accum_steps = 4
-# valid_batch = train_batch * accum_steps
+train_batch = 1
+accum_steps = 16
+valid_batch = 6 #train_batch * accum_steps
 # debugflag   = true
 
 
@@ -170,9 +170,9 @@ N = size(df, 1)
 train_idx, val_idx = MLUtils.splitobs(1:N, at=0.7, shuffle=true)
 dftrain = df[train_idx, :]
 dfvalid = df[val_idx, :]
-# dftrain = first(dftrain, 100)
-# dfvalid = first(dfvalid, 50)
-# @warn "train/valid split: $(size(dftrain,1)) train, $(size(dfvalid,1)) valid"
+dftrain = first(dftrain, 100)
+dfvalid = first(dfvalid, 50)
+@warn "train/valid split: $(size(dftrain,1)) train, $(size(dfvalid,1)) valid"
 Ntrain = size(dftrain, 1)
 Nvalid = size(dfvalid, 1)
 @info "data frames OK"
@@ -228,29 +228,29 @@ end
 means = means_acc ./ n_acc
 stds  = sqrt.(max.(sumsq_acc ./ n_acc .- means.^2, 0))
 
-# means = means |> x->trunc.(x,digits=4) .|> Float32
-# stds  = stds  |> x->trunc.(x,digits=4) .|> Float32
-means = imagenet_means
-stds  = imagenet_stds
+means = means |> x->trunc.(x,digits=4) .|> Float32
+stds  = stds  |> x->trunc.(x,digits=4) .|> Float32
+# means = imagenet_means
+# stds  = imagenet_stds
 @info "normalization means: $means"
 @info "normalization stds:  $stds"
 @info "normalization statistics OK"
 
 
 ### (optional) re-sampling training set for regularization
-image_classes = [rarest_class(expanduser(p)) for p in dftrain.y]
-image_classes = Vector{Int}(undef, Ntrain)
-@showprogress desc="rarest classes" color=:white Threads.@threads for i in 1:Ntrain
-      image_classes[i] = rarest_class(expanduser(dftrain.y[i]))
-end
+# image_classes = [rarest_class(expanduser(p)) for p in dftrain.y]
+# image_classes = Vector{Int}(undef, Ntrain)
+# @showprogress desc="rarest classes" color=:white Threads.@threads for i in 1:Ntrain
+#       image_classes[i] = rarest_class(expanduser(dftrain.y[i]))
+# end
 
 # dfview, _ = oversample(dftrain, image_classes; fraction=0.4, shuffle=true)
-dfview, _ = undersample(dftrain, image_classes; shuffle=true)
-dfbal = getobs(dfview)
-@info "Original size: $(nrow(dftrain)), balanced size: $(nrow(dfbal))"
-dftrain = dfbal
-dfbal = nothing
-@info "re-sampling OK"
+# dfview, _ = undersample(dftrain, image_classes; shuffle=true)
+# dfbal = getobs(dfview)
+# @info "Original size: $(nrow(dftrain)), balanced size: $(nrow(dfbal))"
+# dftrain = dfbal
+# dfbal = nothing
+# @info "re-sampling OK"
 
 Ntrain = size(dftrain, 1)
 Nvalid = size(dfvalid, 1)
@@ -461,6 +461,8 @@ logger = TBLogger(expanduser(tblogsfolder))
 
 # warmup training
 @info "warmup training..."
+LibCUDA.cleangpu()
+
 loader = first(train_loader, 1) .|> dev
 Flux.freeze!(optimizerState)
 Flux.trainmode!(model)
@@ -495,8 +497,8 @@ reset!(logger)
 validlosses = []
 # for epoch in 1:epochs
 for (eta, epoch) in zip(scheduler, 1:epochs)
-      LibCUDA.garbage_collection()
-      # LibCUDA.cleangpu()
+      # LibCUDA.garbage_collection()
+      LibCUDA.cleangpu()
       # if epoch == 21   Flux.thaw!(optimizerState)   end
 
       @printf "*** Epoch %d/%d ***\n" epoch epochs
