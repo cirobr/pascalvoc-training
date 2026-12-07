@@ -6,18 +6,19 @@ Template for executing multiple scripts in series.
 """
 
 ### arguments
-# envpath       = "../"
-# cudadevice    = 1
-# epochs        = 50
-# train_batch   = 4
-# accum_steps   = 4
-# valid_batch   = train_batch * accum_steps
-# debugflag     = false
+envpath       = "../"
+cudadevice    = 0
+epochs        = 150
+train_batch   = 2
+accum_steps   = 8
+valid_batch   = train_batch * accum_steps
+debugflag     = true
 
 
 ### projects
 scripts = [
-    # "deeplab_ce_aug.jl",
+    "deeplabv3.jl",
+    "unet5.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 
@@ -28,5 +29,5 @@ tblogs = @. "tblogs/" * scriptfolders * "/"
 @info "Batch started"
 @. rm(models, force=true, recursive=true)
 @. rm(tblogs, force=true, recursive=true)
-# @. include(scripts)
+@. include(scripts)
 @info "Batch completed!"
