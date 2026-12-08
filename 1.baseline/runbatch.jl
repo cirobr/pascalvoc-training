@@ -8,7 +8,7 @@ Template for executing multiple scripts in series.
 ### arguments
 envpath       = "../"
 cudadevice    = 0
-epochs        = 150
+epochs        = 100
 # train_batch   = 2
 # accum_steps   = 8
 # valid_batch   = train_batch * accum_steps
