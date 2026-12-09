@@ -274,7 +274,7 @@ const cs_lock = ReentrantLock()
 end
 cs = cs[1:C_out]
 @assert length(cs) == C_out || error("classes are not matching")
-# cs = cs[2:C_out]   # background class 0 removed
+cs = cs[2:C_out]   # background class 0 removed
 @info "class frequencies: $cs"
 
 
@@ -386,11 +386,10 @@ loss = testfn(model, X, y)   # arguments (model, X, y) - follows Flux.train! >= 
 # loss functions
 lossfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
                         logits=true,
-                        include_background=true,
+                        include_background=false,
                         exclude_voids=true,
                         # weights=train_weights,
                         reduction=:sum,
-                        device=dev,
 )
 
 function trainfn(model, X, y)
@@ -405,10 +404,9 @@ end
 
 validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
                         logits=true,
-                        include_background=true,
+                        include_background=false,
                         exclude_voids=true,
                         reduction=:mean,
-                        device=dev,
 )
 @info "loss functions OK"
 
@@ -443,14 +441,12 @@ scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
 
 
 # one-number metrics
-acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean,
-                              device=dev)
+acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true)
+f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
+iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
+mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
 validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
-                              weights=train_weights, reduction=:mean,
-                              device=dev)
+                              weights=train_weights, reduction=:mean)
 metrics = [
       acc_score,
       f1_score,
@@ -460,7 +456,7 @@ metrics = [
 ]
 
 # per-class metrics
-per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, device=dev)
+per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true)
 @info "metrics OK"
 
 

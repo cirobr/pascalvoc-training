@@ -18,7 +18,7 @@ debugflag     = false
 ### projects
 scripts = [
     # "deeplabv3.jl", # without class 0
-    "deeplabv3_0.jl", # with class 0
+    "deeplabv3_upd.jl", # updated losses
     # "unet5.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]

@@ -15,7 +15,7 @@ epochs      = 1 #100
 train_batch = 2
 accum_steps = 8
 valid_batch = train_batch * accum_steps
-debugflag   = false
+debugflag   = true
 
 
 ### libs
