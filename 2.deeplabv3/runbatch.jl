@@ -20,7 +20,8 @@ scripts = [
     # "focal.jl",   # bl pretrained
     # "tversky.jl", # bl pretrained
     # "dfl.jl",     # bl pretrained, focal=1.0, dice=1.0
-    "wtversky.jl",  # bl pretrained, weighted
+    # "wtversky.jl",# bl pretrained, weighted
+    "celoss_2.jl", # bl pretrained
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 
