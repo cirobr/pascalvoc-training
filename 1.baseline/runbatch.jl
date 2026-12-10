@@ -17,8 +17,7 @@ debugflag     = false
 
 ### projects
 scripts = [
-    # "deeplabv3.jl", # without class 0
-    # "deeplabv3_upd.jl", # updated losses, sum reduction
+    # "deeplabv3_s.jl", # updated losses, sum reduction
     # "deeplabv3_m.jl", # updated losses, mean reduction
     # "unet5.jl",
 ]
@@ -31,5 +30,5 @@ tblogs = @. "tblogs/" * scriptfolders * "/"
 @info "Batch started"
 @. rm(models, force=true, recursive=true)
 @. rm(tblogs, force=true, recursive=true)
-@. include(scripts)
+# @. include(scripts)
 @info "Batch completed!"
