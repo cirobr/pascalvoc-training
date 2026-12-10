@@ -1,6 +1,6 @@
 """
 Author: cirobr@GitHub
-Date: 06-Dec-2026
+Date: 10-Dec-2026
 
 Template for training vision models.
 """
@@ -9,11 +9,11 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-envpath     = "./"
+envpath     = "../"
 cudadevice  = 1
-epochs      = 150
-train_batch = 4
-accum_steps = 4
+epochs      = 100
+train_batch = 2
+accum_steps = 8
 valid_batch = train_batch * accum_steps
 debugflag   = true
 
@@ -141,7 +141,7 @@ geometric_trainpipe =
                       scale = (0.4, 1.0),
                       ratio = (0.8, 1.2))
 
-geometric_validpipe = CenterResizeCrop(framesize)
+geometric_validpipe = CenterCrop(framesize)
 @info "environment OK"
 
 
@@ -362,7 +362,7 @@ modelcpu = DeepLabV3(C_in, C_out;
     use_aux=true,
     aspp_rates=(6,12,18),
 )
-# fpfn = "models/ce-r50/bestmodel.jld2"
+# fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
 # LibFluxML.loadModelState!(fpfn, modelcpu)
 # @info "model loaded from $fpfn"
 model = modelcpu |> MP |> dev
@@ -384,16 +384,12 @@ loss = testfn(model, X, y)   # arguments (model, X, y) - follows Flux.train! >= 
 
 
 # loss functions
-lossfn(yhat, y) = LibFluxML.dfl(yhat, y;
+lossfn(yhat, y) = LibFluxML.dice_loss(yhat, y;
                         logits=true,
                         include_background=false,
                         exclude_voids=true,
-                        weights=train_weights,
-                        gamma=2,
-                        focal_weight=2.0,
-                        dice_weight=1.0,
                         reduction=:sum,
-                        device=dev,
+                        # weights=train_weights,
 )
 
 function trainfn(model, X, y)
@@ -411,7 +407,6 @@ validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
                         include_background=false,
                         exclude_voids=true,
                         reduction=:mean,
-                        device=dev,
 )
 @info "loss functions OK"
 
@@ -446,14 +441,12 @@ scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
 
 
 # one-number metrics
-acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true, device=dev)
-mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean,
-                              device=dev)
+acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true)
+f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
+iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
+mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
 validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
-                              weights=train_weights, reduction=:mean,
-                              device=dev)
+                              weights=train_weights, reduction=:mean)
 metrics = [
       acc_score,
       f1_score,
@@ -463,7 +456,7 @@ metrics = [
 ]
 
 # per-class metrics
-per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, device=dev)
+per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true)
 @info "metrics OK"
 
 
@@ -474,6 +467,8 @@ logger = TBLogger(expanduser(tblogsfolder))
 
 # warmup training
 @info "warmup training..."
+LibCUDA.cleangpu()
+
 loader = first(train_loader, 1) .|> dev
 Flux.freeze!(optimizerState)
 Flux.trainmode!(model)
@@ -503,14 +498,14 @@ stop_monitor.patience = 5
 # training loop
 LibCUDA.cleangpu()
 reset!(logger)
-Flux.freeze!(optimizerState.backbone)
+# Flux.freeze!(optimizerState.backbone)
 
 validlosses = []
 # for epoch in 1:epochs
 for (eta, epoch) in zip(scheduler, 1:epochs)
       LibCUDA.garbage_collection()
       # LibCUDA.cleangpu()
-      if epoch == 21   Flux.thaw!(optimizerState)   end
+      # if epoch == 21   Flux.thaw!(optimizerState)   end
 
       @printf "*** Epoch %d/%d ***\n" epoch epochs
       Flux.adjust!(optimizerState, eta)
