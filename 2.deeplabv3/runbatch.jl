@@ -18,6 +18,7 @@ debugflag     = false
 ### projects
 scripts = [
     "dice.jl",    # bl pretrained
+    "wdice.jl",   # bl pretrained
     "focal.jl",   # bl pretrained
     "dfl.jl",     # bl pretrained, focal=1.0, dice=1.0
     "tversky.jl", # bl pretrained
