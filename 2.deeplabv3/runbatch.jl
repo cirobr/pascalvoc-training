@@ -17,11 +17,12 @@ debugflag     = false
 
 ### projects
 scripts = [
-    # "focal.jl",   # bl pretrained
-    # "tversky.jl", # bl pretrained
-    # "dfl.jl",     # bl pretrained, focal=1.0, dice=1.0
-    # "wtversky.jl",# bl pretrained, weighted
-    "celoss_2.jl", # bl pretrained
+    "dice.jl",    # bl pretrained
+    "focal.jl",   # bl pretrained
+    "dfl.jl",     # bl pretrained, focal=1.0, dice=1.0
+    "tversky.jl", # bl pretrained
+    "gdl.jl",     # bl pretrained
+    "gdfl.jl",    # bl pretrained, gdl=1.0, focal=1.0
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 
