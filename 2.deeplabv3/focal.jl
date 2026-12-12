@@ -362,9 +362,9 @@ modelcpu = DeepLabV3(C_in, C_out;
     use_aux=true,
     aspp_rates=(6,12,18),
 )
-fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
-LibFluxML.loadModelState!(fpfn, modelcpu)
-@info "model loaded from $fpfn"
+# fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
+# LibFluxML.loadModelState!(fpfn, modelcpu)
+# @info "model loaded from $fpfn"
 model = modelcpu |> MP |> dev
 @info "model OK"
 

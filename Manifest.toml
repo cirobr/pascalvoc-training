@@ -2,7 +2,7 @@
 
 julia_version = "1.13.4"
 manifest_format = "2.1"
-project_hash = "1cfded56867dc89e11bc1f2e5835b2e3fa6635dc"
+project_hash = "c68a5acb80161539026d5303228b2a8b679bd804"
 
 [[deps.ADTypes]]
 deps = ["PrecompileTools"]
@@ -338,10 +338,10 @@ version = "0.6.8+0"
 
 [[deps.CUDA_Driver_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl", "TOML"]
-git-tree-sha1 = "19bce68e07bcd5b356b279dce0a4c65b3dbb1a5f"
+git-tree-sha1 = "65bcfd55b5a24cef1f46ebd2d94ab9d350624997"
 registries = "General"
 uuid = "4ee394cb-3365-5eb0-8335-949819d2adfc"
-version = "13.5.0+1"
+version = "13.5.0+2"
 
 [[deps.CUDA_Runtime_Discovery]]
 deps = ["Libdl"]
@@ -655,11 +655,11 @@ version = "1.11.0"
 
 [[deps.DeepLab]]
 deps = ["Flux", "Metalhead"]
-git-tree-sha1 = "32821c4819b4e5bb95f529f0c142a5459a42e771"
-repo-rev = "v2.0.0-dev"
+git-tree-sha1 = "578558980cb46dd1843889f4ddc814e1c68be043"
+repo-rev = "main"
 repo-url = "git@github.com:cirobr/DeepLab.jl.git"
 uuid = "8af1ee66-1bb0-4cc4-8b8b-98ac44bdf12f"
-version = "2.0.0-DEV"
+version = "0.0.2"
 
 [[deps.DefineSingletons]]
 git-tree-sha1 = "0fba8b706d0178b4dc7fd44a96a92382c9065c2c"
@@ -870,10 +870,10 @@ version = "0.16.16"
 
 [[deps.ForwardDiff]]
 deps = ["CommonSubexpressions", "DiffResults", "DiffRules", "LinearAlgebra", "LogExpFunctions", "NaNMath", "Preferences", "Printf", "Random", "SpecialFunctions"]
-git-tree-sha1 = "a6fec1fb7a2cebfa203852419f4f7bdd3f9a8b38"
+git-tree-sha1 = "ba05449e1d19e1ddcfcaa9aa9e2831a47e730d10"
 registries = "General"
 uuid = "f6369f11-7733-5829-9624-2563aa707210"
-version = "1.5.0"
+version = "1.5.1"
 weakdeps = ["StaticArrays"]
 
     [deps.ForwardDiff.extensions]
@@ -912,10 +912,10 @@ version = "0.2.2"
 
 [[deps.GPUCompiler]]
 deps = ["CompilerCaching", "ExprTools", "GPUToolbox", "InteractiveUtils", "LLVM", "Libdl", "Logging", "PrecompileTools", "Preferences", "REPL", "ScopedValues", "TOML", "Tracy", "UUIDs", "tree_sitter_gcn_jll", "tree_sitter_llvm_jll", "tree_sitter_ptx_jll", "tree_sitter_spirv_jll"]
-git-tree-sha1 = "c2fc5d8eaed1d8b6dcfe16273cf0c6ccd06337bf"
+git-tree-sha1 = "b2f9e1aa27f2a150705f58d30848754ca8140069"
 registries = "General"
 uuid = "61eb1bfa-7361-4325-ad38-22787b887f55"
-version = "2.27.0"
+version = "2.28.0"
 
     [deps.GPUCompiler.extensions]
     CthulhuExt = "Cthulhu"
@@ -1419,10 +1419,10 @@ version = "4.3.1"
 
 [[deps.LLVM]]
 deps = ["CEnum", "LLVMExtra_jll", "Libdl", "PrecompileTools", "Preferences", "Printf", "ScopedValues", "Unicode"]
-git-tree-sha1 = "f24ddf2a17dbc03897733b912895b9f7ab8ded1b"
+git-tree-sha1 = "106e742d093e11579e77b7d87227d41b418b8c84"
 registries = "General"
 uuid = "929cbde3-209d-540e-8aea-75f648917ca0"
-version = "10.8.3"
+version = "10.9.0"
 
     [deps.LLVM.extensions]
     BFloat16sExt = "BFloat16s"
@@ -1440,10 +1440,10 @@ version = "0.13.0+0"
 
 [[deps.LLVMExtra_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl", "TOML"]
-git-tree-sha1 = "3fb7b7a73ff49f9c3820b536949c5bdaf7b807da"
+git-tree-sha1 = "3947838924cb6298caf1998fadf052583e1cb622"
 registries = "General"
 uuid = "dad2f222-ce93-54a1-a47d-0025e8a3acab"
-version = "0.0.61+0"
+version = "0.0.62+0"
 
 [[deps.LLVMLoopInfo]]
 git-tree-sha1 = "2e5c102cfc41f48ae4740c7eca7743cc7e7b75ea"
@@ -1550,8 +1550,8 @@ version = "0.0.1-DEV"
 
 [[deps.LibFluxML]]
 deps = ["Flux", "ImageCore", "JLD2", "ProgressBars", "Statistics"]
-git-tree-sha1 = "cadcc8436673502572aaaa9c48b12df7c080f94b"
-repo-rev = "v0.0.70"
+git-tree-sha1 = "9ebb65f138d623965a170c802b2b1af499adc806"
+repo-rev = "v0.0.71"
 repo-url = "git@github.com:cirobr/LibFluxML.jl.git"
 uuid = "06a27b3f-e48e-4378-94d6-12b963ed26a7"
 version = "0.0.70"
