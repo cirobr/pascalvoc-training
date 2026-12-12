@@ -9,13 +9,13 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-envpath     = "./"
-cudadevice  = 0
-epochs      = 1 #100
+# envpath     = "../"
+# cudadevice  = 1
+# epochs      = 100
 train_batch = 2
 accum_steps = 8
 valid_batch = train_batch * accum_steps
-debugflag   = true
+# debugflag   = true
 
 
 ### libs
@@ -258,39 +258,39 @@ Nvalid = size(dfvalid, 1)
 
 
 # class frequencies are calculated over re-sampled training set
-# cs  = zeros(Int, 256) # all counters are zeroed (0:255)
-# const cs_lock = ReentrantLock()
-# @showprogress desc="class freqs" color=:white Threads.@threads for i in 1:Ntrain
-#       mask = get_mask(expanduser(dftrain.y[i]))
-#       wrapped = wrap_data(mask)
-#       wrapped = apply(CenterCrop(imagesize), wrapped)
-#       mask = unwrap_data(wrapped)
-#       counts = MLUtils.group_counts(mask)
+cs  = zeros(Int, 256) # all counters are zeroed (0:255)
+const cs_lock = ReentrantLock()
+@showprogress desc="class freqs" color=:white Threads.@threads for i in 1:Ntrain
+      mask = get_mask(expanduser(dftrain.y[i]))
+      wrapped = wrap_data(mask)
+      wrapped = apply(CenterCrop(imagesize), wrapped)
+      mask = unwrap_data(wrapped)
+      counts = MLUtils.group_counts(mask)
 
-#       # protected update of counters
-#       lock(cs_lock) do
-#             for (k,v) in counts   cs[k+1] += v   end
-#       end
-# end
-# cs = cs[1:C_out]
-# @assert length(cs) == C_out || error("classes are not matching")
-# cs = cs[2:C_out]   # background class 0 removed
-# @info "class frequencies: $cs"
+      # protected update of counters
+      lock(cs_lock) do
+            for (k,v) in counts   cs[k+1] += v   end
+      end
+end
+cs = cs[1:C_out]
+@assert length(cs) == C_out || error("classes are not matching")
+cs = cs[2:C_out]   # background class 0 removed
+@info "class frequencies: $cs"
 
 
 # loss weights are calculated over re-sampled training set
-# median_weights, inverse_weights, inverse_squared_weights, inverse_class_weights =
-#       LibFluxML.compute_class_weights(cs)
+median_weights, inverse_weights, inverse_squared_weights, inverse_class_weights =
+      LibFluxML.compute_class_weights(cs)
 # @show minimum(median_weights), maximum(median_weights)
 # @show minimum(inverse_weights), maximum(inverse_weights)
 # @show minimum(inverse_squared_weights), maximum(inverse_squared_weights)
 # @show minimum(inverse_class_weights), maximum(inverse_class_weights)
 
-# train_weights = median_weights |> MP |> dev
-# @info "min weights: $(minimum(cpu(train_weights))), max weights: $(maximum(cpu(train_weights)))"
+train_weights = median_weights |> MP |> dev
+@info "min weights: $(minimum(cpu(train_weights))), max weights: $(maximum(cpu(train_weights)))"
 
-# ys = nothing
-# @info "loss weights OK"
+ys = nothing
+@info "loss weights OK"
 
 
 # data loading
@@ -362,7 +362,7 @@ modelcpu = DeepLabV3(C_in, C_out;
     use_aux=true,
     aspp_rates=(6,12,18),
 )
-# fpfn = "models/ce-r50/bestmodel.jld2"
+# fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
 # LibFluxML.loadModelState!(fpfn, modelcpu)
 # @info "model loaded from $fpfn"
 model = modelcpu |> MP |> dev
@@ -384,12 +384,12 @@ loss = testfn(model, X, y)   # arguments (model, X, y) - follows Flux.train! >= 
 
 
 # loss functions
-# include("gdl.jl")
 lossfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
                         logits=true,
                         include_background=false,
                         exclude_voids=true,
-                        reduction=:sum,
+                        reduction=:mean,
+                        # weights=train_weights,
 )
 
 function trainfn(model, X, y)
@@ -413,7 +413,7 @@ validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
 
 # optimizer & scheduler
 lr  = 5e-5
-lr2 = 1e-4
+lr2 = 3e-3
 lr3 = 1e-5
 β   = (0.9, 0.999)
 λ   = 1e-4    # 5e-5 or 1e-4
@@ -430,9 +430,9 @@ opt = OptimiserChain(
 opt_mp = Flux.MixedPrecision(opt)
 optimizerState = Flux.setup(opt_mp, model)
 
-T1 = 8
-T2 = 500 - T1
-T3 = 1000 - (T1+T2)
+T1 = 10
+T2 = 200 - T1
+T3 = 500 - (T1+T2)
 raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
 cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)
 constant_part = lr3
@@ -445,15 +445,14 @@ acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true
 f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
 iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
 mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
-# validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
-#                               weights=train_weights, reduction=:mean,
-#                               device=dev)
+validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
+                              weights=train_weights, reduction=:mean)
 metrics = [
       acc_score,
       f1_score,
       iou_score,
       mean_iou,
-      # validCE,
+      validCE,
 ]
 
 # per-class metrics
@@ -506,7 +505,7 @@ validlosses = []
 for (eta, epoch) in zip(scheduler, 1:epochs)
       # LibCUDA.garbage_collection()
       LibCUDA.cleangpu()
-      if epoch == 21   Flux.thaw!(optimizerState)   end
+      if epoch == 30   Flux.thaw!(optimizerState)   end
 
       @printf "*** Epoch %d/%d ***\n" epoch epochs
       Flux.adjust!(optimizerState, eta)
