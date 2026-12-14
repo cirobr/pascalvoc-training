@@ -331,17 +331,17 @@ version = "6.6.0"
 
 [[deps.CUDA_Compiler_jll]]
 deps = ["Artifacts", "CUDA_Driver_jll", "JLLWrappers", "LazyArtifacts", "Libdl", "TOML"]
-git-tree-sha1 = "7481b62a19175f01e1c159dfed1e2dbb801acb87"
+git-tree-sha1 = "84069acf08067ea8d5d0bcec1ad76b5487075b7d"
 registries = "General"
 uuid = "d1e2174e-dfdc-576e-b43e-73b79eb1aca8"
-version = "0.6.8+0"
+version = "0.6.8+1"
 
 [[deps.CUDA_Driver_jll]]
 deps = ["Artifacts", "JLLWrappers", "Libdl", "TOML"]
-git-tree-sha1 = "65bcfd55b5a24cef1f46ebd2d94ab9d350624997"
+git-tree-sha1 = "eaec7a05856210ee723fb65e723923bb82e072e4"
 registries = "General"
 uuid = "4ee394cb-3365-5eb0-8335-949819d2adfc"
-version = "13.5.0+2"
+version = "13.5.1+0"
 
 [[deps.CUDA_Runtime_Discovery]]
 deps = ["Libdl"]
@@ -352,17 +352,17 @@ version = "2.1.2"
 
 [[deps.CUDA_Runtime_jll]]
 deps = ["Artifacts", "CUDA_Compiler_jll", "CUDA_Driver_jll", "JLLWrappers", "LazyArtifacts", "Libdl", "MSVCRuntime_jll", "TOML"]
-git-tree-sha1 = "9a8bfcae28825a13e5201956be0dea0ed5cf781d"
+git-tree-sha1 = "b6bcb6dcd837358dd951bc7fd06be08306d37ea0"
 registries = "General"
 uuid = "76a88914-d11a-5bdc-97e0-2f5a05c973a2"
-version = "0.26.1+0"
+version = "0.26.1+1"
 
 [[deps.CUDNN_jll]]
 deps = ["Artifacts", "CUDA_Runtime_jll", "JLLWrappers", "LazyArtifacts", "Libdl", "TOML"]
-git-tree-sha1 = "5dd58a1fad17b7f86d82dffc74e545087677ea8f"
+git-tree-sha1 = "d6aff2521c1bc129aaa86f394c94cff304a71679"
 registries = "General"
 uuid = "62b44479-cb7b-5706-934f-f13b2eb2e645"
-version = "9.28.0+0"
+version = "9.29.0+0"
 
 [[deps.CUPTI]]
 deps = ["CEnum", "CUDACore", "CUDA_Runtime_Discovery", "CUDA_Runtime_jll", "GPUToolbox", "LLVM", "Libdl"]
@@ -387,10 +387,10 @@ version = "1.74.15"
 
 [[deps.ChainRulesCore]]
 deps = ["LinearAlgebra"]
-git-tree-sha1 = "030ee8cc3fefa2ce97061a469bc15154c45e93a4"
+git-tree-sha1 = "cf1bca728534acd6e1231b1e5d0886d80679003b"
 registries = "General"
 uuid = "d360d2e6-b24c-11e9-a2a3-2a2ae2dbcce4"
-version = "1.26.10"
+version = "1.27.0"
 weakdeps = ["SparseArrays"]
 
     [deps.ChainRulesCore.extensions]
