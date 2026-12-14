@@ -8,7 +8,7 @@ Template for executing multiple scripts in series.
 ### arguments
 envpath       = "../"
 cudadevice    = 1
-epochs        = 100
+# epochs        = 100
 # train_batch   = 2
 # accum_steps   = 8
 # valid_batch   = train_batch * accum_steps
@@ -26,7 +26,7 @@ scripts = [
     # "gdl.jl",     # bl pretrained
     # "gdl_bg.jl"   # same as above, background included in loss
     "ce_memo.jl",
-    "gdl_bg.jl",
+    # "gdl_bg.jl",
     # "gdfl.jl",    # bl pretrained, gdl=1.0, focal=1.0 ### rerun
 ]
 scriptfolders = [s[1:end-3] for s in scripts]

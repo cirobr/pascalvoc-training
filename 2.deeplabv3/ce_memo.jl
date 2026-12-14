@@ -9,13 +9,13 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-envpath     = "../"
-cudadevice  = 1
-epochs      = 10000
+# envpath     = "../"
+# cudadevice  = 1
+epochs      = 10_000
 train_batch = 1
 accum_steps = 1
-valid_batch = train_batch * accum_steps
-debugflag   = false
+valid_batch = 1 #train_batch * accum_steps
+# debugflag   = false
 
 
 ### libs
