@@ -9,13 +9,13 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-# envpath     = "../"
-# cudadevice  = 1
+envpath     = "../"
+cudadevice  = 1
 epochs      = 10000
 train_batch = 1
 accum_steps = 1
 valid_batch = train_batch * accum_steps
-# debugflag   = true
+debugflag   = false
 
 
 ### libs
@@ -561,6 +561,22 @@ for (eta, epoch) in zip(scheduler, 1:epochs)
                   @info "Metric/Validation/IoU/$class_name" metric=loss log_step_increment=0
             end
       end
+
+      ### special eval
+      local loader = first(train_loader)
+      local X = loader[1] |> dev
+      local y = loader[2]
+
+      # take first sample only
+      y    = y[:,:,:,1]
+      yhat = model(X)[:,:,:,1]
+
+      ytgt = Flux.onecold(permutedims(y, (3,1,2)), classnrs)
+      ysoft = Flux.softmax(yhat; dims=3)
+      ypred = Flux.onecold(permutedims(ysoft, (3,1,2)), classnrs)
+
+      println(sort(unique(ypred)), sort(unique(ytgt)))
+      ### end special eval
 
       # model checkpoint & early stopping
       push!(model_monitor.validation_losses, validloss)
