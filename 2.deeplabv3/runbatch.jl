@@ -19,12 +19,14 @@ debugflag     = false
 scripts = [
     # "dice.jl",    # bl pretrained
     # "wdice.jl",   # bl pretrained
-    "ce.jl",      # not pretrained
-    "focal.jl",   # not pretrained
+    # "ce.jl",      # not pretrained
+    # "focal.jl",   # not pretrained
     # "dfl.jl",     # bl pretrained, focal=1.0, dice=1.0 ### rerun
     # "tversky.jl", # bl pretrained
     # "gdl.jl",     # bl pretrained
     # "gdl_bg.jl"   # same as above, background included in loss
+    "ce_memo.jl",
+    "gdl_bg.jl",
     # "gdfl.jl",    # bl pretrained, gdl=1.0, focal=1.0 ### rerun
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
