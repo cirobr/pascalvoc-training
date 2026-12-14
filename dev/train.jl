@@ -130,7 +130,7 @@ intensity_trainpipe =
     Maybe(AdjustSharpness(2.0), 0.3) |>
     Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
 
-    intensity_validpipe = Identity()
+intensity_validpipe = Identity()
 
 geometric_trainpipe =
     Maybe(FlipX{2}(), 0.5) |>
