@@ -10,12 +10,12 @@ cd(@__DIR__)
 
 ### arguments
 envpath     = "../"
-cudadevice  = 1
+cudadevice  = 0
 epochs      = 100
 train_batch = 2
 accum_steps = 8
 valid_batch = train_batch * accum_steps
-debugflag   = false
+debugflag   = true
 
 
 ### libs
@@ -71,7 +71,7 @@ include("../julia_libs/class_labels.jl")
 # dataset constants
 const imagesize  = (500, 500)  # original size
 const framesize  = (512, 512)
-const classnrs   = pv.class_numbers   # 0:20
+const classnrs  = pv.class_numbers   # 0:20
 const C_out      = length(classnrs)
 
 C_in = 3
@@ -122,26 +122,26 @@ end
 
 
 # images augmentation
-# intensity_trainpipe =
-#     ColorJitter(brightness=0.4, contrast=0.4, saturation=0.4, hue=0.15) |>
-#     Maybe(RandomGrayscale(0.1)) |>
-#     Maybe(Posterize(6), 0.1) |>
-#     Maybe(Solarize(0.5), 0.1) |>
-#     Maybe(AdjustSharpness(2.0), 0.3) |>
-#     Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
+intensity_trainpipe =
+    ColorJitter(brightness=0.4, contrast=0.4, saturation=0.4, hue=0.15) |>
+    Maybe(RandomGrayscale(0.1)) |>
+    Maybe(Posterize(6), 0.1) |>
+    Maybe(Solarize(0.5), 0.1) |>
+    Maybe(AdjustSharpness(2.0), 0.3) |>
+    Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
 
-#     intensity_validpipe = Identity()
+    intensity_validpipe = Identity()
 
-# geometric_trainpipe =
-#     Maybe(FlipX{2}(), 0.5) |>
-#     Maybe(Rotate(15), 0.5) |>
-#     Maybe(WarpAffine(0.1), 0.4) |>
-#     Maybe(RandomPerspective(0.2), 0.5) |>
-#     RandomResizedCrop(framesize;
-#                       scale = (0.4, 1.0),
-#                       ratio = (0.8, 1.2))
+geometric_trainpipe =
+    Maybe(FlipX{2}(), 0.5) |>
+    Maybe(Rotate(15), 0.5) |>
+    Maybe(WarpAffine(0.1), 0.4) |>
+    Maybe(RandomPerspective(0.2), 0.5) |>
+    RandomResizedCrop(framesize;
+                      scale = (0.4, 1.0),
+                      ratio = (0.8, 1.2))
 
-# geometric_validpipe = CenterCrop(framesize)
+geometric_validpipe = CenterCrop(framesize)
 @info "environment OK"
 
 
@@ -296,8 +296,8 @@ Nvalid = size(dfvalid, 1)
 # data loading
 struct PascalVocDataset
     df::DataFrame
-#     intensity_tfm
-#     geometric_tfm
+    intensity_tfm
+    geometric_tfm
 end
 
 Flux.numobs(d::PascalVocDataset) = nrow(d.df)
@@ -308,10 +308,10 @@ function Flux.getobs(d::PascalVocDataset, i::Int)
       img  = get_image(expanduser(row.X); colorflag=colorflag)
       mask = get_mask(expanduser(row.y))
     
-      # img, mask = apply_data_augmentation(img, mask;
-      #                   intensity_tfm = d.intensity_tfm,
-      #                   geometric_tfm = d.geometric_tfm,
-      # )
+      img, mask = apply_data_augmentation(img, mask;
+                        intensity_tfm = d.intensity_tfm,
+                        geometric_tfm = d.geometric_tfm,
+      )
 
       X = convert_image_to_tensor(img) |>
             x -> normalize_tensor(x; means=means, stds=stds) |> MP
@@ -326,13 +326,13 @@ function Flux.getobs(d::PascalVocDataset, idx::AbstractVector{<:Integer})
 end
 
 train_dataset = PascalVocDataset(dftrain,
-                              # intensity_trainpipe,
-                              # geometric_trainpipe,
+                              intensity_trainpipe,
+                              geometric_trainpipe,
 )
 
 valid_dataset = PascalVocDataset(dfvalid,
-                              # intensity_validpipe,
-                              # geometric_validpipe,
+                              intensity_validpipe,
+                              geometric_validpipe,
 )
 
 # data loaders
