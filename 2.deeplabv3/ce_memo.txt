@@ -1,0 +1,8476 @@
+cap = v"7.5.0"
+
+*** Epoch 1/10000 ***
+Learning rate: 5.000e-05 
+
+Training loss: 4.4914 
+
+Validation loss: 0.9946 
+Avg validation loss: 0.9946 
+   acc_score: 0.9566 
+   f1_score: 0.0003 
+   iou_score: 0.0001 
+   mean_iou: 0.0054 
+   validCE: 0.3026 
+
+Per-class IoU:
+   IoU Class 0: 0.0620 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0060 
+   IoU Class 5: 0.0003 
+   IoU Class 6: 0.0009 
+   IoU Class 7: 0.0020 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0081 
+   IoU Class 12: 0.0090 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0149 
+   IoU Class 16: 0.0005 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0056 
+   IoU Class 19: 0.0035 
+   IoU Class 20: 0.0000 
+
+[0, 1, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 17, 19, 20][0, 5, 15, 18]
+*** Epoch 2/10000 ***
+Learning rate: 5.625e-05 
+
+Training loss: 4.0059 
+
+Validation loss: 0.9930 
+Avg validation loss: 0.9938 
+   acc_score: 0.9566 
+   f1_score: 0.0000 
+   iou_score: 0.0000 
+   mean_iou: 0.0070 
+   validCE: 0.2827 
+
+Per-class IoU:
+   IoU Class 0: 0.0864 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0070 
+   IoU Class 5: 0.0002 
+   IoU Class 6: 0.0012 
+   IoU Class 7: 0.0016 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0003 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0112 
+   IoU Class 12: 0.0092 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0213 
+   IoU Class 16: 0.0004 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0048 
+   IoU Class 19: 0.0038 
+   IoU Class 20: 0.0000 
+
+[0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 19, 20][0, 4]
+*** Epoch 3/10000 ***
+Learning rate: 6.250e-05 
+
+Training loss: 3.6149 
+
+Validation loss: 0.9906 
+Avg validation loss: 0.9927 
+   acc_score: 0.9568 
+   f1_score: 0.0077 
+   iou_score: 0.0039 
+   mean_iou: 0.0094 
+   validCE: 0.2611 
+
+Per-class IoU:
+   IoU Class 0: 0.1174 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0087 
+   IoU Class 5: 0.0003 
+   IoU Class 6: 0.0012 
+   IoU Class 7: 0.0025 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0002 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0142 
+   IoU Class 12: 0.0114 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0319 
+   IoU Class 16: 0.0005 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0052 
+   IoU Class 19: 0.0036 
+   IoU Class 20: 0.0000 
+
+[0, 1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 17, 19, 20][0, 19]
+*** Epoch 4/10000 ***
+Learning rate: 6.875e-05 
+
+Training loss: 3.2060 
+
+Validation loss: 0.9877 
+Avg validation loss: 0.9904 
+   acc_score: 0.9572 
+   f1_score: 0.0267 
+   iou_score: 0.0137 
+   mean_iou: 0.0123 
+   validCE: 0.2470 
+
+Per-class IoU:
+   IoU Class 0: 0.1548 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0108 
+   IoU Class 5: 0.0003 
+   IoU Class 6: 0.0010 
+   IoU Class 7: 0.0026 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0003 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0184 
+   IoU Class 12: 0.0170 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0433 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0048 
+   IoU Class 19: 0.0039 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16, 17, 19, 20][0, 4]
+*** Epoch 5/10000 ***
+Learning rate: 7.500e-05 
+
+Training loss: 2.8812 
+
+Validation loss: 0.9856 
+Avg validation loss: 0.9880 
+   acc_score: 0.9579 
+   f1_score: 0.0560 
+   iou_score: 0.0292 
+   mean_iou: 0.0144 
+   validCE: 0.2280 
+
+Per-class IoU:
+   IoU Class 0: 0.1906 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0099 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0008 
+   IoU Class 7: 0.0026 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0211 
+   IoU Class 12: 0.0205 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0452 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0049 
+   IoU Class 19: 0.0045 
+   IoU Class 20: 0.0000 
+
+[0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20][0, 4]
+*** Epoch 6/10000 ***
+Learning rate: 8.125e-05 
+
+Training loss: 2.7378 
+
+Validation loss: 0.9836 
+Avg validation loss: 0.9857 
+   acc_score: 0.9582 
+   f1_score: 0.0675 
+   iou_score: 0.0367 
+   mean_iou: 0.0164 
+   validCE: 0.2142 
+
+Per-class IoU:
+   IoU Class 0: 0.2164 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0102 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0010 
+   IoU Class 7: 0.0016 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0269 
+   IoU Class 12: 0.0223 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0545 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0051 
+   IoU Class 19: 0.0047 
+   IoU Class 20: 0.0000 
+
+[0, 1, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 18, 19, 20][0, 11, 15]
+*** Epoch 7/10000 ***
+Learning rate: 8.750e-05 
+
+Training loss: 2.4333 
+
+Validation loss: 0.9801 
+Avg validation loss: 0.9831 
+   acc_score: 0.9598 
+   f1_score: 0.1325 
+   iou_score: 0.0740 
+   mean_iou: 0.0199 
+   validCE: 0.1960 
+
+Per-class IoU:
+   IoU Class 0: 0.2554 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0126 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0013 
+   IoU Class 7: 0.0022 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0318 
+   IoU Class 12: 0.0255 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0764 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0058 
+   IoU Class 19: 0.0056 
+   IoU Class 20: 0.0000 
+
+[0, 1, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15, 16, 17, 19, 20][0, 9, 15, 16]
+*** Epoch 8/10000 ***
+Learning rate: 9.375e-05 
+
+Training loss: 2.2158 
+
+Validation loss: 0.9763 
+Avg validation loss: 0.9800 
+   acc_score: 0.9620 
+   f1_score: 0.2178 
+   iou_score: 0.1261 
+   mean_iou: 0.0237 
+   validCE: 0.1795 
+
+Per-class IoU:
+   IoU Class 0: 0.3014 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0146 
+   IoU Class 5: 0.0005 
+   IoU Class 6: 0.0013 
+   IoU Class 7: 0.0024 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0356 
+   IoU Class 12: 0.0338 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.0931 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0075 
+   IoU Class 19: 0.0068 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 8, 9, 11, 12, 13, 15, 18, 19, 20][0, 12, 18]
+*** Epoch 9/10000 ***
+Learning rate: 1.000e-04 
+
+Training loss: 2.1182 
+
+Validation loss: 0.9737 
+Avg validation loss: 0.9767 
+   acc_score: 0.9635 
+   f1_score: 0.2640 
+   iou_score: 0.1603 
+   mean_iou: 0.0263 
+   validCE: 0.1652 
+
+Per-class IoU:
+   IoU Class 0: 0.3324 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0143 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0012 
+   IoU Class 7: 0.0024 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0005 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0359 
+   IoU Class 12: 0.0332 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1157 
+   IoU Class 16: 0.0006 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0090 
+   IoU Class 19: 0.0074 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 9, 11, 12, 13, 15, 19, 20][0, 9, 15, 16]
+*** Epoch 10/10000 ***
+Learning rate: 1.000e-04 
+
+Training loss: 1.8849 
+
+Validation loss: 0.9713 
+Avg validation loss: 0.9737 
+   acc_score: 0.9656 
+   f1_score: 0.3305 
+   iou_score: 0.2077 
+   mean_iou: 0.0287 
+   validCE: 0.1568 
+
+Per-class IoU:
+   IoU Class 0: 0.3550 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0151 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0011 
+   IoU Class 7: 0.0031 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0005 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0415 
+   IoU Class 12: 0.0342 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1329 
+   IoU Class 16: 0.0007 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0108 
+   IoU Class 19: 0.0082 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 9, 11, 12, 13, 15, 18, 19, 20][0, 4]
+*** Epoch 11/10000 ***
+Learning rate: 1.000e-04 
+
+Training loss: 1.7847 
+
+Validation loss: 0.9686 
+Avg validation loss: 0.9712 
+   acc_score: 0.9689 
+   f1_score: 0.4261 
+   iou_score: 0.2824 
+   mean_iou: 0.0314 
+   validCE: 0.1425 
+
+Per-class IoU:
+   IoU Class 0: 0.3936 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0132 
+   IoU Class 5: 0.0002 
+   IoU Class 6: 0.0016 
+   IoU Class 7: 0.0029 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0005 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0478 
+   IoU Class 12: 0.0358 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1412 
+   IoU Class 16: 0.0007 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0131 
+   IoU Class 19: 0.0087 
+   IoU Class 20: 0.0000 
+
+[0, 1, 4, 5, 6, 10, 11, 12, 15, 18, 19, 20][0, 5, 15, 18]
+*** Epoch 12/10000 ***
+Learning rate: 9.999e-05 
+
+Training loss: 1.5930 
+
+Validation loss: 0.9657 
+Avg validation loss: 0.9685 
+   acc_score: 0.9720 
+   f1_score: 0.5067 
+   iou_score: 0.3537 
+   mean_iou: 0.0343 
+   validCE: 0.1326 
+
+Per-class IoU:
+   IoU Class 0: 0.4341 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0169 
+   IoU Class 5: 0.0002 
+   IoU Class 6: 0.0022 
+   IoU Class 7: 0.0032 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0526 
+   IoU Class 12: 0.0383 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1467 
+   IoU Class 16: 0.0008 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0147 
+   IoU Class 19: 0.0093 
+   IoU Class 20: 0.0000 
+
+[0, 1, 4, 5, 6, 7, 9, 11, 12, 13, 15, 18, 19, 20][0, 6, 7]
+*** Epoch 13/10000 ***
+Learning rate: 9.999e-05 
+
+Training loss: 1.5524 
+
+Validation loss: 0.9638 
+Avg validation loss: 0.9660 
+   acc_score: 0.9727 
+   f1_score: 0.5235 
+   iou_score: 0.3700 
+   mean_iou: 0.0362 
+   validCE: 0.1248 
+
+Per-class IoU:
+   IoU Class 0: 0.4515 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0225 
+   IoU Class 5: 0.0001 
+   IoU Class 6: 0.0017 
+   IoU Class 7: 0.0029 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0518 
+   IoU Class 12: 0.0380 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1608 
+   IoU Class 16: 0.0009 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0198 
+   IoU Class 19: 0.0103 
+   IoU Class 20: 0.0000 
+
+[0, 5, 6, 7, 11, 12, 15, 18, 19, 20][0, 5, 15, 18]
+*** Epoch 14/10000 ***
+Learning rate: 9.998e-05 
+
+Training loss: 1.3718 
+
+Validation loss: 0.9608 
+Avg validation loss: 0.9634 
+   acc_score: 0.9748 
+   f1_score: 0.5716 
+   iou_score: 0.4183 
+   mean_iou: 0.0392 
+   validCE: 0.1167 
+
+Per-class IoU:
+   IoU Class 0: 0.4764 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0242 
+   IoU Class 5: 0.0005 
+   IoU Class 6: 0.0016 
+   IoU Class 7: 0.0030 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0006 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0624 
+   IoU Class 12: 0.0455 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1694 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0247 
+   IoU Class 19: 0.0148 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 10, 11, 12, 13, 15, 18, 19, 20][0, 4]
+*** Epoch 15/10000 ***
+Learning rate: 9.997e-05 
+
+Training loss: 1.3332 
+
+Validation loss: 0.9589 
+Avg validation loss: 0.9611 
+   acc_score: 0.9767 
+   f1_score: 0.6152 
+   iou_score: 0.4621 
+   mean_iou: 0.0411 
+   validCE: 0.1099 
+
+Per-class IoU:
+   IoU Class 0: 0.4968 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0218 
+   IoU Class 5: 0.0002 
+   IoU Class 6: 0.0015 
+   IoU Class 7: 0.0046 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0005 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0571 
+   IoU Class 12: 0.0500 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1880 
+   IoU Class 16: 0.0014 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0286 
+   IoU Class 19: 0.0125 
+   IoU Class 20: 0.0000 
+
+[0, 1, 4, 5, 6, 7, 9, 11, 12, 15, 18, 19, 20][0, 6, 7]
+*** Epoch 16/10000 ***
+Learning rate: 9.996e-05 
+
+Training loss: 1.2577 
+
+Validation loss: 0.9578 
+Avg validation loss: 0.9591 
+   acc_score: 0.9782 
+   f1_score: 0.6475 
+   iou_score: 0.4979 
+   mean_iou: 0.0422 
+   validCE: 0.1062 
+
+Per-class IoU:
+   IoU Class 0: 0.5144 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0278 
+   IoU Class 5: 0.0003 
+   IoU Class 6: 0.0026 
+   IoU Class 7: 0.0054 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0004 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0553 
+   IoU Class 12: 0.0450 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1874 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0300 
+   IoU Class 19: 0.0168 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 11, 12, 13, 15, 18, 20][0, 4]
+*** Epoch 17/10000 ***
+Learning rate: 9.994e-05 
+
+Training loss: 1.0457 
+
+Validation loss: 0.9548 
+Avg validation loss: 0.9572 
+   acc_score: 0.9805 
+   f1_score: 0.6912 
+   iou_score: 0.5509 
+   mean_iou: 0.0452 
+   validCE: 0.0972 
+
+Per-class IoU:
+   IoU Class 0: 0.5597 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0243 
+   IoU Class 5: 0.0009 
+   IoU Class 6: 0.0024 
+   IoU Class 7: 0.0061 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0009 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0608 
+   IoU Class 12: 0.0473 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1933 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0355 
+   IoU Class 19: 0.0177 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 11, 12, 15, 18, 19, 20][0, 6, 7]
+*** Epoch 18/10000 ***
+Learning rate: 9.993e-05 
+
+Training loss: 1.0380 
+
+Validation loss: 0.9549 
+Avg validation loss: 0.9558 
+   acc_score: 0.9807 
+   f1_score: 0.6963 
+   iou_score: 0.5566 
+   mean_iou: 0.0451 
+   validCE: 0.0956 
+
+Per-class IoU:
+   IoU Class 0: 0.5576 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0262 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0024 
+   IoU Class 7: 0.0046 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0007 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0549 
+   IoU Class 12: 0.0466 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1962 
+   IoU Class 16: 0.0011 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0399 
+   IoU Class 19: 0.0164 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 8, 11, 12, 15, 18][0, 12]
+*** Epoch 19/10000 ***
+Learning rate: 9.991e-05 
+
+Training loss: 1.0401 
+
+Validation loss: 0.9541 
+Avg validation loss: 0.9546 
+   acc_score: 0.9810 
+   f1_score: 0.7036 
+   iou_score: 0.5631 
+   mean_iou: 0.0459 
+   validCE: 0.0930 
+
+Per-class IoU:
+   IoU Class 0: 0.5635 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0270 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0025 
+   IoU Class 7: 0.0046 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0006 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0639 
+   IoU Class 12: 0.0473 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.1975 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0423 
+   IoU Class 19: 0.0129 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 11, 12, 13, 15, 18][0, 4]
+*** Epoch 20/10000 ***
+Learning rate: 9.989e-05 
+
+Training loss: 0.9852 
+
+Validation loss: 0.9531 
+Avg validation loss: 0.9540 
+   acc_score: 0.9813 
+   f1_score: 0.7073 
+   iou_score: 0.5712 
+   mean_iou: 0.0469 
+   validCE: 0.0915 
+
+Per-class IoU:
+   IoU Class 0: 0.5661 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0292 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0026 
+   IoU Class 7: 0.0058 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0005 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.0662 
+   IoU Class 12: 0.0463 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2123 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0414 
+   IoU Class 19: 0.0126 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 12, 15, 18, 19, 20][0, 19]
+*** Epoch 21/10000 ***
+Learning rate: 9.987e-05 
+
+Training loss: 0.9444 
+
+Validation loss: 0.9467 
+Avg validation loss: 0.9513 
+   acc_score: 0.9824 
+   f1_score: 0.7314 
+   iou_score: 0.5973 
+   mean_iou: 0.0533 
+   validCE: 0.0843 
+
+Per-class IoU:
+   IoU Class 0: 0.5663 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0442 
+   IoU Class 5: 0.0004 
+   IoU Class 6: 0.0021 
+   IoU Class 7: 0.0048 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0006 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1007 
+   IoU Class 12: 0.0709 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2367 
+   IoU Class 16: 0.0016 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0610 
+   IoU Class 19: 0.0297 
+   IoU Class 20: 0.0000 
+
+[0, 4, 9, 11, 12, 15, 18][0, 4]
+*** Epoch 22/10000 ***
+Learning rate: 9.985e-05 
+
+Training loss: 0.9129 
+
+Validation loss: 0.9408 
+Avg validation loss: 0.9469 
+   acc_score: 0.9860 
+   f1_score: 0.7894 
+   iou_score: 0.6760 
+   mean_iou: 0.0592 
+   validCE: 0.0728 
+
+Per-class IoU:
+   IoU Class 0: 0.6217 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0520 
+   IoU Class 5: 0.0003 
+   IoU Class 6: 0.0032 
+   IoU Class 7: 0.0066 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0010 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1068 
+   IoU Class 12: 0.0814 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2687 
+   IoU Class 16: 0.0009 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0666 
+   IoU Class 19: 0.0345 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 11, 12, 15, 18, 19][0, 6, 7]
+*** Epoch 23/10000 ***
+Learning rate: 9.982e-05 
+
+Training loss: 0.7219 
+
+Validation loss: 0.9393 
+Avg validation loss: 0.9423 
+   acc_score: 0.9867 
+   f1_score: 0.8018 
+   iou_score: 0.6946 
+   mean_iou: 0.0607 
+   validCE: 0.0680 
+
+Per-class IoU:
+   IoU Class 0: 0.6417 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0511 
+   IoU Class 5: 0.0011 
+   IoU Class 6: 0.0044 
+   IoU Class 7: 0.0077 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0010 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1127 
+   IoU Class 12: 0.0842 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2668 
+   IoU Class 16: 0.0012 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0720 
+   IoU Class 19: 0.0311 
+   IoU Class 20: 0.0000 
+
+[0, 4, 5, 6, 7, 11, 12, 15, 16, 18, 19][0, 6, 7]
+*** Epoch 24/10000 ***
+Learning rate: 9.979e-05 
+
+Training loss: 0.6292 
+
+Validation loss: 0.9373 
+Avg validation loss: 0.9391 
+   acc_score: 0.9875 
+   f1_score: 0.8160 
+   iou_score: 0.7145 
+   mean_iou: 0.0627 
+   validCE: 0.0636 
+
+Per-class IoU:
+   IoU Class 0: 0.6561 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0725 
+   IoU Class 5: 0.0013 
+   IoU Class 6: 0.0044 
+   IoU Class 7: 0.0138 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0011 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1056 
+   IoU Class 12: 0.0904 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2601 
+   IoU Class 16: 0.0016 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0805 
+   IoU Class 19: 0.0286 
+   IoU Class 20: 0.0000 
+
+[0, 4, 11, 12, 15, 18, 19][0, 4]
+*** Epoch 25/10000 ***
+Learning rate: 9.977e-05 
+
+Training loss: 0.5770 
+
+Validation loss: 0.9354 
+Avg validation loss: 0.9373 
+   acc_score: 0.9883 
+   f1_score: 0.8287 
+   iou_score: 0.7311 
+   mean_iou: 0.0646 
+   validCE: 0.0604 
+
+Per-class IoU:
+   IoU Class 0: 0.6587 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0881 
+   IoU Class 5: 0.0018 
+   IoU Class 6: 0.0048 
+   IoU Class 7: 0.0150 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1162 
+   IoU Class 12: 0.0911 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2600 
+   IoU Class 16: 0.0024 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0828 
+   IoU Class 19: 0.0346 
+   IoU Class 20: 0.0000 
+
+[0, 4, 11, 15, 18][0, 4]
+*** Epoch 26/10000 ***
+Learning rate: 9.974e-05 
+
+Training loss: 0.5625 
+
+Validation loss: 0.9325 
+Avg validation loss: 0.9351 
+   acc_score: 0.9893 
+   f1_score: 0.8391 
+   iou_score: 0.7526 
+   mean_iou: 0.0675 
+   validCE: 0.0571 
+
+Per-class IoU:
+   IoU Class 0: 0.6794 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0892 
+   IoU Class 5: 0.0016 
+   IoU Class 6: 0.0033 
+   IoU Class 7: 0.0203 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0018 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1310 
+   IoU Class 12: 0.0967 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2696 
+   IoU Class 16: 0.0024 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0801 
+   IoU Class 19: 0.0425 
+   IoU Class 20: 0.0000 
+
+[0, 4, 11, 15, 18][0, 4]
+*** Epoch 27/10000 ***
+Learning rate: 9.970e-05 
+
+Training loss: 0.4330 
+
+Validation loss: 0.9305 
+Avg validation loss: 0.9328 
+   acc_score: 0.9902 
+   f1_score: 0.8500 
+   iou_score: 0.7755 
+   mean_iou: 0.0695 
+   validCE: 0.0550 
+
+Per-class IoU:
+   IoU Class 0: 0.7051 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0969 
+   IoU Class 5: 0.0015 
+   IoU Class 6: 0.0089 
+   IoU Class 7: 0.0306 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0013 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1267 
+   IoU Class 12: 0.0964 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2737 
+   IoU Class 16: 0.0027 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0712 
+   IoU Class 19: 0.0442 
+   IoU Class 20: 0.0000 
+
+[0, 4, 11, 12, 15, 18, 19][0, 12, 18]
+*** Epoch 28/10000 ***
+Learning rate: 9.967e-05 
+
+Training loss: 0.4890 
+
+Validation loss: 0.9292 
+Avg validation loss: 0.9307 
+   acc_score: 0.9902 
+   f1_score: 0.8551 
+   iou_score: 0.7780 
+   mean_iou: 0.0708 
+   validCE: 0.0525 
+
+Per-class IoU:
+   IoU Class 0: 0.7093 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0974 
+   IoU Class 5: 0.0041 
+   IoU Class 6: 0.0050 
+   IoU Class 7: 0.0296 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1358 
+   IoU Class 12: 0.1030 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2797 
+   IoU Class 16: 0.0045 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0773 
+   IoU Class 19: 0.0397 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 29/10000 ***
+Learning rate: 9.963e-05 
+
+Training loss: 0.3546 
+
+Validation loss: 0.9275 
+Avg validation loss: 0.9291 
+   acc_score: 0.9913 
+   f1_score: 0.8682 
+   iou_score: 0.7981 
+   mean_iou: 0.0725 
+   validCE: 0.0485 
+
+Per-class IoU:
+   IoU Class 0: 0.7215 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1067 
+   IoU Class 5: 0.0066 
+   IoU Class 6: 0.0051 
+   IoU Class 7: 0.0279 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1370 
+   IoU Class 12: 0.1009 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2826 
+   IoU Class 16: 0.0061 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0865 
+   IoU Class 19: 0.0405 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 12, 15, 18, 19][0, 19]
+*** Epoch 30/10000 ***
+Learning rate: 9.960e-05 
+
+Training loss: 0.4234 
+
+Validation loss: 0.9285 
+Avg validation loss: 0.9284 
+   acc_score: 0.9909 
+   f1_score: 0.8671 
+   iou_score: 0.7916 
+   mean_iou: 0.0715 
+   validCE: 0.0496 
+
+Per-class IoU:
+   IoU Class 0: 0.7140 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1110 
+   IoU Class 5: 0.0030 
+   IoU Class 6: 0.0063 
+   IoU Class 7: 0.0221 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1310 
+   IoU Class 12: 0.1070 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2775 
+   IoU Class 16: 0.0058 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0868 
+   IoU Class 19: 0.0357 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 31/10000 ***
+Learning rate: 9.956e-05 
+
+Training loss: 0.4073 
+
+Validation loss: 0.9283 
+Avg validation loss: 0.9281 
+   acc_score: 0.9913 
+   f1_score: 0.8715 
+   iou_score: 0.8025 
+   mean_iou: 0.0717 
+   validCE: 0.0489 
+
+Per-class IoU:
+   IoU Class 0: 0.7183 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.0995 
+   IoU Class 5: 0.0016 
+   IoU Class 6: 0.0046 
+   IoU Class 7: 0.0363 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1341 
+   IoU Class 12: 0.1019 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2826 
+   IoU Class 16: 0.0026 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0861 
+   IoU Class 19: 0.0365 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 32/10000 ***
+Learning rate: 9.952e-05 
+
+Training loss: 0.3360 
+
+Validation loss: 0.9259 
+Avg validation loss: 0.9276 
+   acc_score: 0.9915 
+   f1_score: 0.8717 
+   iou_score: 0.8071 
+   mean_iou: 0.0741 
+   validCE: 0.0479 
+
+Per-class IoU:
+   IoU Class 0: 0.7178 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1084 
+   IoU Class 5: 0.0028 
+   IoU Class 6: 0.0092 
+   IoU Class 7: 0.0426 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1338 
+   IoU Class 12: 0.1081 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2902 
+   IoU Class 16: 0.0061 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0826 
+   IoU Class 19: 0.0513 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 11, 12, 15, 18, 19][0, 6, 7]
+*** Epoch 33/10000 ***
+Learning rate: 9.947e-05 
+
+Training loss: 0.3673 
+
+Validation loss: 0.9227 
+Avg validation loss: 0.9256 
+   acc_score: 0.9923 
+   f1_score: 0.8817 
+   iou_score: 0.8254 
+   mean_iou: 0.0773 
+   validCE: 0.0443 
+
+Per-class IoU:
+   IoU Class 0: 0.7368 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1152 
+   IoU Class 5: 0.0057 
+   IoU Class 6: 0.0111 
+   IoU Class 7: 0.0466 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0023 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1421 
+   IoU Class 12: 0.1156 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2996 
+   IoU Class 16: 0.0085 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0825 
+   IoU Class 19: 0.0581 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 19][0, 12]
+*** Epoch 34/10000 ***
+Learning rate: 9.943e-05 
+
+Training loss: 0.2801 
+
+Validation loss: 0.9229 
+Avg validation loss: 0.9238 
+   acc_score: 0.9928 
+   f1_score: 0.8897 
+   iou_score: 0.8311 
+   mean_iou: 0.0771 
+   validCE: 0.0441 
+
+Per-class IoU:
+   IoU Class 0: 0.7288 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1129 
+   IoU Class 5: 0.0049 
+   IoU Class 6: 0.0103 
+   IoU Class 7: 0.0456 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0017 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1447 
+   IoU Class 12: 0.1141 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2943 
+   IoU Class 16: 0.0095 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0943 
+   IoU Class 19: 0.0583 
+   IoU Class 20: 0.0000 
+
+[0, 7, 11, 12, 15, 18][0, 12, 18]
+*** Epoch 35/10000 ***
+Learning rate: 9.938e-05 
+
+Training loss: 0.2831 
+
+Validation loss: 0.9228 
+Avg validation loss: 0.9228 
+   acc_score: 0.9932 
+   f1_score: 0.8986 
+   iou_score: 0.8407 
+   mean_iou: 0.0772 
+   validCE: 0.0424 
+
+Per-class IoU:
+   IoU Class 0: 0.7334 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1199 
+   IoU Class 5: 0.0013 
+   IoU Class 6: 0.0094 
+   IoU Class 7: 0.0477 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0016 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1384 
+   IoU Class 12: 0.1099 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2906 
+   IoU Class 16: 0.0060 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0973 
+   IoU Class 19: 0.0654 
+   IoU Class 20: 0.0000 
+
+[0, 4, 7, 12, 15, 18, 20][0, 6, 7]
+*** Epoch 36/10000 ***
+Learning rate: 9.933e-05 
+
+Training loss: 0.3151 
+
+Validation loss: 0.9193 
+Avg validation loss: 0.9217 
+   acc_score: 0.9939 
+   f1_score: 0.9059 
+   iou_score: 0.8578 
+   mean_iou: 0.0807 
+   validCE: 0.0389 
+
+Per-class IoU:
+   IoU Class 0: 0.7565 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1264 
+   IoU Class 5: 0.0013 
+   IoU Class 6: 0.0108 
+   IoU Class 7: 0.0505 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1465 
+   IoU Class 12: 0.1189 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3106 
+   IoU Class 16: 0.0041 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0977 
+   IoU Class 19: 0.0705 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 15, 18][0, 4]
+*** Epoch 37/10000 ***
+Learning rate: 9.928e-05 
+
+Training loss: 0.2191 
+
+Validation loss: 0.9224 
+Avg validation loss: 0.9215 
+   acc_score: 0.9925 
+   f1_score: 0.8846 
+   iou_score: 0.8316 
+   mean_iou: 0.0776 
+   validCE: 0.0436 
+
+Per-class IoU:
+   IoU Class 0: 0.7442 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1202 
+   IoU Class 5: 0.0009 
+   IoU Class 6: 0.0155 
+   IoU Class 7: 0.0481 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0016 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1434 
+   IoU Class 12: 0.1032 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2968 
+   IoU Class 16: 0.0018 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0795 
+   IoU Class 19: 0.0733 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 19][0, 11, 15]
+*** Epoch 38/10000 ***
+Learning rate: 9.923e-05 
+
+Training loss: 0.1824 
+
+Validation loss: 0.9202 
+Avg validation loss: 0.9206 
+   acc_score: 0.9933 
+   f1_score: 0.8954 
+   iou_score: 0.8473 
+   mean_iou: 0.0798 
+   validCE: 0.0397 
+
+Per-class IoU:
+   IoU Class 0: 0.7559 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1237 
+   IoU Class 5: 0.0030 
+   IoU Class 6: 0.0100 
+   IoU Class 7: 0.0496 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1519 
+   IoU Class 12: 0.1021 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3077 
+   IoU Class 16: 0.0044 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0959 
+   IoU Class 19: 0.0710 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18, 19][0, 5, 15, 18]
+*** Epoch 39/10000 ***
+Learning rate: 9.918e-05 
+
+Training loss: 0.1998 
+
+Validation loss: 0.9192 
+Avg validation loss: 0.9206 
+   acc_score: 0.9934 
+   f1_score: 0.8962 
+   iou_score: 0.8515 
+   mean_iou: 0.0808 
+   validCE: 0.0396 
+
+Per-class IoU:
+   IoU Class 0: 0.7613 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1245 
+   IoU Class 5: 0.0027 
+   IoU Class 6: 0.0100 
+   IoU Class 7: 0.0506 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0016 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1569 
+   IoU Class 12: 0.1040 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3100 
+   IoU Class 16: 0.0061 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0942 
+   IoU Class 19: 0.0746 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18, 19][0, 12]
+*** Epoch 40/10000 ***
+Learning rate: 9.912e-05 
+
+Training loss: 0.2101 
+
+Validation loss: 0.9194 
+Avg validation loss: 0.9196 
+   acc_score: 0.9931 
+   f1_score: 0.8943 
+   iou_score: 0.8480 
+   mean_iou: 0.0806 
+   validCE: 0.0400 
+
+Per-class IoU:
+   IoU Class 0: 0.7669 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1273 
+   IoU Class 5: 0.0011 
+   IoU Class 6: 0.0106 
+   IoU Class 7: 0.0500 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0013 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1554 
+   IoU Class 12: 0.1059 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3051 
+   IoU Class 16: 0.0052 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0903 
+   IoU Class 19: 0.0730 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15][0, 11, 15]
+*** Epoch 41/10000 ***
+Learning rate: 9.906e-05 
+
+Training loss: 0.1786 
+
+Validation loss: 0.9193 
+Avg validation loss: 0.9193 
+   acc_score: 0.9933 
+   f1_score: 0.8976 
+   iou_score: 0.8469 
+   mean_iou: 0.0807 
+   validCE: 0.0382 
+
+Per-class IoU:
+   IoU Class 0: 0.7678 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1255 
+   IoU Class 5: 0.0019 
+   IoU Class 6: 0.0174 
+   IoU Class 7: 0.0516 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1545 
+   IoU Class 12: 0.1143 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.2987 
+   IoU Class 16: 0.0028 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0914 
+   IoU Class 19: 0.0668 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 42/10000 ***
+Learning rate: 9.900e-05 
+
+Training loss: 0.1979 
+
+Validation loss: 0.9193 
+Avg validation loss: 0.9193 
+   acc_score: 0.9936 
+   f1_score: 0.8993 
+   iou_score: 0.8516 
+   mean_iou: 0.0807 
+   validCE: 0.0386 
+
+Per-class IoU:
+   IoU Class 0: 0.7626 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1290 
+   IoU Class 5: 0.0034 
+   IoU Class 6: 0.0122 
+   IoU Class 7: 0.0502 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0015 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1555 
+   IoU Class 12: 0.1079 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3034 
+   IoU Class 16: 0.0034 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0964 
+   IoU Class 19: 0.0687 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 43/10000 ***
+Learning rate: 9.894e-05 
+
+Training loss: 0.2518 
+
+Validation loss: 0.9177 
+Avg validation loss: 0.9188 
+   acc_score: 0.9938 
+   f1_score: 0.9035 
+   iou_score: 0.8563 
+   mean_iou: 0.0823 
+   validCE: 0.0377 
+
+Per-class IoU:
+   IoU Class 0: 0.7716 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1313 
+   IoU Class 5: 0.0007 
+   IoU Class 6: 0.0140 
+   IoU Class 7: 0.0512 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0014 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1621 
+   IoU Class 12: 0.1128 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3123 
+   IoU Class 16: 0.0036 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0972 
+   IoU Class 19: 0.0702 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 44/10000 ***
+Learning rate: 9.888e-05 
+
+Training loss: 0.1722 
+
+Validation loss: 0.9193 
+Avg validation loss: 0.9188 
+   acc_score: 0.9934 
+   f1_score: 0.8986 
+   iou_score: 0.8481 
+   mean_iou: 0.0807 
+   validCE: 0.0396 
+
+Per-class IoU:
+   IoU Class 0: 0.7605 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1284 
+   IoU Class 5: 0.0006 
+   IoU Class 6: 0.0136 
+   IoU Class 7: 0.0517 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1482 
+   IoU Class 12: 0.1177 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3016 
+   IoU Class 16: 0.0029 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0956 
+   IoU Class 19: 0.0718 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 15, 18][0, 4]
+*** Epoch 45/10000 ***
+Learning rate: 9.882e-05 
+
+Training loss: 0.1389 
+
+Validation loss: 0.9193 
+Avg validation loss: 0.9188 
+   acc_score: 0.9938 
+   f1_score: 0.9058 
+   iou_score: 0.8550 
+   mean_iou: 0.0807 
+   validCE: 0.0376 
+
+Per-class IoU:
+   IoU Class 0: 0.7616 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1308 
+   IoU Class 5: 0.0014 
+   IoU Class 6: 0.0122 
+   IoU Class 7: 0.0523 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0016 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1488 
+   IoU Class 12: 0.1107 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3039 
+   IoU Class 16: 0.0024 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1028 
+   IoU Class 19: 0.0669 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 9, 15, 16]
+*** Epoch 46/10000 ***
+Learning rate: 9.875e-05 
+
+Training loss: 0.1628 
+
+Validation loss: 0.9179 
+Avg validation loss: 0.9188 
+   acc_score: 0.9941 
+   f1_score: 0.9074 
+   iou_score: 0.8612 
+   mean_iou: 0.0821 
+   validCE: 0.0368 
+
+Per-class IoU:
+   IoU Class 0: 0.7626 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1300 
+   IoU Class 5: 0.0032 
+   IoU Class 6: 0.0135 
+   IoU Class 7: 0.0535 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0009 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1558 
+   IoU Class 12: 0.1169 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3117 
+   IoU Class 16: 0.0030 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1037 
+   IoU Class 19: 0.0687 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 47/10000 ***
+Learning rate: 9.868e-05 
+
+Training loss: 0.1361 
+
+Validation loss: 0.9175 
+Avg validation loss: 0.9182 
+   acc_score: 0.9941 
+   f1_score: 0.9061 
+   iou_score: 0.8618 
+   mean_iou: 0.0825 
+   validCE: 0.0359 
+
+Per-class IoU:
+   IoU Class 0: 0.7711 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1276 
+   IoU Class 5: 0.0036 
+   IoU Class 6: 0.0135 
+   IoU Class 7: 0.0539 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0012 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1582 
+   IoU Class 12: 0.1148 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3183 
+   IoU Class 16: 0.0035 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1018 
+   IoU Class 19: 0.0657 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 11, 16, 18, 19][0, 6, 7]
+*** Epoch 48/10000 ***
+Learning rate: 9.861e-05 
+
+Training loss: 0.1435 
+
+Validation loss: 0.9180 
+Avg validation loss: 0.9178 
+   acc_score: 0.9939 
+   f1_score: 0.9039 
+   iou_score: 0.8567 
+   mean_iou: 0.0820 
+   validCE: 0.0367 
+
+Per-class IoU:
+   IoU Class 0: 0.7734 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1262 
+   IoU Class 5: 0.0036 
+   IoU Class 6: 0.0092 
+   IoU Class 7: 0.0531 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0018 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1589 
+   IoU Class 12: 0.1130 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3143 
+   IoU Class 16: 0.0031 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1019 
+   IoU Class 19: 0.0632 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 11, 18][0, 6, 7]
+*** Epoch 49/10000 ***
+Learning rate: 9.854e-05 
+
+Training loss: 0.1389 
+
+Validation loss: 0.9183 
+Avg validation loss: 0.9179 
+   acc_score: 0.9941 
+   f1_score: 0.9065 
+   iou_score: 0.8601 
+   mean_iou: 0.0817 
+   validCE: 0.0360 
+
+Per-class IoU:
+   IoU Class 0: 0.7753 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1260 
+   IoU Class 5: 0.0031 
+   IoU Class 6: 0.0092 
+   IoU Class 7: 0.0538 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1565 
+   IoU Class 12: 0.1089 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3124 
+   IoU Class 16: 0.0019 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1019 
+   IoU Class 19: 0.0640 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15, 18, 19][0, 5, 15, 18]
+*** Epoch 50/10000 ***
+Learning rate: 9.847e-05 
+
+Training loss: 0.1121 
+
+Validation loss: 0.9180 
+Avg validation loss: 0.9181 
+   acc_score: 0.9943 
+   f1_score: 0.9082 
+   iou_score: 0.8655 
+   mean_iou: 0.0820 
+   validCE: 0.0363 
+
+Per-class IoU:
+   IoU Class 0: 0.7661 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1264 
+   IoU Class 5: 0.0048 
+   IoU Class 6: 0.0078 
+   IoU Class 7: 0.0531 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0018 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1552 
+   IoU Class 12: 0.1071 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3195 
+   IoU Class 16: 0.0029 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1054 
+   IoU Class 19: 0.0715 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 11, 18, 19][0, 6, 7]
+*** Epoch 51/10000 ***
+Learning rate: 9.839e-05 
+
+Training loss: 0.1267 
+
+Validation loss: 0.9178 
+Avg validation loss: 0.9181 
+   acc_score: 0.9941 
+   f1_score: 0.9065 
+   iou_score: 0.8635 
+   mean_iou: 0.0822 
+   validCE: 0.0372 
+
+Per-class IoU:
+   IoU Class 0: 0.7631 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1283 
+   IoU Class 5: 0.0045 
+   IoU Class 6: 0.0062 
+   IoU Class 7: 0.0520 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0017 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1546 
+   IoU Class 12: 0.1177 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3212 
+   IoU Class 16: 0.0020 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1034 
+   IoU Class 19: 0.0711 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 52/10000 ***
+Learning rate: 9.831e-05 
+
+Training loss: 0.1232 
+
+Validation loss: 0.9169 
+Avg validation loss: 0.9176 
+   acc_score: 0.9942 
+   f1_score: 0.9090 
+   iou_score: 0.8654 
+   mean_iou: 0.0831 
+   validCE: 0.0352 
+
+Per-class IoU:
+   IoU Class 0: 0.7767 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1279 
+   IoU Class 5: 0.0033 
+   IoU Class 6: 0.0125 
+   IoU Class 7: 0.0532 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1536 
+   IoU Class 12: 0.1214 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3187 
+   IoU Class 16: 0.0023 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1038 
+   IoU Class 19: 0.0696 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 53/10000 ***
+Learning rate: 9.824e-05 
+
+Training loss: 0.1003 
+
+Validation loss: 0.9167 
+Avg validation loss: 0.9171 
+   acc_score: 0.9942 
+   f1_score: 0.9079 
+   iou_score: 0.8649 
+   mean_iou: 0.0833 
+   validCE: 0.0345 
+
+Per-class IoU:
+   IoU Class 0: 0.7795 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1287 
+   IoU Class 5: 0.0031 
+   IoU Class 6: 0.0150 
+   IoU Class 7: 0.0532 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1551 
+   IoU Class 12: 0.1189 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3186 
+   IoU Class 16: 0.0033 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1026 
+   IoU Class 19: 0.0695 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 54/10000 ***
+Learning rate: 9.816e-05 
+
+Training loss: 0.1581 
+
+Validation loss: 0.9177 
+Avg validation loss: 0.9171 
+   acc_score: 0.9942 
+   f1_score: 0.9138 
+   iou_score: 0.8637 
+   mean_iou: 0.0823 
+   validCE: 0.0359 
+
+Per-class IoU:
+   IoU Class 0: 0.7755 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1259 
+   IoU Class 5: 0.0027 
+   IoU Class 6: 0.0104 
+   IoU Class 7: 0.0542 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0024 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1568 
+   IoU Class 12: 0.1200 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3136 
+   IoU Class 16: 0.0010 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1010 
+   IoU Class 19: 0.0646 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 55/10000 ***
+Learning rate: 9.807e-05 
+
+Training loss: 0.1167 
+
+Validation loss: 0.9179 
+Avg validation loss: 0.9174 
+   acc_score: 0.9940 
+   f1_score: 0.9032 
+   iou_score: 0.8609 
+   mean_iou: 0.0821 
+   validCE: 0.0360 
+
+Per-class IoU:
+   IoU Class 0: 0.7740 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1262 
+   IoU Class 5: 0.0022 
+   IoU Class 6: 0.0189 
+   IoU Class 7: 0.0551 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1505 
+   IoU Class 12: 0.1126 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3119 
+   IoU Class 16: 0.0022 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0970 
+   IoU Class 19: 0.0714 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 56/10000 ***
+Learning rate: 9.799e-05 
+
+Training loss: 0.1122 
+
+Validation loss: 0.9168 
+Avg validation loss: 0.9174 
+   acc_score: 0.9943 
+   f1_score: 0.9080 
+   iou_score: 0.8662 
+   mean_iou: 0.0832 
+   validCE: 0.0354 
+
+Per-class IoU:
+   IoU Class 0: 0.7794 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1289 
+   IoU Class 5: 0.0028 
+   IoU Class 6: 0.0137 
+   IoU Class 7: 0.0541 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0017 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1536 
+   IoU Class 12: 0.1223 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3185 
+   IoU Class 16: 0.0021 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0982 
+   IoU Class 19: 0.0726 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 57/10000 ***
+Learning rate: 9.790e-05 
+
+Training loss: 0.1186 
+
+Validation loss: 0.9172 
+Avg validation loss: 0.9173 
+   acc_score: 0.9939 
+   f1_score: 0.9020 
+   iou_score: 0.8608 
+   mean_iou: 0.0828 
+   validCE: 0.0372 
+
+Per-class IoU:
+   IoU Class 0: 0.7780 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1309 
+   IoU Class 5: 0.0013 
+   IoU Class 6: 0.0170 
+   IoU Class 7: 0.0548 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0014 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1514 
+   IoU Class 12: 0.1228 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3120 
+   IoU Class 16: 0.0012 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0923 
+   IoU Class 19: 0.0752 
+   IoU Class 20: 0.0000 
+
+[0, 4, 7, 12, 18, 19][0, 19]
+*** Epoch 58/10000 ***
+Learning rate: 9.782e-05 
+
+Training loss: 0.0995 
+
+Validation loss: 0.9171 
+Avg validation loss: 0.9170 
+   acc_score: 0.9942 
+   f1_score: 0.9084 
+   iou_score: 0.8663 
+   mean_iou: 0.0829 
+   validCE: 0.0347 
+
+Per-class IoU:
+   IoU Class 0: 0.7810 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1303 
+   IoU Class 5: 0.0021 
+   IoU Class 6: 0.0167 
+   IoU Class 7: 0.0558 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0024 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1419 
+   IoU Class 12: 0.1206 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3140 
+   IoU Class 16: 0.0018 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0991 
+   IoU Class 19: 0.0754 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 59/10000 ***
+Learning rate: 9.773e-05 
+
+Training loss: 0.1071 
+
+Validation loss: 0.9158 
+Avg validation loss: 0.9167 
+   acc_score: 0.9943 
+   f1_score: 0.9107 
+   iou_score: 0.8700 
+   mean_iou: 0.0842 
+   validCE: 0.0336 
+
+Per-class IoU:
+   IoU Class 0: 0.7839 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1312 
+   IoU Class 5: 0.0059 
+   IoU Class 6: 0.0163 
+   IoU Class 7: 0.0544 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0020 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1546 
+   IoU Class 12: 0.1170 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3186 
+   IoU Class 16: 0.0032 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1058 
+   IoU Class 19: 0.0759 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 60/10000 ***
+Learning rate: 9.763e-05 
+
+Training loss: 0.0913 
+
+Validation loss: 0.9154 
+Avg validation loss: 0.9161 
+   acc_score: 0.9942 
+   f1_score: 0.9080 
+   iou_score: 0.8679 
+   mean_iou: 0.0846 
+   validCE: 0.0337 
+
+Per-class IoU:
+   IoU Class 0: 0.7890 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1320 
+   IoU Class 5: 0.0062 
+   IoU Class 6: 0.0214 
+   IoU Class 7: 0.0552 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0023 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1530 
+   IoU Class 12: 0.1227 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3156 
+   IoU Class 16: 0.0031 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1020 
+   IoU Class 19: 0.0745 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 61/10000 ***
+Learning rate: 9.754e-05 
+
+Training loss: 0.0918 
+
+Validation loss: 0.9155 
+Avg validation loss: 0.9155 
+   acc_score: 0.9942 
+   f1_score: 0.9080 
+   iou_score: 0.8672 
+   mean_iou: 0.0845 
+   validCE: 0.0337 
+
+Per-class IoU:
+   IoU Class 0: 0.7891 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1334 
+   IoU Class 5: 0.0058 
+   IoU Class 6: 0.0205 
+   IoU Class 7: 0.0555 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0021 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1492 
+   IoU Class 12: 0.1244 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3144 
+   IoU Class 16: 0.0042 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1009 
+   IoU Class 19: 0.0758 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 62/10000 ***
+Learning rate: 9.745e-05 
+
+Training loss: 0.0966 
+
+Validation loss: 0.9147 
+Avg validation loss: 0.9152 
+   acc_score: 0.9940 
+   f1_score: 0.9057 
+   iou_score: 0.8645 
+   mean_iou: 0.0853 
+   validCE: 0.0334 
+
+Per-class IoU:
+   IoU Class 0: 0.7940 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1354 
+   IoU Class 5: 0.0079 
+   IoU Class 6: 0.0217 
+   IoU Class 7: 0.0561 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0025 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1522 
+   IoU Class 12: 0.1247 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3155 
+   IoU Class 16: 0.0029 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0996 
+   IoU Class 19: 0.0785 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 63/10000 ***
+Learning rate: 9.735e-05 
+
+Training loss: 0.0926 
+
+Validation loss: 0.9155 
+Avg validation loss: 0.9152 
+   acc_score: 0.9942 
+   f1_score: 0.9078 
+   iou_score: 0.8683 
+   mean_iou: 0.0845 
+   validCE: 0.0338 
+
+Per-class IoU:
+   IoU Class 0: 0.7901 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1367 
+   IoU Class 5: 0.0060 
+   IoU Class 6: 0.0156 
+   IoU Class 7: 0.0554 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1511 
+   IoU Class 12: 0.1216 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3179 
+   IoU Class 16: 0.0023 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1011 
+   IoU Class 19: 0.0742 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18, 19][0, 5, 15, 18]
+*** Epoch 64/10000 ***
+Learning rate: 9.725e-05 
+
+Training loss: 0.0813 
+
+Validation loss: 0.9160 
+Avg validation loss: 0.9154 
+   acc_score: 0.9944 
+   f1_score: 0.9102 
+   iou_score: 0.8706 
+   mean_iou: 0.0840 
+   validCE: 0.0338 
+
+Per-class IoU:
+   IoU Class 0: 0.7875 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1336 
+   IoU Class 5: 0.0050 
+   IoU Class 6: 0.0181 
+   IoU Class 7: 0.0555 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0026 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1471 
+   IoU Class 12: 0.1194 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3180 
+   IoU Class 16: 0.0022 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1015 
+   IoU Class 19: 0.0741 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 65/10000 ***
+Learning rate: 9.715e-05 
+
+Training loss: 0.0764 
+
+Validation loss: 0.9150 
+Avg validation loss: 0.9155 
+   acc_score: 0.9944 
+   f1_score: 0.9097 
+   iou_score: 0.8706 
+   mean_iou: 0.0850 
+   validCE: 0.0332 
+
+Per-class IoU:
+   IoU Class 0: 0.7901 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1373 
+   IoU Class 5: 0.0046 
+   IoU Class 6: 0.0168 
+   IoU Class 7: 0.0550 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1494 
+   IoU Class 12: 0.1233 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3225 
+   IoU Class 16: 0.0024 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1044 
+   IoU Class 19: 0.0772 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 5, 15, 18]
+*** Epoch 66/10000 ***
+Learning rate: 9.705e-05 
+
+Training loss: 0.1198 
+
+Validation loss: 0.9150 
+Avg validation loss: 0.9153 
+   acc_score: 0.9942 
+   f1_score: 0.9078 
+   iou_score: 0.8687 
+   mean_iou: 0.0850 
+   validCE: 0.0334 
+
+Per-class IoU:
+   IoU Class 0: 0.7946 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1360 
+   IoU Class 5: 0.0044 
+   IoU Class 6: 0.0139 
+   IoU Class 7: 0.0560 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1491 
+   IoU Class 12: 0.1248 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3215 
+   IoU Class 16: 0.0017 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1025 
+   IoU Class 19: 0.0797 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 67/10000 ***
+Learning rate: 9.695e-05 
+
+Training loss: 0.0888 
+
+Validation loss: 0.9138 
+Avg validation loss: 0.9146 
+   acc_score: 0.9946 
+   f1_score: 0.9137 
+   iou_score: 0.8744 
+   mean_iou: 0.0862 
+   validCE: 0.0316 
+
+Per-class IoU:
+   IoU Class 0: 0.7963 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1404 
+   IoU Class 5: 0.0041 
+   IoU Class 6: 0.0209 
+   IoU Class 7: 0.0574 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0020 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1521 
+   IoU Class 12: 0.1291 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3212 
+   IoU Class 16: 0.0035 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1061 
+   IoU Class 19: 0.0767 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 12, 15, 18, 19][0, 6, 7]
+*** Epoch 68/10000 ***
+Learning rate: 9.684e-05 
+
+Training loss: 0.0908 
+
+Validation loss: 0.9151 
+Avg validation loss: 0.9146 
+   acc_score: 0.9947 
+   f1_score: 0.9173 
+   iou_score: 0.8742 
+   mean_iou: 0.0849 
+   validCE: 0.0324 
+
+Per-class IoU:
+   IoU Class 0: 0.7888 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1374 
+   IoU Class 5: 0.0034 
+   IoU Class 6: 0.0214 
+   IoU Class 7: 0.0566 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0021 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1508 
+   IoU Class 12: 0.1226 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3146 
+   IoU Class 16: 0.0040 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1060 
+   IoU Class 19: 0.0761 
+   IoU Class 20: 0.0000 
+
+[0, 4][0, 4]
+*** Epoch 69/10000 ***
+Learning rate: 9.674e-05 
+
+Training loss: 0.0829 
+
+Validation loss: 0.9152 
+Avg validation loss: 0.9147 
+   acc_score: 0.9946 
+   f1_score: 0.9131 
+   iou_score: 0.8726 
+   mean_iou: 0.0848 
+   validCE: 0.0326 
+
+Per-class IoU:
+   IoU Class 0: 0.7879 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1368 
+   IoU Class 5: 0.0036 
+   IoU Class 6: 0.0245 
+   IoU Class 7: 0.0564 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1472 
+   IoU Class 12: 0.1241 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3186 
+   IoU Class 16: 0.0049 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1019 
+   IoU Class 19: 0.0721 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 70/10000 ***
+Learning rate: 9.663e-05 
+
+Training loss: 0.0824 
+
+Validation loss: 0.9146 
+Avg validation loss: 0.9150 
+   acc_score: 0.9945 
+   f1_score: 0.9140 
+   iou_score: 0.8725 
+   mean_iou: 0.0854 
+   validCE: 0.0318 
+
+Per-class IoU:
+   IoU Class 0: 0.7899 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1410 
+   IoU Class 5: 0.0042 
+   IoU Class 6: 0.0249 
+   IoU Class 7: 0.0566 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1447 
+   IoU Class 12: 0.1299 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3151 
+   IoU Class 16: 0.0044 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1047 
+   IoU Class 19: 0.0751 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 5, 15, 18]
+*** Epoch 71/10000 ***
+Learning rate: 9.652e-05 
+
+Training loss: 0.0780 
+
+Validation loss: 0.9147 
+Avg validation loss: 0.9148 
+   acc_score: 0.9945 
+   f1_score: 0.9137 
+   iou_score: 0.8724 
+   mean_iou: 0.0853 
+   validCE: 0.0314 
+
+Per-class IoU:
+   IoU Class 0: 0.7904 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1421 
+   IoU Class 5: 0.0056 
+   IoU Class 6: 0.0291 
+   IoU Class 7: 0.0594 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0026 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1444 
+   IoU Class 12: 0.1207 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3148 
+   IoU Class 16: 0.0044 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1033 
+   IoU Class 19: 0.0742 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 18][0, 6, 7]
+*** Epoch 72/10000 ***
+Learning rate: 9.641e-05 
+
+Training loss: 0.0764 
+
+Validation loss: 0.9152 
+Avg validation loss: 0.9148 
+   acc_score: 0.9943 
+   f1_score: 0.9094 
+   iou_score: 0.8686 
+   mean_iou: 0.0848 
+   validCE: 0.0324 
+
+Per-class IoU:
+   IoU Class 0: 0.7905 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1411 
+   IoU Class 5: 0.0040 
+   IoU Class 6: 0.0271 
+   IoU Class 7: 0.0561 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0026 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1467 
+   IoU Class 12: 0.1201 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3145 
+   IoU Class 16: 0.0045 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0980 
+   IoU Class 19: 0.0753 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 73/10000 ***
+Learning rate: 9.629e-05 
+
+Training loss: 0.0692 
+
+Validation loss: 0.9163 
+Avg validation loss: 0.9154 
+   acc_score: 0.9943 
+   f1_score: 0.9098 
+   iou_score: 0.8660 
+   mean_iou: 0.0837 
+   validCE: 0.0330 
+
+Per-class IoU:
+   IoU Class 0: 0.7840 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1400 
+   IoU Class 5: 0.0042 
+   IoU Class 6: 0.0235 
+   IoU Class 7: 0.0570 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0025 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1463 
+   IoU Class 12: 0.1173 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3086 
+   IoU Class 16: 0.0041 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0993 
+   IoU Class 19: 0.0710 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 74/10000 ***
+Learning rate: 9.618e-05 
+
+Training loss: 0.0779 
+
+Validation loss: 0.9134 
+Avg validation loss: 0.9150 
+   acc_score: 0.9946 
+   f1_score: 0.9135 
+   iou_score: 0.8745 
+   mean_iou: 0.0866 
+   validCE: 0.0308 
+
+Per-class IoU:
+   IoU Class 0: 0.7963 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1428 
+   IoU Class 5: 0.0045 
+   IoU Class 6: 0.0279 
+   IoU Class 7: 0.0564 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1507 
+   IoU Class 12: 0.1316 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3208 
+   IoU Class 16: 0.0044 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1055 
+   IoU Class 19: 0.0756 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 75/10000 ***
+Learning rate: 9.606e-05 
+
+Training loss: 0.0818 
+
+Validation loss: 0.9143 
+Avg validation loss: 0.9147 
+   acc_score: 0.9947 
+   f1_score: 0.9165 
+   iou_score: 0.8778 
+   mean_iou: 0.0857 
+   validCE: 0.0321 
+
+Per-class IoU:
+   IoU Class 0: 0.7887 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1387 
+   IoU Class 5: 0.0033 
+   IoU Class 6: 0.0198 
+   IoU Class 7: 0.0548 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1570 
+   IoU Class 12: 0.1252 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3202 
+   IoU Class 16: 0.0053 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1101 
+   IoU Class 19: 0.0736 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 18][0, 12, 18]
+*** Epoch 76/10000 ***
+Learning rate: 9.594e-05 
+
+Training loss: 0.0969 
+
+Validation loss: 0.9143 
+Avg validation loss: 0.9140 
+   acc_score: 0.9950 
+   f1_score: 0.9196 
+   iou_score: 0.8800 
+   mean_iou: 0.0857 
+   validCE: 0.0317 
+
+Per-class IoU:
+   IoU Class 0: 0.7892 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1366 
+   IoU Class 5: 0.0039 
+   IoU Class 6: 0.0244 
+   IoU Class 7: 0.0556 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0030 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1516 
+   IoU Class 12: 0.1338 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3169 
+   IoU Class 16: 0.0051 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1054 
+   IoU Class 19: 0.0751 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 15, 18][0, 4]
+*** Epoch 77/10000 ***
+Learning rate: 9.582e-05 
+
+Training loss: 0.0660 
+
+Validation loss: 0.9138 
+Avg validation loss: 0.9141 
+   acc_score: 0.9943 
+   f1_score: 0.9081 
+   iou_score: 0.8722 
+   mean_iou: 0.0862 
+   validCE: 0.0326 
+
+Per-class IoU:
+   IoU Class 0: 0.7951 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1399 
+   IoU Class 5: 0.0065 
+   IoU Class 6: 0.0257 
+   IoU Class 7: 0.0585 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0017 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1495 
+   IoU Class 12: 0.1321 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3186 
+   IoU Class 16: 0.0034 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0990 
+   IoU Class 19: 0.0797 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 19][0, 11, 15]
+*** Epoch 78/10000 ***
+Learning rate: 9.570e-05 
+
+Training loss: 0.0628 
+
+Validation loss: 0.9124 
+Avg validation loss: 0.9135 
+   acc_score: 0.9950 
+   f1_score: 0.9199 
+   iou_score: 0.8828 
+   mean_iou: 0.0876 
+   validCE: 0.0303 
+
+Per-class IoU:
+   IoU Class 0: 0.7975 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1407 
+   IoU Class 5: 0.0066 
+   IoU Class 6: 0.0315 
+   IoU Class 7: 0.0582 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0024 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1528 
+   IoU Class 12: 0.1354 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3232 
+   IoU Class 16: 0.0045 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1079 
+   IoU Class 19: 0.0795 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 79/10000 ***
+Learning rate: 9.558e-05 
+
+Training loss: 0.0632 
+
+Validation loss: 0.9126 
+Avg validation loss: 0.9129 
+   acc_score: 0.9948 
+   f1_score: 0.9176 
+   iou_score: 0.8814 
+   mean_iou: 0.0874 
+   validCE: 0.0309 
+
+Per-class IoU:
+   IoU Class 0: 0.7961 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1409 
+   IoU Class 5: 0.0078 
+   IoU Class 6: 0.0257 
+   IoU Class 7: 0.0569 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1535 
+   IoU Class 12: 0.1372 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3243 
+   IoU Class 16: 0.0042 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1091 
+   IoU Class 19: 0.0784 
+   IoU Class 20: 0.0000 
+
+[0, 4][0, 4]
+*** Epoch 80/10000 ***
+Learning rate: 9.545e-05 
+
+Training loss: 0.0666 
+
+Validation loss: 0.9131 
+Avg validation loss: 0.9127 
+   acc_score: 0.9949 
+   f1_score: 0.9194 
+   iou_score: 0.8804 
+   mean_iou: 0.0869 
+   validCE: 0.0307 
+
+Per-class IoU:
+   IoU Class 0: 0.7940 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1428 
+   IoU Class 5: 0.0050 
+   IoU Class 6: 0.0264 
+   IoU Class 7: 0.0574 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0021 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1508 
+   IoU Class 12: 0.1353 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3181 
+   IoU Class 16: 0.0042 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1095 
+   IoU Class 19: 0.0800 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 81/10000 ***
+Learning rate: 9.533e-05 
+
+Training loss: 0.0774 
+
+Validation loss: 0.9120 
+Avg validation loss: 0.9125 
+   acc_score: 0.9951 
+   f1_score: 0.9237 
+   iou_score: 0.8847 
+   mean_iou: 0.0880 
+   validCE: 0.0297 
+
+Per-class IoU:
+   IoU Class 0: 0.8038 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1410 
+   IoU Class 5: 0.0050 
+   IoU Class 6: 0.0285 
+   IoU Class 7: 0.0609 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0037 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1538 
+   IoU Class 12: 0.1397 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3243 
+   IoU Class 16: 0.0040 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1061 
+   IoU Class 19: 0.0766 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18, 19][0, 19]
+*** Epoch 82/10000 ***
+Learning rate: 9.520e-05 
+
+Training loss: 0.0722 
+
+Validation loss: 0.9138 
+Avg validation loss: 0.9130 
+   acc_score: 0.9950 
+   f1_score: 0.9213 
+   iou_score: 0.8821 
+   mean_iou: 0.0862 
+   validCE: 0.0309 
+
+Per-class IoU:
+   IoU Class 0: 0.7962 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1453 
+   IoU Class 5: 0.0045 
+   IoU Class 6: 0.0244 
+   IoU Class 7: 0.0570 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0023 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1502 
+   IoU Class 12: 0.1329 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3156 
+   IoU Class 16: 0.0029 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1032 
+   IoU Class 19: 0.0761 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 83/10000 ***
+Learning rate: 9.507e-05 
+
+Training loss: 0.0615 
+
+Validation loss: 0.9129 
+Avg validation loss: 0.9129 
+   acc_score: 0.9952 
+   f1_score: 0.9256 
+   iou_score: 0.8874 
+   mean_iou: 0.0871 
+   validCE: 0.0297 
+
+Per-class IoU:
+   IoU Class 0: 0.7975 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1433 
+   IoU Class 5: 0.0042 
+   IoU Class 6: 0.0231 
+   IoU Class 7: 0.0578 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1536 
+   IoU Class 12: 0.1367 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3228 
+   IoU Class 16: 0.0030 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1082 
+   IoU Class 19: 0.0769 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 84/10000 ***
+Learning rate: 9.494e-05 
+
+Training loss: 0.0681 
+
+Validation loss: 0.9141 
+Avg validation loss: 0.9136 
+   acc_score: 0.9942 
+   f1_score: 0.9116 
+   iou_score: 0.8693 
+   mean_iou: 0.0859 
+   validCE: 0.0314 
+
+Per-class IoU:
+   IoU Class 0: 0.7969 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1444 
+   IoU Class 5: 0.0024 
+   IoU Class 6: 0.0263 
+   IoU Class 7: 0.0624 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1497 
+   IoU Class 12: 0.1285 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3123 
+   IoU Class 16: 0.0031 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0981 
+   IoU Class 19: 0.0770 
+   IoU Class 20: 0.0000 
+
+[0, 12, 15][0, 12]
+*** Epoch 85/10000 ***
+Learning rate: 9.480e-05 
+
+Training loss: 0.0569 
+
+Validation loss: 0.9137 
+Avg validation loss: 0.9136 
+   acc_score: 0.9943 
+   f1_score: 0.9122 
+   iou_score: 0.8707 
+   mean_iou: 0.0863 
+   validCE: 0.0307 
+
+Per-class IoU:
+   IoU Class 0: 0.7952 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1465 
+   IoU Class 5: 0.0039 
+   IoU Class 6: 0.0315 
+   IoU Class 7: 0.0604 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0025 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1484 
+   IoU Class 12: 0.1291 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3134 
+   IoU Class 16: 0.0028 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1011 
+   IoU Class 19: 0.0774 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 86/10000 ***
+Learning rate: 9.467e-05 
+
+Training loss: 0.0589 
+
+Validation loss: 0.9119 
+Avg validation loss: 0.9132 
+   acc_score: 0.9946 
+   f1_score: 0.9142 
+   iou_score: 0.8787 
+   mean_iou: 0.0881 
+   validCE: 0.0302 
+
+Per-class IoU:
+   IoU Class 0: 0.8017 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1462 
+   IoU Class 5: 0.0049 
+   IoU Class 6: 0.0393 
+   IoU Class 7: 0.0603 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1571 
+   IoU Class 12: 0.1311 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3238 
+   IoU Class 16: 0.0035 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1034 
+   IoU Class 19: 0.0769 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 87/10000 ***
+Learning rate: 9.453e-05 
+
+Training loss: 0.0643 
+
+Validation loss: 0.9111 
+Avg validation loss: 0.9122 
+   acc_score: 0.9944 
+   f1_score: 0.9125 
+   iou_score: 0.8770 
+   mean_iou: 0.0889 
+   validCE: 0.0299 
+
+Per-class IoU:
+   IoU Class 0: 0.8070 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1465 
+   IoU Class 5: 0.0051 
+   IoU Class 6: 0.0409 
+   IoU Class 7: 0.0610 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0023 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1544 
+   IoU Class 12: 0.1365 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3263 
+   IoU Class 16: 0.0033 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1024 
+   IoU Class 19: 0.0808 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 88/10000 ***
+Learning rate: 9.439e-05 
+
+Training loss: 0.0553 
+
+Validation loss: 0.9111 
+Avg validation loss: 0.9114 
+   acc_score: 0.9951 
+   f1_score: 0.9233 
+   iou_score: 0.8846 
+   mean_iou: 0.0889 
+   validCE: 0.0283 
+
+Per-class IoU:
+   IoU Class 0: 0.8050 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1443 
+   IoU Class 5: 0.0047 
+   IoU Class 6: 0.0440 
+   IoU Class 7: 0.0624 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0031 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1536 
+   IoU Class 12: 0.1354 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3235 
+   IoU Class 16: 0.0026 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1101 
+   IoU Class 19: 0.0781 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 89/10000 ***
+Learning rate: 9.426e-05 
+
+Training loss: 0.0556 
+
+Validation loss: 0.9122 
+Avg validation loss: 0.9115 
+   acc_score: 0.9940 
+   f1_score: 0.9066 
+   iou_score: 0.8688 
+   mean_iou: 0.0878 
+   validCE: 0.0304 
+
+Per-class IoU:
+   IoU Class 0: 0.8060 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1450 
+   IoU Class 5: 0.0038 
+   IoU Class 6: 0.0414 
+   IoU Class 7: 0.0615 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1529 
+   IoU Class 12: 0.1314 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3199 
+   IoU Class 16: 0.0032 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1010 
+   IoU Class 19: 0.0756 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 11, 18][0, 6, 7]
+*** Epoch 90/10000 ***
+Learning rate: 9.411e-05 
+
+Training loss: 0.0567 
+
+Validation loss: 0.9124 
+Avg validation loss: 0.9119 
+   acc_score: 0.9948 
+   f1_score: 0.9178 
+   iou_score: 0.8781 
+   mean_iou: 0.0876 
+   validCE: 0.0297 
+
+Per-class IoU:
+   IoU Class 0: 0.7997 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1445 
+   IoU Class 5: 0.0041 
+   IoU Class 6: 0.0388 
+   IoU Class 7: 0.0611 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0025 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1544 
+   IoU Class 12: 0.1350 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3184 
+   IoU Class 16: 0.0034 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1036 
+   IoU Class 19: 0.0733 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 91/10000 ***
+Learning rate: 9.397e-05 
+
+Training loss: 0.0579 
+
+Validation loss: 0.9137 
+Avg validation loss: 0.9128 
+   acc_score: 0.9942 
+   f1_score: 0.9075 
+   iou_score: 0.8688 
+   mean_iou: 0.0863 
+   validCE: 0.0318 
+
+Per-class IoU:
+   IoU Class 0: 0.7998 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1450 
+   IoU Class 5: 0.0027 
+   IoU Class 6: 0.0310 
+   IoU Class 7: 0.0612 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0026 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1525 
+   IoU Class 12: 0.1314 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3143 
+   IoU Class 16: 0.0034 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0918 
+   IoU Class 19: 0.0759 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 92/10000 ***
+Learning rate: 9.383e-05 
+
+Training loss: 0.0572 
+
+Validation loss: 0.9123 
+Avg validation loss: 0.9128 
+   acc_score: 0.9950 
+   f1_score: 0.9231 
+   iou_score: 0.8830 
+   mean_iou: 0.0877 
+   validCE: 0.0297 
+
+Per-class IoU:
+   IoU Class 0: 0.7981 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1459 
+   IoU Class 5: 0.0038 
+   IoU Class 6: 0.0334 
+   IoU Class 7: 0.0609 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1534 
+   IoU Class 12: 0.1395 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3198 
+   IoU Class 16: 0.0023 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1073 
+   IoU Class 19: 0.0759 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 93/10000 ***
+Learning rate: 9.368e-05 
+
+Training loss: 0.0489 
+
+Validation loss: 0.9117 
+Avg validation loss: 0.9126 
+   acc_score: 0.9946 
+   f1_score: 0.9157 
+   iou_score: 0.8788 
+   mean_iou: 0.0883 
+   validCE: 0.0295 
+
+Per-class IoU:
+   IoU Class 0: 0.8043 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1442 
+   IoU Class 5: 0.0030 
+   IoU Class 6: 0.0374 
+   IoU Class 7: 0.0623 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0027 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1513 
+   IoU Class 12: 0.1366 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3236 
+   IoU Class 16: 0.0030 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1060 
+   IoU Class 19: 0.0791 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 94/10000 ***
+Learning rate: 9.353e-05 
+
+Training loss: 0.0627 
+
+Validation loss: 0.9097 
+Avg validation loss: 0.9113 
+   acc_score: 0.9950 
+   f1_score: 0.9233 
+   iou_score: 0.8852 
+   mean_iou: 0.0903 
+   validCE: 0.0279 
+
+Per-class IoU:
+   IoU Class 0: 0.8143 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1467 
+   IoU Class 5: 0.0031 
+   IoU Class 6: 0.0435 
+   IoU Class 7: 0.0614 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1615 
+   IoU Class 12: 0.1425 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3258 
+   IoU Class 16: 0.0036 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1099 
+   IoU Class 19: 0.0802 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 12, 15, 18][0, 6, 7]
+*** Epoch 95/10000 ***
+Learning rate: 9.338e-05 
+
+Training loss: 0.0521 
+
+Validation loss: 0.9113 
+Avg validation loss: 0.9109 
+   acc_score: 0.9947 
+   f1_score: 0.9160 
+   iou_score: 0.8792 
+   mean_iou: 0.0887 
+   validCE: 0.0298 
+
+Per-class IoU:
+   IoU Class 0: 0.8079 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1484 
+   IoU Class 5: 0.0034 
+   IoU Class 6: 0.0404 
+   IoU Class 7: 0.0616 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0030 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1538 
+   IoU Class 12: 0.1406 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3233 
+   IoU Class 16: 0.0039 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.0990 
+   IoU Class 19: 0.0768 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 96/10000 ***
+Learning rate: 9.323e-05 
+
+Training loss: 0.0538 
+
+Validation loss: 0.9113 
+Avg validation loss: 0.9108 
+   acc_score: 0.9951 
+   f1_score: 0.9236 
+   iou_score: 0.8858 
+   mean_iou: 0.0887 
+   validCE: 0.0286 
+
+Per-class IoU:
+   IoU Class 0: 0.8083 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1480 
+   IoU Class 5: 0.0031 
+   IoU Class 6: 0.0407 
+   IoU Class 7: 0.0626 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0033 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1498 
+   IoU Class 12: 0.1399 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3230 
+   IoU Class 16: 0.0037 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1073 
+   IoU Class 19: 0.0733 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18, 19][0, 5, 15, 18]
+*** Epoch 97/10000 ***
+Learning rate: 9.308e-05 
+
+Training loss: 0.0503 
+
+Validation loss: 0.9106 
+Avg validation loss: 0.9111 
+   acc_score: 0.9949 
+   f1_score: 0.9218 
+   iou_score: 0.8834 
+   mean_iou: 0.0894 
+   validCE: 0.0282 
+
+Per-class IoU:
+   IoU Class 0: 0.8138 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1488 
+   IoU Class 5: 0.0023 
+   IoU Class 6: 0.0443 
+   IoU Class 7: 0.0640 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0039 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1536 
+   IoU Class 12: 0.1337 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3252 
+   IoU Class 16: 0.0035 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1051 
+   IoU Class 19: 0.0788 
+   IoU Class 20: 0.0000 
+
+[0, 12, 15, 18][0, 12]
+*** Epoch 98/10000 ***
+Learning rate: 9.293e-05 
+
+Training loss: 0.0510 
+
+Validation loss: 0.9113 
+Avg validation loss: 0.9111 
+   acc_score: 0.9951 
+   f1_score: 0.9234 
+   iou_score: 0.8867 
+   mean_iou: 0.0887 
+   validCE: 0.0291 
+
+Per-class IoU:
+   IoU Class 0: 0.8058 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1460 
+   IoU Class 5: 0.0028 
+   IoU Class 6: 0.0408 
+   IoU Class 7: 0.0622 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0031 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1526 
+   IoU Class 12: 0.1334 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3265 
+   IoU Class 16: 0.0032 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1084 
+   IoU Class 19: 0.0778 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 99/10000 ***
+Learning rate: 9.277e-05 
+
+Training loss: 0.0486 
+
+Validation loss: 0.9108 
+Avg validation loss: 0.9109 
+   acc_score: 0.9950 
+   f1_score: 0.9206 
+   iou_score: 0.8832 
+   mean_iou: 0.0892 
+   validCE: 0.0286 
+
+Per-class IoU:
+   IoU Class 0: 0.8067 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1467 
+   IoU Class 5: 0.0039 
+   IoU Class 6: 0.0405 
+   IoU Class 7: 0.0617 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1514 
+   IoU Class 12: 0.1424 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3293 
+   IoU Class 16: 0.0031 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1062 
+   IoU Class 19: 0.0793 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 100/10000 ***
+Learning rate: 9.261e-05 
+
+Training loss: 0.0700 
+
+Validation loss: 0.9105 
+Avg validation loss: 0.9108 
+   acc_score: 0.9951 
+   f1_score: 0.9228 
+   iou_score: 0.8850 
+   mean_iou: 0.0895 
+   validCE: 0.0283 
+
+Per-class IoU:
+   IoU Class 0: 0.8074 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1449 
+   IoU Class 5: 0.0055 
+   IoU Class 6: 0.0388 
+   IoU Class 7: 0.0615 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1571 
+   IoU Class 12: 0.1447 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3251 
+   IoU Class 16: 0.0041 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1091 
+   IoU Class 19: 0.0790 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 101/10000 ***
+Learning rate: 9.246e-05 
+
+Training loss: 0.0503 
+
+Validation loss: 0.9109 
+Avg validation loss: 0.9107 
+   acc_score: 0.9944 
+   f1_score: 0.9128 
+   iou_score: 0.8768 
+   mean_iou: 0.0891 
+   validCE: 0.0292 
+
+Per-class IoU:
+   IoU Class 0: 0.8090 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1456 
+   IoU Class 5: 0.0052 
+   IoU Class 6: 0.0404 
+   IoU Class 7: 0.0627 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1573 
+   IoU Class 12: 0.1367 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3247 
+   IoU Class 16: 0.0053 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1039 
+   IoU Class 19: 0.0779 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 102/10000 ***
+Learning rate: 9.230e-05 
+
+Training loss: 0.0466 
+
+Validation loss: 0.9110 
+Avg validation loss: 0.9108 
+   acc_score: 0.9945 
+   f1_score: 0.9150 
+   iou_score: 0.8760 
+   mean_iou: 0.0890 
+   validCE: 0.0286 
+
+Per-class IoU:
+   IoU Class 0: 0.8095 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1469 
+   IoU Class 5: 0.0051 
+   IoU Class 6: 0.0377 
+   IoU Class 7: 0.0633 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1527 
+   IoU Class 12: 0.1434 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3227 
+   IoU Class 16: 0.0030 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1038 
+   IoU Class 19: 0.0795 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 103/10000 ***
+Learning rate: 9.213e-05 
+
+Training loss: 0.0526 
+
+Validation loss: 0.9096 
+Avg validation loss: 0.9105 
+   acc_score: 0.9946 
+   f1_score: 0.9149 
+   iou_score: 0.8781 
+   mean_iou: 0.0904 
+   validCE: 0.0280 
+
+Per-class IoU:
+   IoU Class 0: 0.8147 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1471 
+   IoU Class 5: 0.0063 
+   IoU Class 6: 0.0412 
+   IoU Class 7: 0.0620 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0028 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1591 
+   IoU Class 12: 0.1448 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3289 
+   IoU Class 16: 0.0037 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1079 
+   IoU Class 19: 0.0806 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 104/10000 ***
+Learning rate: 9.197e-05 
+
+Training loss: 0.0466 
+
+Validation loss: 0.9089 
+Avg validation loss: 0.9098 
+   acc_score: 0.9950 
+   f1_score: 0.9228 
+   iou_score: 0.8862 
+   mean_iou: 0.0911 
+   validCE: 0.0271 
+
+Per-class IoU:
+   IoU Class 0: 0.8151 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1461 
+   IoU Class 5: 0.0066 
+   IoU Class 6: 0.0398 
+   IoU Class 7: 0.0621 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0046 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1615 
+   IoU Class 12: 0.1488 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3315 
+   IoU Class 16: 0.0056 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1126 
+   IoU Class 19: 0.0782 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18, 19][0, 19]
+*** Epoch 105/10000 ***
+Learning rate: 9.181e-05 
+
+Training loss: 0.0441 
+
+Validation loss: 0.9099 
+Avg validation loss: 0.9095 
+   acc_score: 0.9951 
+   f1_score: 0.9215 
+   iou_score: 0.8854 
+   mean_iou: 0.0901 
+   validCE: 0.0279 
+
+Per-class IoU:
+   IoU Class 0: 0.8131 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1501 
+   IoU Class 5: 0.0048 
+   IoU Class 6: 0.0410 
+   IoU Class 7: 0.0639 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0038 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1546 
+   IoU Class 12: 0.1440 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3287 
+   IoU Class 16: 0.0039 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1062 
+   IoU Class 19: 0.0774 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 106/10000 ***
+Learning rate: 9.164e-05 
+
+Training loss: 0.0532 
+
+Validation loss: 0.9090 
+Avg validation loss: 0.9093 
+   acc_score: 0.9953 
+   f1_score: 0.9266 
+   iou_score: 0.8906 
+   mean_iou: 0.0910 
+   validCE: 0.0272 
+
+Per-class IoU:
+   IoU Class 0: 0.8149 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1486 
+   IoU Class 5: 0.0050 
+   IoU Class 6: 0.0410 
+   IoU Class 7: 0.0631 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0039 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1591 
+   IoU Class 12: 0.1494 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3308 
+   IoU Class 16: 0.0047 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1128 
+   IoU Class 19: 0.0784 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 107/10000 ***
+Learning rate: 9.147e-05 
+
+Training loss: 0.0490 
+
+Validation loss: 0.9108 
+Avg validation loss: 0.9099 
+   acc_score: 0.9954 
+   f1_score: 0.9282 
+   iou_score: 0.8901 
+   mean_iou: 0.0892 
+   validCE: 0.0281 
+
+Per-class IoU:
+   IoU Class 0: 0.8040 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1475 
+   IoU Class 5: 0.0038 
+   IoU Class 6: 0.0376 
+   IoU Class 7: 0.0615 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0019 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1574 
+   IoU Class 12: 0.1450 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3245 
+   IoU Class 16: 0.0038 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1105 
+   IoU Class 19: 0.0749 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 108/10000 ***
+Learning rate: 9.130e-05 
+
+Training loss: 0.0471 
+
+Validation loss: 0.9105 
+Avg validation loss: 0.9101 
+   acc_score: 0.9950 
+   f1_score: 0.9210 
+   iou_score: 0.8828 
+   mean_iou: 0.0895 
+   validCE: 0.0280 
+
+Per-class IoU:
+   IoU Class 0: 0.8091 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1498 
+   IoU Class 5: 0.0054 
+   IoU Class 6: 0.0381 
+   IoU Class 7: 0.0617 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0021 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1557 
+   IoU Class 12: 0.1469 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3234 
+   IoU Class 16: 0.0035 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1087 
+   IoU Class 19: 0.0760 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 109/10000 ***
+Learning rate: 9.113e-05 
+
+Training loss: 0.0468 
+
+Validation loss: 0.9113 
+Avg validation loss: 0.9109 
+   acc_score: 0.9950 
+   f1_score: 0.9218 
+   iou_score: 0.8822 
+   mean_iou: 0.0887 
+   validCE: 0.0288 
+
+Per-class IoU:
+   IoU Class 0: 0.8066 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1487 
+   IoU Class 5: 0.0034 
+   IoU Class 6: 0.0361 
+   IoU Class 7: 0.0610 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0022 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1548 
+   IoU Class 12: 0.1455 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3181 
+   IoU Class 16: 0.0032 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1051 
+   IoU Class 19: 0.0780 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 110/10000 ***
+Learning rate: 9.096e-05 
+
+Training loss: 0.0494 
+
+Validation loss: 0.9098 
+Avg validation loss: 0.9105 
+   acc_score: 0.9952 
+   f1_score: 0.9243 
+   iou_score: 0.8878 
+   mean_iou: 0.0902 
+   validCE: 0.0277 
+
+Per-class IoU:
+   IoU Class 0: 0.8133 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1492 
+   IoU Class 5: 0.0039 
+   IoU Class 6: 0.0375 
+   IoU Class 7: 0.0625 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0036 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1614 
+   IoU Class 12: 0.1412 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3261 
+   IoU Class 16: 0.0043 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1094 
+   IoU Class 19: 0.0808 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 111/10000 ***
+Learning rate: 9.079e-05 
+
+Training loss: 0.0425 
+
+Validation loss: 0.9092 
+Avg validation loss: 0.9101 
+   acc_score: 0.9955 
+   f1_score: 0.9288 
+   iou_score: 0.8927 
+   mean_iou: 0.0908 
+   validCE: 0.0270 
+
+Per-class IoU:
+   IoU Class 0: 0.8117 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1462 
+   IoU Class 5: 0.0044 
+   IoU Class 6: 0.0422 
+   IoU Class 7: 0.0625 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0045 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1619 
+   IoU Class 12: 0.1408 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3309 
+   IoU Class 16: 0.0060 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1160 
+   IoU Class 19: 0.0794 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 112/10000 ***
+Learning rate: 9.061e-05 
+
+Training loss: 0.0536 
+
+Validation loss: 0.9091 
+Avg validation loss: 0.9094 
+   acc_score: 0.9948 
+   f1_score: 0.9187 
+   iou_score: 0.8821 
+   mean_iou: 0.0909 
+   validCE: 0.0274 
+
+Per-class IoU:
+   IoU Class 0: 0.8162 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1478 
+   IoU Class 5: 0.0042 
+   IoU Class 6: 0.0464 
+   IoU Class 7: 0.0650 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0038 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1604 
+   IoU Class 12: 0.1423 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3284 
+   IoU Class 16: 0.0049 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1089 
+   IoU Class 19: 0.0815 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 113/10000 ***
+Learning rate: 9.044e-05 
+
+Training loss: 0.0440 
+
+Validation loss: 0.9089 
+Avg validation loss: 0.9091 
+   acc_score: 0.9947 
+   f1_score: 0.9173 
+   iou_score: 0.8836 
+   mean_iou: 0.0911 
+   validCE: 0.0279 
+
+Per-class IoU:
+   IoU Class 0: 0.8162 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1483 
+   IoU Class 5: 0.0052 
+   IoU Class 6: 0.0450 
+   IoU Class 7: 0.0643 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1627 
+   IoU Class 12: 0.1377 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3328 
+   IoU Class 16: 0.0059 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1080 
+   IoU Class 19: 0.0817 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 114/10000 ***
+Learning rate: 9.026e-05 
+
+Training loss: 0.0408 
+
+Validation loss: 0.9085 
+Avg validation loss: 0.9088 
+   acc_score: 0.9955 
+   f1_score: 0.9287 
+   iou_score: 0.8944 
+   mean_iou: 0.0915 
+   validCE: 0.0266 
+
+Per-class IoU:
+   IoU Class 0: 0.8162 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1461 
+   IoU Class 5: 0.0029 
+   IoU Class 6: 0.0429 
+   IoU Class 7: 0.0629 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0042 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1652 
+   IoU Class 12: 0.1417 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3353 
+   IoU Class 16: 0.0061 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1180 
+   IoU Class 19: 0.0798 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 5, 15, 18]
+*** Epoch 115/10000 ***
+Learning rate: 9.008e-05 
+
+Training loss: 0.0414 
+
+Validation loss: 0.9088 
+Avg validation loss: 0.9087 
+   acc_score: 0.9949 
+   f1_score: 0.9195 
+   iou_score: 0.8854 
+   mean_iou: 0.0912 
+   validCE: 0.0270 
+
+Per-class IoU:
+   IoU Class 0: 0.8181 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1469 
+   IoU Class 5: 0.0043 
+   IoU Class 6: 0.0401 
+   IoU Class 7: 0.0628 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1657 
+   IoU Class 12: 0.1384 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3343 
+   IoU Class 16: 0.0057 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1121 
+   IoU Class 19: 0.0822 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 116/10000 ***
+Learning rate: 8.990e-05 
+
+Training loss: 0.0391 
+
+Validation loss: 0.9096 
+Avg validation loss: 0.9090 
+   acc_score: 0.9949 
+   f1_score: 0.9183 
+   iou_score: 0.8859 
+   mean_iou: 0.0904 
+   validCE: 0.0282 
+
+Per-class IoU:
+   IoU Class 0: 0.8156 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1483 
+   IoU Class 5: 0.0039 
+   IoU Class 6: 0.0387 
+   IoU Class 7: 0.0643 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0045 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1626 
+   IoU Class 12: 0.1387 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3333 
+   IoU Class 16: 0.0042 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1045 
+   IoU Class 19: 0.0806 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 15, 18, 19][0, 19]
+*** Epoch 117/10000 ***
+Learning rate: 8.972e-05 
+
+Training loss: 0.0416 
+
+Validation loss: 0.9078 
+Avg validation loss: 0.9087 
+   acc_score: 0.9951 
+   f1_score: 0.9223 
+   iou_score: 0.8885 
+   mean_iou: 0.0922 
+   validCE: 0.0261 
+
+Per-class IoU:
+   IoU Class 0: 0.8241 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1498 
+   IoU Class 5: 0.0070 
+   IoU Class 6: 0.0428 
+   IoU Class 7: 0.0660 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0032 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1638 
+   IoU Class 12: 0.1458 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3361 
+   IoU Class 16: 0.0043 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1115 
+   IoU Class 19: 0.0816 
+   IoU Class 20: 0.0000 
+
+[0, 12, 15][0, 12]
+*** Epoch 118/10000 ***
+Learning rate: 8.953e-05 
+
+Training loss: 0.0420 
+
+Validation loss: 0.9091 
+Avg validation loss: 0.9088 
+   acc_score: 0.9947 
+   f1_score: 0.9175 
+   iou_score: 0.8830 
+   mean_iou: 0.0909 
+   validCE: 0.0273 
+
+Per-class IoU:
+   IoU Class 0: 0.8199 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1512 
+   IoU Class 5: 0.0055 
+   IoU Class 6: 0.0397 
+   IoU Class 7: 0.0652 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0033 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1607 
+   IoU Class 12: 0.1423 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3301 
+   IoU Class 16: 0.0042 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1058 
+   IoU Class 19: 0.0813 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 119/10000 ***
+Learning rate: 8.935e-05 
+
+Training loss: 0.0393 
+
+Validation loss: 0.9082 
+Avg validation loss: 0.9084 
+   acc_score: 0.9957 
+   f1_score: 0.9327 
+   iou_score: 0.8972 
+   mean_iou: 0.0918 
+   validCE: 0.0259 
+
+Per-class IoU:
+   IoU Class 0: 0.8183 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1486 
+   IoU Class 5: 0.0066 
+   IoU Class 6: 0.0368 
+   IoU Class 7: 0.0633 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1628 
+   IoU Class 12: 0.1472 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3348 
+   IoU Class 16: 0.0047 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1185 
+   IoU Class 19: 0.0816 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 120/10000 ***
+Learning rate: 8.916e-05 
+
+Training loss: 0.0405 
+
+Validation loss: 0.9091 
+Avg validation loss: 0.9088 
+   acc_score: 0.9954 
+   f1_score: 0.9282 
+   iou_score: 0.8924 
+   mean_iou: 0.0909 
+   validCE: 0.0268 
+
+Per-class IoU:
+   IoU Class 0: 0.8160 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1504 
+   IoU Class 5: 0.0038 
+   IoU Class 6: 0.0389 
+   IoU Class 7: 0.0632 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0032 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1636 
+   IoU Class 12: 0.1455 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3321 
+   IoU Class 16: 0.0034 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1117 
+   IoU Class 19: 0.0776 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 121/10000 ***
+Learning rate: 8.897e-05 
+
+Training loss: 0.0476 
+
+Validation loss: 0.9090 
+Avg validation loss: 0.9088 
+   acc_score: 0.9949 
+   f1_score: 0.9187 
+   iou_score: 0.8861 
+   mean_iou: 0.0910 
+   validCE: 0.0276 
+
+Per-class IoU:
+   IoU Class 0: 0.8168 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1502 
+   IoU Class 5: 0.0052 
+   IoU Class 6: 0.0371 
+   IoU Class 7: 0.0633 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0032 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1624 
+   IoU Class 12: 0.1430 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3339 
+   IoU Class 16: 0.0050 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1089 
+   IoU Class 19: 0.0816 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 122/10000 ***
+Learning rate: 8.879e-05 
+
+Training loss: 0.0387 
+
+Validation loss: 0.9093 
+Avg validation loss: 0.9091 
+   acc_score: 0.9947 
+   f1_score: 0.9157 
+   iou_score: 0.8823 
+   mean_iou: 0.0907 
+   validCE: 0.0282 
+
+Per-class IoU:
+   IoU Class 0: 0.8179 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1528 
+   IoU Class 5: 0.0052 
+   IoU Class 6: 0.0405 
+   IoU Class 7: 0.0658 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0035 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1569 
+   IoU Class 12: 0.1438 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3299 
+   IoU Class 16: 0.0036 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1036 
+   IoU Class 19: 0.0820 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 123/10000 ***
+Learning rate: 8.859e-05 
+
+Training loss: 0.0397 
+
+Validation loss: 0.9088 
+Avg validation loss: 0.9090 
+   acc_score: 0.9951 
+   f1_score: 0.9218 
+   iou_score: 0.8890 
+   mean_iou: 0.0912 
+   validCE: 0.0273 
+
+Per-class IoU:
+   IoU Class 0: 0.8167 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1504 
+   IoU Class 5: 0.0042 
+   IoU Class 6: 0.0420 
+   IoU Class 7: 0.0653 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0054 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1606 
+   IoU Class 12: 0.1418 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3336 
+   IoU Class 16: 0.0043 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1082 
+   IoU Class 19: 0.0818 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18, 19][0, 19]
+*** Epoch 124/10000 ***
+Learning rate: 8.840e-05 
+
+Training loss: 0.0371 
+
+Validation loss: 0.9085 
+Avg validation loss: 0.9089 
+   acc_score: 0.9950 
+   f1_score: 0.9198 
+   iou_score: 0.8863 
+   mean_iou: 0.0915 
+   validCE: 0.0268 
+
+Per-class IoU:
+   IoU Class 0: 0.8180 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1497 
+   IoU Class 5: 0.0051 
+   IoU Class 6: 0.0443 
+   IoU Class 7: 0.0649 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0042 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1591 
+   IoU Class 12: 0.1418 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3350 
+   IoU Class 16: 0.0061 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1089 
+   IoU Class 19: 0.0851 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18, 19][0, 5, 15, 18]
+*** Epoch 125/10000 ***
+Learning rate: 8.821e-05 
+
+Training loss: 0.0368 
+
+Validation loss: 0.9075 
+Avg validation loss: 0.9083 
+   acc_score: 0.9951 
+   f1_score: 0.9214 
+   iou_score: 0.8898 
+   mean_iou: 0.0925 
+   validCE: 0.0261 
+
+Per-class IoU:
+   IoU Class 0: 0.8220 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1496 
+   IoU Class 5: 0.0087 
+   IoU Class 6: 0.0419 
+   IoU Class 7: 0.0643 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1633 
+   IoU Class 12: 0.1441 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3390 
+   IoU Class 16: 0.0087 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1135 
+   IoU Class 19: 0.0838 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 126/10000 ***
+Learning rate: 8.802e-05 
+
+Training loss: 0.0419 
+
+Validation loss: 0.9080 
+Avg validation loss: 0.9080 
+   acc_score: 0.9953 
+   f1_score: 0.9253 
+   iou_score: 0.8918 
+   mean_iou: 0.0920 
+   validCE: 0.0266 
+
+Per-class IoU:
+   IoU Class 0: 0.8193 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1514 
+   IoU Class 5: 0.0047 
+   IoU Class 6: 0.0457 
+   IoU Class 7: 0.0649 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1628 
+   IoU Class 12: 0.1469 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3352 
+   IoU Class 16: 0.0068 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1123 
+   IoU Class 19: 0.0784 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 127/10000 ***
+Learning rate: 8.782e-05 
+
+Training loss: 0.0449 
+
+Validation loss: 0.9068 
+Avg validation loss: 0.9074 
+   acc_score: 0.9954 
+   f1_score: 0.9272 
+   iou_score: 0.8941 
+   mean_iou: 0.0932 
+   validCE: 0.0258 
+
+Per-class IoU:
+   IoU Class 0: 0.8256 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1516 
+   IoU Class 5: 0.0069 
+   IoU Class 6: 0.0439 
+   IoU Class 7: 0.0648 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0038 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1673 
+   IoU Class 12: 0.1513 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3391 
+   IoU Class 16: 0.0082 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1130 
+   IoU Class 19: 0.0809 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 128/10000 ***
+Learning rate: 8.762e-05 
+
+Training loss: 0.0397 
+
+Validation loss: 0.9085 
+Avg validation loss: 0.9078 
+   acc_score: 0.9943 
+   f1_score: 0.9101 
+   iou_score: 0.8769 
+   mean_iou: 0.0915 
+   validCE: 0.0276 
+
+Per-class IoU:
+   IoU Class 0: 0.8209 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1522 
+   IoU Class 5: 0.0098 
+   IoU Class 6: 0.0434 
+   IoU Class 7: 0.0654 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0036 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1573 
+   IoU Class 12: 0.1425 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3305 
+   IoU Class 16: 0.0072 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1034 
+   IoU Class 19: 0.0856 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 129/10000 ***
+Learning rate: 8.742e-05 
+
+Training loss: 0.0449 
+
+Validation loss: 0.9096 
+Avg validation loss: 0.9083 
+   acc_score: 0.9946 
+   f1_score: 0.9152 
+   iou_score: 0.8794 
+   mean_iou: 0.0904 
+   validCE: 0.0278 
+
+Per-class IoU:
+   IoU Class 0: 0.8150 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1507 
+   IoU Class 5: 0.0055 
+   IoU Class 6: 0.0432 
+   IoU Class 7: 0.0665 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0035 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1524 
+   IoU Class 12: 0.1446 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3240 
+   IoU Class 16: 0.0033 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1039 
+   IoU Class 19: 0.0850 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 130/10000 ***
+Learning rate: 8.722e-05 
+
+Training loss: 0.0417 
+
+Validation loss: 0.9084 
+Avg validation loss: 0.9088 
+   acc_score: 0.9948 
+   f1_score: 0.9184 
+   iou_score: 0.8856 
+   mean_iou: 0.0916 
+   validCE: 0.0275 
+
+Per-class IoU:
+   IoU Class 0: 0.8184 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1517 
+   IoU Class 5: 0.0050 
+   IoU Class 6: 0.0483 
+   IoU Class 7: 0.0668 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0038 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1630 
+   IoU Class 12: 0.1384 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3319 
+   IoU Class 16: 0.0046 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1074 
+   IoU Class 19: 0.0837 
+   IoU Class 20: 0.0000 
+
+[0, 12, 15, 18][0, 12, 18]
+*** Epoch 131/10000 ***
+Learning rate: 8.702e-05 
+
+Training loss: 0.0385 
+
+Validation loss: 0.9089 
+Avg validation loss: 0.9090 
+   acc_score: 0.9948 
+   f1_score: 0.9162 
+   iou_score: 0.8840 
+   mean_iou: 0.0911 
+   validCE: 0.0275 
+
+Per-class IoU:
+   IoU Class 0: 0.8173 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1506 
+   IoU Class 5: 0.0034 
+   IoU Class 6: 0.0450 
+   IoU Class 7: 0.0666 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1631 
+   IoU Class 12: 0.1412 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3314 
+   IoU Class 16: 0.0046 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1061 
+   IoU Class 19: 0.0808 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18, 19][0, 6, 7]
+*** Epoch 132/10000 ***
+Learning rate: 8.682e-05 
+
+Training loss: 0.0426 
+
+Validation loss: 0.9081 
+Avg validation loss: 0.9085 
+   acc_score: 0.9944 
+   f1_score: 0.9114 
+   iou_score: 0.8785 
+   mean_iou: 0.0919 
+   validCE: 0.0272 
+
+Per-class IoU:
+   IoU Class 0: 0.8232 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1502 
+   IoU Class 5: 0.0047 
+   IoU Class 6: 0.0481 
+   IoU Class 7: 0.0672 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0031 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1599 
+   IoU Class 12: 0.1420 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3335 
+   IoU Class 16: 0.0068 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1064 
+   IoU Class 19: 0.0852 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 133/10000 ***
+Learning rate: 8.662e-05 
+
+Training loss: 0.0369 
+
+Validation loss: 0.9074 
+Avg validation loss: 0.9081 
+   acc_score: 0.9945 
+   f1_score: 0.9152 
+   iou_score: 0.8817 
+   mean_iou: 0.0926 
+   validCE: 0.0263 
+
+Per-class IoU:
+   IoU Class 0: 0.8271 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1504 
+   IoU Class 5: 0.0054 
+   IoU Class 6: 0.0487 
+   IoU Class 7: 0.0679 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0037 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1614 
+   IoU Class 12: 0.1432 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3354 
+   IoU Class 16: 0.0069 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1104 
+   IoU Class 19: 0.0843 
+   IoU Class 20: 0.0000 
+
+[0, 4][0, 4]
+*** Epoch 134/10000 ***
+Learning rate: 8.641e-05 
+
+Training loss: 0.0379 
+
+Validation loss: 0.9075 
+Avg validation loss: 0.9077 
+   acc_score: 0.9947 
+   f1_score: 0.9170 
+   iou_score: 0.8853 
+   mean_iou: 0.0925 
+   validCE: 0.0267 
+
+Per-class IoU:
+   IoU Class 0: 0.8249 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1497 
+   IoU Class 5: 0.0072 
+   IoU Class 6: 0.0461 
+   IoU Class 7: 0.0674 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1645 
+   IoU Class 12: 0.1417 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3371 
+   IoU Class 16: 0.0060 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1079 
+   IoU Class 19: 0.0854 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 135/10000 ***
+Learning rate: 8.620e-05 
+
+Training loss: 0.0339 
+
+Validation loss: 0.9072 
+Avg validation loss: 0.9074 
+   acc_score: 0.9949 
+   f1_score: 0.9182 
+   iou_score: 0.8868 
+   mean_iou: 0.0928 
+   validCE: 0.0262 
+
+Per-class IoU:
+   IoU Class 0: 0.8254 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1523 
+   IoU Class 5: 0.0079 
+   IoU Class 6: 0.0483 
+   IoU Class 7: 0.0676 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1639 
+   IoU Class 12: 0.1413 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3380 
+   IoU Class 16: 0.0054 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1081 
+   IoU Class 19: 0.0856 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 136/10000 ***
+Learning rate: 8.600e-05 
+
+Training loss: 0.0364 
+
+Validation loss: 0.9071 
+Avg validation loss: 0.9073 
+   acc_score: 0.9949 
+   f1_score: 0.9197 
+   iou_score: 0.8880 
+   mean_iou: 0.0929 
+   validCE: 0.0263 
+
+Per-class IoU:
+   IoU Class 0: 0.8244 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1526 
+   IoU Class 5: 0.0078 
+   IoU Class 6: 0.0457 
+   IoU Class 7: 0.0666 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1685 
+   IoU Class 12: 0.1414 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3401 
+   IoU Class 16: 0.0054 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1091 
+   IoU Class 19: 0.0844 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 137/10000 ***
+Learning rate: 8.579e-05 
+
+Training loss: 0.0388 
+
+Validation loss: 0.9064 
+Avg validation loss: 0.9069 
+   acc_score: 0.9959 
+   f1_score: 0.9361 
+   iou_score: 0.9017 
+   mean_iou: 0.0936 
+   validCE: 0.0244 
+
+Per-class IoU:
+   IoU Class 0: 0.8234 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1516 
+   IoU Class 5: 0.0097 
+   IoU Class 6: 0.0450 
+   IoU Class 7: 0.0650 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0045 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1657 
+   IoU Class 12: 0.1529 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3377 
+   IoU Class 16: 0.0055 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1223 
+   IoU Class 19: 0.0827 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 138/10000 ***
+Learning rate: 8.558e-05 
+
+Training loss: 0.0345 
+
+Validation loss: 0.9075 
+Avg validation loss: 0.9070 
+   acc_score: 0.9950 
+   f1_score: 0.9218 
+   iou_score: 0.8884 
+   mean_iou: 0.0925 
+   validCE: 0.0263 
+
+Per-class IoU:
+   IoU Class 0: 0.8236 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1542 
+   IoU Class 5: 0.0087 
+   IoU Class 6: 0.0407 
+   IoU Class 7: 0.0662 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0031 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1620 
+   IoU Class 12: 0.1508 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3360 
+   IoU Class 16: 0.0054 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1077 
+   IoU Class 19: 0.0831 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 139/10000 ***
+Learning rate: 8.537e-05 
+
+Training loss: 0.0357 
+
+Validation loss: 0.9073 
+Avg validation loss: 0.9071 
+   acc_score: 0.9955 
+   f1_score: 0.9292 
+   iou_score: 0.8954 
+   mean_iou: 0.0927 
+   validCE: 0.0256 
+
+Per-class IoU:
+   IoU Class 0: 0.8214 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1549 
+   IoU Class 5: 0.0078 
+   IoU Class 6: 0.0423 
+   IoU Class 7: 0.0652 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0032 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1613 
+   IoU Class 12: 0.1521 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3356 
+   IoU Class 16: 0.0070 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1129 
+   IoU Class 19: 0.0834 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 140/10000 ***
+Learning rate: 8.515e-05 
+
+Training loss: 0.0527 
+
+Validation loss: 0.9070 
+Avg validation loss: 0.9073 
+   acc_score: 0.9950 
+   f1_score: 0.9222 
+   iou_score: 0.8874 
+   mean_iou: 0.0930 
+   validCE: 0.0260 
+
+Per-class IoU:
+   IoU Class 0: 0.8255 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1550 
+   IoU Class 5: 0.0057 
+   IoU Class 6: 0.0490 
+   IoU Class 7: 0.0685 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0033 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1651 
+   IoU Class 12: 0.1495 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3321 
+   IoU Class 16: 0.0068 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1064 
+   IoU Class 19: 0.0853 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 141/10000 ***
+Learning rate: 8.494e-05 
+
+Training loss: 0.0350 
+
+Validation loss: 0.9064 
+Avg validation loss: 0.9069 
+   acc_score: 0.9958 
+   f1_score: 0.9364 
+   iou_score: 0.9011 
+   mean_iou: 0.0936 
+   validCE: 0.0244 
+
+Per-class IoU:
+   IoU Class 0: 0.8228 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1494 
+   IoU Class 5: 0.0080 
+   IoU Class 6: 0.0457 
+   IoU Class 7: 0.0652 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0053 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1678 
+   IoU Class 12: 0.1517 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3383 
+   IoU Class 16: 0.0068 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1222 
+   IoU Class 19: 0.0834 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 142/10000 ***
+Learning rate: 8.472e-05 
+
+Training loss: 0.0319 
+
+Validation loss: 0.9062 
+Avg validation loss: 0.9065 
+   acc_score: 0.9957 
+   f1_score: 0.9333 
+   iou_score: 0.8991 
+   mean_iou: 0.0938 
+   validCE: 0.0244 
+
+Per-class IoU:
+   IoU Class 0: 0.8210 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1467 
+   IoU Class 5: 0.0134 
+   IoU Class 6: 0.0447 
+   IoU Class 7: 0.0650 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0039 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1682 
+   IoU Class 12: 0.1496 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3418 
+   IoU Class 16: 0.0096 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1228 
+   IoU Class 19: 0.0837 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 143/10000 ***
+Learning rate: 8.451e-05 
+
+Training loss: 0.0341 
+
+Validation loss: 0.9078 
+Avg validation loss: 0.9068 
+   acc_score: 0.9953 
+   f1_score: 0.9261 
+   iou_score: 0.8917 
+   mean_iou: 0.0922 
+   validCE: 0.0256 
+
+Per-class IoU:
+   IoU Class 0: 0.8187 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1489 
+   IoU Class 5: 0.0083 
+   IoU Class 6: 0.0436 
+   IoU Class 7: 0.0653 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0035 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1580 
+   IoU Class 12: 0.1479 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3346 
+   IoU Class 16: 0.0071 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1147 
+   IoU Class 19: 0.0858 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 144/10000 ***
+Learning rate: 8.429e-05 
+
+Training loss: 0.0367 
+
+Validation loss: 0.9069 
+Avg validation loss: 0.9069 
+   acc_score: 0.9949 
+   f1_score: 0.9223 
+   iou_score: 0.8865 
+   mean_iou: 0.0931 
+   validCE: 0.0253 
+
+Per-class IoU:
+   IoU Class 0: 0.8246 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1513 
+   IoU Class 5: 0.0091 
+   IoU Class 6: 0.0469 
+   IoU Class 7: 0.0675 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0035 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1604 
+   IoU Class 12: 0.1515 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3348 
+   IoU Class 16: 0.0069 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1145 
+   IoU Class 19: 0.0846 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 145/10000 ***
+Learning rate: 8.407e-05 
+
+Training loss: 0.0301 
+
+Validation loss: 0.9084 
+Avg validation loss: 0.9077 
+   acc_score: 0.9943 
+   f1_score: 0.9101 
+   iou_score: 0.8793 
+   mean_iou: 0.0916 
+   validCE: 0.0276 
+
+Per-class IoU:
+   IoU Class 0: 0.8217 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1532 
+   IoU Class 5: 0.0068 
+   IoU Class 6: 0.0470 
+   IoU Class 7: 0.0682 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0030 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1569 
+   IoU Class 12: 0.1422 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3337 
+   IoU Class 16: 0.0051 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1015 
+   IoU Class 19: 0.0845 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15][0, 12]
+*** Epoch 146/10000 ***
+Learning rate: 8.385e-05 
+
+Training loss: 0.0342 
+
+Validation loss: 0.9072 
+Avg validation loss: 0.9075 
+   acc_score: 0.9948 
+   f1_score: 0.9184 
+   iou_score: 0.8865 
+   mean_iou: 0.0928 
+   validCE: 0.0267 
+
+Per-class IoU:
+   IoU Class 0: 0.8237 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1521 
+   IoU Class 5: 0.0076 
+   IoU Class 6: 0.0484 
+   IoU Class 7: 0.0658 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0044 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1618 
+   IoU Class 12: 0.1488 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3369 
+   IoU Class 16: 0.0052 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1071 
+   IoU Class 19: 0.0878 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 18][0, 6, 7]
+*** Epoch 147/10000 ***
+Learning rate: 8.363e-05 
+
+Training loss: 0.0365 
+
+Validation loss: 0.9077 
+Avg validation loss: 0.9077 
+   acc_score: 0.9948 
+   f1_score: 0.9177 
+   iou_score: 0.8855 
+   mean_iou: 0.0923 
+   validCE: 0.0271 
+
+Per-class IoU:
+   IoU Class 0: 0.8237 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1538 
+   IoU Class 5: 0.0054 
+   IoU Class 6: 0.0476 
+   IoU Class 7: 0.0684 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0037 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1606 
+   IoU Class 12: 0.1460 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3330 
+   IoU Class 16: 0.0055 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1040 
+   IoU Class 19: 0.0871 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 148/10000 ***
+Learning rate: 8.341e-05 
+
+Training loss: 0.0341 
+
+Validation loss: 0.9082 
+Avg validation loss: 0.9077 
+   acc_score: 0.9952 
+   f1_score: 0.9236 
+   iou_score: 0.8912 
+   mean_iou: 0.0918 
+   validCE: 0.0270 
+
+Per-class IoU:
+   IoU Class 0: 0.8188 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1501 
+   IoU Class 5: 0.0053 
+   IoU Class 6: 0.0390 
+   IoU Class 7: 0.0633 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0029 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1635 
+   IoU Class 12: 0.1479 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3332 
+   IoU Class 16: 0.0079 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1102 
+   IoU Class 19: 0.0856 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 149/10000 ***
+Learning rate: 8.319e-05 
+
+Training loss: 0.0324 
+
+Validation loss: 0.9059 
+Avg validation loss: 0.9073 
+   acc_score: 0.9948 
+   f1_score: 0.9174 
+   iou_score: 0.8878 
+   mean_iou: 0.0941 
+   validCE: 0.0259 
+
+Per-class IoU:
+   IoU Class 0: 0.8289 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1519 
+   IoU Class 5: 0.0093 
+   IoU Class 6: 0.0454 
+   IoU Class 7: 0.0671 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0037 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1687 
+   IoU Class 12: 0.1498 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3432 
+   IoU Class 16: 0.0099 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1114 
+   IoU Class 19: 0.0865 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 150/10000 ***
+Learning rate: 8.296e-05 
+
+Training loss: 0.0358 
+
+Validation loss: 0.9077 
+Avg validation loss: 0.9073 
+   acc_score: 0.9949 
+   f1_score: 0.9195 
+   iou_score: 0.8870 
+   mean_iou: 0.0923 
+   validCE: 0.0262 
+
+Per-class IoU:
+   IoU Class 0: 0.8220 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1514 
+   IoU Class 5: 0.0076 
+   IoU Class 6: 0.0406 
+   IoU Class 7: 0.0659 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0030 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1618 
+   IoU Class 12: 0.1459 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3351 
+   IoU Class 16: 0.0079 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1101 
+   IoU Class 19: 0.0859 
+   IoU Class 20: 0.0000 
+
+[0, 12, 15][0, 12]
+*** Epoch 151/10000 ***
+Learning rate: 8.273e-05 
+
+Training loss: 0.0343 
+
+Validation loss: 0.9067 
+Avg validation loss: 0.9068 
+   acc_score: 0.9951 
+   f1_score: 0.9226 
+   iou_score: 0.8892 
+   mean_iou: 0.0933 
+   validCE: 0.0251 
+
+Per-class IoU:
+   IoU Class 0: 0.8242 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1526 
+   IoU Class 5: 0.0110 
+   IoU Class 6: 0.0468 
+   IoU Class 7: 0.0673 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0030 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1604 
+   IoU Class 12: 0.1508 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3376 
+   IoU Class 16: 0.0076 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1126 
+   IoU Class 19: 0.0854 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 152/10000 ***
+Learning rate: 8.251e-05 
+
+Training loss: 0.0325 
+
+Validation loss: 0.9065 
+Avg validation loss: 0.9070 
+   acc_score: 0.9949 
+   f1_score: 0.9181 
+   iou_score: 0.8873 
+   mean_iou: 0.0935 
+   validCE: 0.0257 
+
+Per-class IoU:
+   IoU Class 0: 0.8267 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1512 
+   IoU Class 5: 0.0149 
+   IoU Class 6: 0.0399 
+   IoU Class 7: 0.0665 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0031 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1607 
+   IoU Class 12: 0.1534 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3409 
+   IoU Class 16: 0.0077 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1114 
+   IoU Class 19: 0.0868 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 153/10000 ***
+Learning rate: 8.228e-05 
+
+Training loss: 0.0351 
+
+Validation loss: 0.9067 
+Avg validation loss: 0.9066 
+   acc_score: 0.9951 
+   f1_score: 0.9227 
+   iou_score: 0.8911 
+   mean_iou: 0.0933 
+   validCE: 0.0252 
+
+Per-class IoU:
+   IoU Class 0: 0.8249 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1500 
+   IoU Class 5: 0.0103 
+   IoU Class 6: 0.0413 
+   IoU Class 7: 0.0660 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0034 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1647 
+   IoU Class 12: 0.1498 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3419 
+   IoU Class 16: 0.0086 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1146 
+   IoU Class 19: 0.0834 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 154/10000 ***
+Learning rate: 8.205e-05 
+
+Training loss: 0.0323 
+
+Validation loss: 0.9068 
+Avg validation loss: 0.9067 
+   acc_score: 0.9955 
+   f1_score: 0.9278 
+   iou_score: 0.8955 
+   mean_iou: 0.0932 
+   validCE: 0.0245 
+
+Per-class IoU:
+   IoU Class 0: 0.8244 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1508 
+   IoU Class 5: 0.0120 
+   IoU Class 6: 0.0428 
+   IoU Class 7: 0.0664 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1627 
+   IoU Class 12: 0.1496 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3398 
+   IoU Class 16: 0.0072 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1167 
+   IoU Class 19: 0.0808 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 155/10000 ***
+Learning rate: 8.182e-05 
+
+Training loss: 0.0322 
+
+Validation loss: 0.9058 
+Avg validation loss: 0.9064 
+   acc_score: 0.9953 
+   f1_score: 0.9254 
+   iou_score: 0.8936 
+   mean_iou: 0.0942 
+   validCE: 0.0244 
+
+Per-class IoU:
+   IoU Class 0: 0.8300 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1529 
+   IoU Class 5: 0.0122 
+   IoU Class 6: 0.0464 
+   IoU Class 7: 0.0674 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0048 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1606 
+   IoU Class 12: 0.1540 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3417 
+   IoU Class 16: 0.0090 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1143 
+   IoU Class 19: 0.0844 
+   IoU Class 20: 0.0000 
+
+[0, 4, 19][0, 4]
+*** Epoch 156/10000 ***
+Learning rate: 8.159e-05 
+
+Training loss: 0.0300 
+
+Validation loss: 0.9066 
+Avg validation loss: 0.9064 
+   acc_score: 0.9957 
+   f1_score: 0.9329 
+   iou_score: 0.8999 
+   mean_iou: 0.0934 
+   validCE: 0.0247 
+
+Per-class IoU:
+   IoU Class 0: 0.8250 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1524 
+   IoU Class 5: 0.0068 
+   IoU Class 6: 0.0467 
+   IoU Class 7: 0.0657 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0041 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1611 
+   IoU Class 12: 0.1522 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3403 
+   IoU Class 16: 0.0091 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1153 
+   IoU Class 19: 0.0825 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 157/10000 ***
+Learning rate: 8.136e-05 
+
+Training loss: 0.0280 
+
+Validation loss: 0.9067 
+Avg validation loss: 0.9064 
+   acc_score: 0.9954 
+   f1_score: 0.9263 
+   iou_score: 0.8939 
+   mean_iou: 0.0933 
+   validCE: 0.0245 
+
+Per-class IoU:
+   IoU Class 0: 0.8250 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1525 
+   IoU Class 5: 0.0114 
+   IoU Class 6: 0.0406 
+   IoU Class 7: 0.0651 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1592 
+   IoU Class 12: 0.1499 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3407 
+   IoU Class 16: 0.0091 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1177 
+   IoU Class 19: 0.0847 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18, 19][0, 6, 7]
+*** Epoch 158/10000 ***
+Learning rate: 8.112e-05 
+
+Training loss: 0.0366 
+
+Validation loss: 0.9060 
+Avg validation loss: 0.9064 
+   acc_score: 0.9953 
+   f1_score: 0.9269 
+   iou_score: 0.8927 
+   mean_iou: 0.0940 
+   validCE: 0.0242 
+
+Per-class IoU:
+   IoU Class 0: 0.8290 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1539 
+   IoU Class 5: 0.0064 
+   IoU Class 6: 0.0477 
+   IoU Class 7: 0.0672 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0069 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1658 
+   IoU Class 12: 0.1520 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3390 
+   IoU Class 16: 0.0080 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1135 
+   IoU Class 19: 0.0836 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 12, 18][0, 6, 7]
+*** Epoch 159/10000 ***
+Learning rate: 8.089e-05 
+
+Training loss: 0.0400 
+
+Validation loss: 0.9064 
+Avg validation loss: 0.9064 
+   acc_score: 0.9953 
+   f1_score: 0.9254 
+   iou_score: 0.8936 
+   mean_iou: 0.0936 
+   validCE: 0.0245 
+
+Per-class IoU:
+   IoU Class 0: 0.8266 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1529 
+   IoU Class 5: 0.0046 
+   IoU Class 6: 0.0494 
+   IoU Class 7: 0.0692 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0063 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1668 
+   IoU Class 12: 0.1483 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3422 
+   IoU Class 16: 0.0075 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1126 
+   IoU Class 19: 0.0791 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 160/10000 ***
+Learning rate: 8.065e-05 
+
+Training loss: 0.0285 
+
+Validation loss: 0.9065 
+Avg validation loss: 0.9063 
+   acc_score: 0.9952 
+   f1_score: 0.9225 
+   iou_score: 0.8926 
+   mean_iou: 0.0935 
+   validCE: 0.0253 
+
+Per-class IoU:
+   IoU Class 0: 0.8263 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1532 
+   IoU Class 5: 0.0057 
+   IoU Class 6: 0.0471 
+   IoU Class 7: 0.0676 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0053 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1652 
+   IoU Class 12: 0.1451 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3455 
+   IoU Class 16: 0.0087 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1106 
+   IoU Class 19: 0.0828 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 161/10000 ***
+Learning rate: 8.042e-05 
+
+Training loss: 0.0332 
+
+Validation loss: 0.9062 
+Avg validation loss: 0.9064 
+   acc_score: 0.9954 
+   f1_score: 0.9265 
+   iou_score: 0.8941 
+   mean_iou: 0.0938 
+   validCE: 0.0247 
+
+Per-class IoU:
+   IoU Class 0: 0.8275 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1512 
+   IoU Class 5: 0.0061 
+   IoU Class 6: 0.0470 
+   IoU Class 7: 0.0670 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0038 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1659 
+   IoU Class 12: 0.1527 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3449 
+   IoU Class 16: 0.0096 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1103 
+   IoU Class 19: 0.0846 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 162/10000 ***
+Learning rate: 8.018e-05 
+
+Training loss: 0.0302 
+
+Validation loss: 0.9058 
+Avg validation loss: 0.9061 
+   acc_score: 0.9954 
+   f1_score: 0.9274 
+   iou_score: 0.8936 
+   mean_iou: 0.0942 
+   validCE: 0.0240 
+
+Per-class IoU:
+   IoU Class 0: 0.8291 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1522 
+   IoU Class 5: 0.0069 
+   IoU Class 6: 0.0506 
+   IoU Class 7: 0.0693 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0055 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1639 
+   IoU Class 12: 0.1514 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3425 
+   IoU Class 16: 0.0082 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1148 
+   IoU Class 19: 0.0847 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 163/10000 ***
+Learning rate: 7.994e-05 
+
+Training loss: 0.0306 
+
+Validation loss: 0.9049 
+Avg validation loss: 0.9056 
+   acc_score: 0.9952 
+   f1_score: 0.9247 
+   iou_score: 0.8924 
+   mean_iou: 0.0951 
+   validCE: 0.0238 
+
+Per-class IoU:
+   IoU Class 0: 0.8349 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1545 
+   IoU Class 5: 0.0075 
+   IoU Class 6: 0.0541 
+   IoU Class 7: 0.0697 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0057 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1687 
+   IoU Class 12: 0.1544 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3450 
+   IoU Class 16: 0.0077 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1124 
+   IoU Class 19: 0.0835 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 164/10000 ***
+Learning rate: 7.970e-05 
+
+Training loss: 0.0273 
+
+Validation loss: 0.9044 
+Avg validation loss: 0.9050 
+   acc_score: 0.9954 
+   f1_score: 0.9264 
+   iou_score: 0.8948 
+   mean_iou: 0.0956 
+   validCE: 0.0235 
+
+Per-class IoU:
+   IoU Class 0: 0.8370 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1545 
+   IoU Class 5: 0.0100 
+   IoU Class 6: 0.0553 
+   IoU Class 7: 0.0687 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0055 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1693 
+   IoU Class 12: 0.1530 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3479 
+   IoU Class 16: 0.0093 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1139 
+   IoU Class 19: 0.0839 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 165/10000 ***
+Learning rate: 7.946e-05 
+
+Training loss: 0.0284 
+
+Validation loss: 0.9058 
+Avg validation loss: 0.9050 
+   acc_score: 0.9949 
+   f1_score: 0.9186 
+   iou_score: 0.8890 
+   mean_iou: 0.0942 
+   validCE: 0.0250 
+
+Per-class IoU:
+   IoU Class 0: 0.8328 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1547 
+   IoU Class 5: 0.0107 
+   IoU Class 6: 0.0495 
+   IoU Class 7: 0.0684 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0058 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1652 
+   IoU Class 12: 0.1463 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3451 
+   IoU Class 16: 0.0100 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1080 
+   IoU Class 19: 0.0817 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 166/10000 ***
+Learning rate: 7.922e-05 
+
+Training loss: 0.0301 
+
+Validation loss: 0.9069 
+Avg validation loss: 0.9057 
+   acc_score: 0.9950 
+   f1_score: 0.9198 
+   iou_score: 0.8889 
+   mean_iou: 0.0931 
+   validCE: 0.0256 
+
+Per-class IoU:
+   IoU Class 0: 0.8293 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1554 
+   IoU Class 5: 0.0086 
+   IoU Class 6: 0.0459 
+   IoU Class 7: 0.0697 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0035 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1616 
+   IoU Class 12: 0.1450 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3401 
+   IoU Class 16: 0.0077 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1080 
+   IoU Class 19: 0.0812 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 167/10000 ***
+Learning rate: 7.898e-05 
+
+Training loss: 0.0279 
+
+Validation loss: 0.9065 
+Avg validation loss: 0.9064 
+   acc_score: 0.9952 
+   f1_score: 0.9226 
+   iou_score: 0.8924 
+   mean_iou: 0.0935 
+   validCE: 0.0249 
+
+Per-class IoU:
+   IoU Class 0: 0.8271 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1548 
+   IoU Class 5: 0.0092 
+   IoU Class 6: 0.0467 
+   IoU Class 7: 0.0696 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0037 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1625 
+   IoU Class 12: 0.1455 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3416 
+   IoU Class 16: 0.0084 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1114 
+   IoU Class 19: 0.0825 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 168/10000 ***
+Learning rate: 7.873e-05 
+
+Training loss: 0.0287 
+
+Validation loss: 0.9053 
+Avg validation loss: 0.9062 
+   acc_score: 0.9950 
+   f1_score: 0.9183 
+   iou_score: 0.8894 
+   mean_iou: 0.0947 
+   validCE: 0.0248 
+
+Per-class IoU:
+   IoU Class 0: 0.8316 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1526 
+   IoU Class 5: 0.0137 
+   IoU Class 6: 0.0482 
+   IoU Class 7: 0.0680 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0044 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1674 
+   IoU Class 12: 0.1491 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3468 
+   IoU Class 16: 0.0116 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1118 
+   IoU Class 19: 0.0829 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 169/10000 ***
+Learning rate: 7.849e-05 
+
+Training loss: 0.0278 
+
+Validation loss: 0.9049 
+Avg validation loss: 0.9056 
+   acc_score: 0.9950 
+   f1_score: 0.9202 
+   iou_score: 0.8914 
+   mean_iou: 0.0951 
+   validCE: 0.0244 
+
+Per-class IoU:
+   IoU Class 0: 0.8349 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1520 
+   IoU Class 5: 0.0120 
+   IoU Class 6: 0.0464 
+   IoU Class 7: 0.0676 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0049 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1705 
+   IoU Class 12: 0.1474 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3492 
+   IoU Class 16: 0.0139 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1130 
+   IoU Class 19: 0.0861 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 170/10000 ***
+Learning rate: 7.824e-05 
+
+Training loss: 0.0355 
+
+Validation loss: 0.9048 
+Avg validation loss: 0.9050 
+   acc_score: 0.9954 
+   f1_score: 0.9280 
+   iou_score: 0.8969 
+   mean_iou: 0.0952 
+   validCE: 0.0236 
+
+Per-class IoU:
+   IoU Class 0: 0.8334 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1552 
+   IoU Class 5: 0.0111 
+   IoU Class 6: 0.0483 
+   IoU Class 7: 0.0693 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1654 
+   IoU Class 12: 0.1510 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3468 
+   IoU Class 16: 0.0090 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1175 
+   IoU Class 19: 0.0890 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 12, 18, 19][0, 6, 7]
+*** Epoch 171/10000 ***
+Learning rate: 7.800e-05 
+
+Training loss: 0.0298 
+
+Validation loss: 0.9069 
+Avg validation loss: 0.9055 
+   acc_score: 0.9954 
+   f1_score: 0.9283 
+   iou_score: 0.8935 
+   mean_iou: 0.0931 
+   validCE: 0.0248 
+
+Per-class IoU:
+   IoU Class 0: 0.8270 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1538 
+   IoU Class 5: 0.0047 
+   IoU Class 6: 0.0446 
+   IoU Class 7: 0.0681 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0025 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1603 
+   IoU Class 12: 0.1574 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3389 
+   IoU Class 16: 0.0053 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1096 
+   IoU Class 19: 0.0830 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 172/10000 ***
+Learning rate: 7.775e-05 
+
+Training loss: 0.0313 
+
+Validation loss: 0.9047 
+Avg validation loss: 0.9055 
+   acc_score: 0.9961 
+   f1_score: 0.9384 
+   iou_score: 0.9058 
+   mean_iou: 0.0953 
+   validCE: 0.0229 
+
+Per-class IoU:
+   IoU Class 0: 0.8354 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1519 
+   IoU Class 5: 0.0082 
+   IoU Class 6: 0.0486 
+   IoU Class 7: 0.0685 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1653 
+   IoU Class 12: 0.1573 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3464 
+   IoU Class 16: 0.0094 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1210 
+   IoU Class 19: 0.0847 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 173/10000 ***
+Learning rate: 7.750e-05 
+
+Training loss: 0.0266 
+
+Validation loss: 0.9050 
+Avg validation loss: 0.9055 
+   acc_score: 0.9953 
+   f1_score: 0.9260 
+   iou_score: 0.8952 
+   mean_iou: 0.0950 
+   validCE: 0.0236 
+
+Per-class IoU:
+   IoU Class 0: 0.8355 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1555 
+   IoU Class 5: 0.0083 
+   IoU Class 6: 0.0513 
+   IoU Class 7: 0.0694 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0033 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1651 
+   IoU Class 12: 0.1521 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3447 
+   IoU Class 16: 0.0090 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1155 
+   IoU Class 19: 0.0852 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 174/10000 ***
+Learning rate: 7.725e-05 
+
+Training loss: 0.0361 
+
+Validation loss: 0.9055 
+Avg validation loss: 0.9051 
+   acc_score: 0.9951 
+   f1_score: 0.9216 
+   iou_score: 0.8908 
+   mean_iou: 0.0945 
+   validCE: 0.0245 
+
+Per-class IoU:
+   IoU Class 0: 0.8318 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1521 
+   IoU Class 5: 0.0110 
+   IoU Class 6: 0.0504 
+   IoU Class 7: 0.0677 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0052 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1652 
+   IoU Class 12: 0.1486 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3448 
+   IoU Class 16: 0.0119 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1127 
+   IoU Class 19: 0.0820 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 15, 18][0, 6, 7]
+*** Epoch 175/10000 ***
+Learning rate: 7.700e-05 
+
+Training loss: 0.0275 
+
+Validation loss: 0.9047 
+Avg validation loss: 0.9051 
+   acc_score: 0.9957 
+   f1_score: 0.9315 
+   iou_score: 0.9004 
+   mean_iou: 0.0953 
+   validCE: 0.0229 
+
+Per-class IoU:
+   IoU Class 0: 0.8325 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1524 
+   IoU Class 5: 0.0164 
+   IoU Class 6: 0.0458 
+   IoU Class 7: 0.0664 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1674 
+   IoU Class 12: 0.1506 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3486 
+   IoU Class 16: 0.0126 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1217 
+   IoU Class 19: 0.0826 
+   IoU Class 20: 0.0000 
+
+[0, 15, 16][0, 9, 15, 16]
+*** Epoch 176/10000 ***
+Learning rate: 7.675e-05 
+
+Training loss: 0.0278 
+
+Validation loss: 0.9052 
+Avg validation loss: 0.9051 
+   acc_score: 0.9951 
+   f1_score: 0.9227 
+   iou_score: 0.8916 
+   mean_iou: 0.0948 
+   validCE: 0.0236 
+
+Per-class IoU:
+   IoU Class 0: 0.8376 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1554 
+   IoU Class 5: 0.0085 
+   IoU Class 6: 0.0498 
+   IoU Class 7: 0.0680 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0045 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1663 
+   IoU Class 12: 0.1530 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3445 
+   IoU Class 16: 0.0081 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1133 
+   IoU Class 19: 0.0815 
+   IoU Class 20: 0.0000 
+
+[0, 7, 18][0, 6, 7]
+*** Epoch 177/10000 ***
+Learning rate: 7.650e-05 
+
+Training loss: 0.0276 
+
+Validation loss: 0.9046 
+Avg validation loss: 0.9048 
+   acc_score: 0.9954 
+   f1_score: 0.9275 
+   iou_score: 0.8968 
+   mean_iou: 0.0954 
+   validCE: 0.0232 
+
+Per-class IoU:
+   IoU Class 0: 0.8380 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1551 
+   IoU Class 5: 0.0078 
+   IoU Class 6: 0.0484 
+   IoU Class 7: 0.0682 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1694 
+   IoU Class 12: 0.1555 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3484 
+   IoU Class 16: 0.0100 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1154 
+   IoU Class 19: 0.0824 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 178/10000 ***
+Learning rate: 7.624e-05 
+
+Training loss: 0.0291 
+
+Validation loss: 0.9054 
+Avg validation loss: 0.9051 
+   acc_score: 0.9955 
+   f1_score: 0.9289 
+   iou_score: 0.8963 
+   mean_iou: 0.0946 
+   validCE: 0.0239 
+
+Per-class IoU:
+   IoU Class 0: 0.8336 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1559 
+   IoU Class 5: 0.0062 
+   IoU Class 6: 0.0503 
+   IoU Class 7: 0.0691 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0036 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1630 
+   IoU Class 12: 0.1568 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3438 
+   IoU Class 16: 0.0067 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1140 
+   IoU Class 19: 0.0836 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 179/10000 ***
+Learning rate: 7.599e-05 
+
+Training loss: 0.0294 
+
+Validation loss: 0.9051 
+Avg validation loss: 0.9050 
+   acc_score: 0.9952 
+   f1_score: 0.9238 
+   iou_score: 0.8917 
+   mean_iou: 0.0949 
+   validCE: 0.0238 
+
+Per-class IoU:
+   IoU Class 0: 0.8366 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1538 
+   IoU Class 5: 0.0079 
+   IoU Class 6: 0.0526 
+   IoU Class 7: 0.0712 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0043 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1682 
+   IoU Class 12: 0.1566 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3428 
+   IoU Class 16: 0.0073 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1119 
+   IoU Class 19: 0.0807 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 180/10000 ***
+Learning rate: 7.574e-05 
+
+Training loss: 0.0281 
+
+Validation loss: 0.9052 
+Avg validation loss: 0.9052 
+   acc_score: 0.9953 
+   f1_score: 0.9257 
+   iou_score: 0.8943 
+   mean_iou: 0.0948 
+   validCE: 0.0240 
+
+Per-class IoU:
+   IoU Class 0: 0.8353 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1565 
+   IoU Class 5: 0.0092 
+   IoU Class 6: 0.0503 
+   IoU Class 7: 0.0698 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0041 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1663 
+   IoU Class 12: 0.1520 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3444 
+   IoU Class 16: 0.0065 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1126 
+   IoU Class 19: 0.0844 
+   IoU Class 20: 0.0000 
+
+[0, 15][0, 9, 15, 16]
+*** Epoch 181/10000 ***
+Learning rate: 7.548e-05 
+
+Training loss: 0.0292 
+
+Validation loss: 0.9055 
+Avg validation loss: 0.9052 
+   acc_score: 0.9949 
+   f1_score: 0.9204 
+   iou_score: 0.8899 
+   mean_iou: 0.0945 
+   validCE: 0.0246 
+
+Per-class IoU:
+   IoU Class 0: 0.8347 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1552 
+   IoU Class 5: 0.0072 
+   IoU Class 6: 0.0477 
+   IoU Class 7: 0.0697 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0049 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1670 
+   IoU Class 12: 0.1502 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3448 
+   IoU Class 16: 0.0085 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1095 
+   IoU Class 19: 0.0860 
+   IoU Class 20: 0.0000 
+
+[0, 11, 12, 15, 18][0, 12]
+*** Epoch 182/10000 ***
+Learning rate: 7.522e-05 
+
+Training loss: 0.0285 
+
+Validation loss: 0.9050 
+Avg validation loss: 0.9052 
+   acc_score: 0.9958 
+   f1_score: 0.9333 
+   iou_score: 0.9013 
+   mean_iou: 0.0950 
+   validCE: 0.0232 
+
+Per-class IoU:
+   IoU Class 0: 0.8339 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1556 
+   IoU Class 5: 0.0082 
+   IoU Class 6: 0.0478 
+   IoU Class 7: 0.0691 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0034 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1653 
+   IoU Class 12: 0.1524 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3440 
+   IoU Class 16: 0.0084 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1204 
+   IoU Class 19: 0.0862 
+   IoU Class 20: 0.0000 
+
+[0, 15, 16][0, 9, 15, 16]
+*** Epoch 183/10000 ***
+Learning rate: 7.497e-05 
+
+Training loss: 0.0282 
+
+Validation loss: 0.9074 
+Avg validation loss: 0.9059 
+   acc_score: 0.9953 
+   f1_score: 0.9243 
+   iou_score: 0.8908 
+   mean_iou: 0.0926 
+   validCE: 0.0254 
+
+Per-class IoU:
+   IoU Class 0: 0.8256 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1559 
+   IoU Class 5: 0.0064 
+   IoU Class 6: 0.0442 
+   IoU Class 7: 0.0685 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0024 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1608 
+   IoU Class 12: 0.1509 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3343 
+   IoU Class 16: 0.0049 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1062 
+   IoU Class 19: 0.0850 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 184/10000 ***
+Learning rate: 7.471e-05 
+
+Training loss: 0.0316 
+
+Validation loss: 0.9067 
+Avg validation loss: 0.9064 
+   acc_score: 0.9954 
+   f1_score: 0.9281 
+   iou_score: 0.8950 
+   mean_iou: 0.0933 
+   validCE: 0.0247 
+
+Per-class IoU:
+   IoU Class 0: 0.8260 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1558 
+   IoU Class 5: 0.0103 
+   IoU Class 6: 0.0439 
+   IoU Class 7: 0.0679 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0034 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1604 
+   IoU Class 12: 0.1535 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3363 
+   IoU Class 16: 0.0041 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1121 
+   IoU Class 19: 0.0847 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 185/10000 ***
+Learning rate: 7.445e-05 
+
+Training loss: 0.0254 
+
+Validation loss: 0.9037 
+Avg validation loss: 0.9059 
+   acc_score: 0.9958 
+   f1_score: 0.9347 
+   iou_score: 0.9025 
+   mean_iou: 0.0963 
+   validCE: 0.0220 
+
+Per-class IoU:
+   IoU Class 0: 0.8371 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1529 
+   IoU Class 5: 0.0163 
+   IoU Class 6: 0.0528 
+   IoU Class 7: 0.0688 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0057 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1687 
+   IoU Class 12: 0.1555 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3476 
+   IoU Class 16: 0.0086 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1233 
+   IoU Class 19: 0.0849 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 186/10000 ***
+Learning rate: 7.419e-05 
+
+Training loss: 0.0259 
+
+Validation loss: 0.9046 
+Avg validation loss: 0.9050 
+   acc_score: 0.9954 
+   f1_score: 0.9268 
+   iou_score: 0.8955 
+   mean_iou: 0.0954 
+   validCE: 0.0231 
+
+Per-class IoU:
+   IoU Class 0: 0.8382 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1556 
+   IoU Class 5: 0.0108 
+   IoU Class 6: 0.0521 
+   IoU Class 7: 0.0695 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1660 
+   IoU Class 12: 0.1563 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3458 
+   IoU Class 16: 0.0059 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1138 
+   IoU Class 19: 0.0850 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 187/10000 ***
+Learning rate: 7.393e-05 
+
+Training loss: 0.0301 
+
+Validation loss: 0.9039 
+Avg validation loss: 0.9040 
+   acc_score: 0.9950 
+   f1_score: 0.9213 
+   iou_score: 0.8912 
+   mean_iou: 0.0961 
+   validCE: 0.0238 
+
+Per-class IoU:
+   IoU Class 0: 0.8409 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1561 
+   IoU Class 5: 0.0129 
+   IoU Class 6: 0.0543 
+   IoU Class 7: 0.0708 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1702 
+   IoU Class 12: 0.1574 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3463 
+   IoU Class 16: 0.0071 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1103 
+   IoU Class 19: 0.0879 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 188/10000 ***
+Learning rate: 7.367e-05 
+
+Training loss: 0.0262 
+
+Validation loss: 0.9044 
+Avg validation loss: 0.9043 
+   acc_score: 0.9951 
+   f1_score: 0.9220 
+   iou_score: 0.8919 
+   mean_iou: 0.0956 
+   validCE: 0.0235 
+
+Per-class IoU:
+   IoU Class 0: 0.8374 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1550 
+   IoU Class 5: 0.0093 
+   IoU Class 6: 0.0491 
+   IoU Class 7: 0.0711 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0062 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1684 
+   IoU Class 12: 0.1528 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3486 
+   IoU Class 16: 0.0080 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1136 
+   IoU Class 19: 0.0886 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 19][0, 19]
+*** Epoch 189/10000 ***
+Learning rate: 7.341e-05 
+
+Training loss: 0.0257 
+
+Validation loss: 0.9030 
+Avg validation loss: 0.9037 
+   acc_score: 0.9963 
+   f1_score: 0.9435 
+   iou_score: 0.9110 
+   mean_iou: 0.0970 
+   validCE: 0.0212 
+
+Per-class IoU:
+   IoU Class 0: 0.8374 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1544 
+   IoU Class 5: 0.0157 
+   IoU Class 6: 0.0514 
+   IoU Class 7: 0.0697 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0062 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1683 
+   IoU Class 12: 0.1590 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3494 
+   IoU Class 16: 0.0098 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1283 
+   IoU Class 19: 0.0878 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 190/10000 ***
+Learning rate: 7.315e-05 
+
+Training loss: 0.0261 
+
+Validation loss: 0.9027 
+Avg validation loss: 0.9034 
+   acc_score: 0.9957 
+   f1_score: 0.9314 
+   iou_score: 0.9013 
+   mean_iou: 0.0973 
+   validCE: 0.0218 
+
+Per-class IoU:
+   IoU Class 0: 0.8422 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1569 
+   IoU Class 5: 0.0198 
+   IoU Class 6: 0.0506 
+   IoU Class 7: 0.0705 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0058 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1692 
+   IoU Class 12: 0.1580 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3505 
+   IoU Class 16: 0.0112 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1204 
+   IoU Class 19: 0.0876 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 191/10000 ***
+Learning rate: 7.288e-05 
+
+Training loss: 0.0279 
+
+Validation loss: 0.9033 
+Avg validation loss: 0.9030 
+   acc_score: 0.9953 
+   f1_score: 0.9251 
+   iou_score: 0.8949 
+   mean_iou: 0.0967 
+   validCE: 0.0228 
+
+Per-class IoU:
+   IoU Class 0: 0.8405 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1570 
+   IoU Class 5: 0.0162 
+   IoU Class 6: 0.0549 
+   IoU Class 7: 0.0727 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0067 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1695 
+   IoU Class 12: 0.1533 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3457 
+   IoU Class 16: 0.0115 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1144 
+   IoU Class 19: 0.0874 
+   IoU Class 20: 0.0000 
+
+[0, 5, 15, 18][0, 5, 15, 18]
+*** Epoch 192/10000 ***
+Learning rate: 7.262e-05 
+
+Training loss: 0.0262 
+
+Validation loss: 0.9054 
+Avg validation loss: 0.9038 
+   acc_score: 0.9953 
+   f1_score: 0.9269 
+   iou_score: 0.8938 
+   mean_iou: 0.0946 
+   validCE: 0.0234 
+
+Per-class IoU:
+   IoU Class 0: 0.8307 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1565 
+   IoU Class 5: 0.0076 
+   IoU Class 6: 0.0513 
+   IoU Class 7: 0.0726 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0067 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1639 
+   IoU Class 12: 0.1522 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3387 
+   IoU Class 16: 0.0070 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1155 
+   IoU Class 19: 0.0843 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 193/10000 ***
+Learning rate: 7.235e-05 
+
+Training loss: 0.0250 
+
+Validation loss: 0.9061 
+Avg validation loss: 0.9049 
+   acc_score: 0.9953 
+   f1_score: 0.9264 
+   iou_score: 0.8936 
+   mean_iou: 0.0939 
+   validCE: 0.0238 
+
+Per-class IoU:
+   IoU Class 0: 0.8287 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1578 
+   IoU Class 5: 0.0055 
+   IoU Class 6: 0.0499 
+   IoU Class 7: 0.0731 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0052 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1592 
+   IoU Class 12: 0.1487 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3388 
+   IoU Class 16: 0.0062 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1136 
+   IoU Class 19: 0.0843 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 194/10000 ***
+Learning rate: 7.209e-05 
+
+Training loss: 0.0275 
+
+Validation loss: 0.9043 
+Avg validation loss: 0.9053 
+   acc_score: 0.9958 
+   f1_score: 0.9354 
+   iou_score: 0.9040 
+   mean_iou: 0.0957 
+   validCE: 0.0227 
+
+Per-class IoU:
+   IoU Class 0: 0.8327 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1550 
+   IoU Class 5: 0.0114 
+   IoU Class 6: 0.0467 
+   IoU Class 7: 0.0684 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0061 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1688 
+   IoU Class 12: 0.1533 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3477 
+   IoU Class 16: 0.0094 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1234 
+   IoU Class 19: 0.0861 
+   IoU Class 20: 0.0000 
+
+[0, 15, 16][0, 9, 15, 16]
+*** Epoch 195/10000 ***
+Learning rate: 7.182e-05 
+
+Training loss: 0.0247 
+
+Validation loss: 0.9037 
+Avg validation loss: 0.9047 
+   acc_score: 0.9954 
+   f1_score: 0.9285 
+   iou_score: 0.8986 
+   mean_iou: 0.0963 
+   validCE: 0.0227 
+
+Per-class IoU:
+   IoU Class 0: 0.8381 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1547 
+   IoU Class 5: 0.0111 
+   IoU Class 6: 0.0501 
+   IoU Class 7: 0.0695 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0048 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1712 
+   IoU Class 12: 0.1545 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3515 
+   IoU Class 16: 0.0091 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1207 
+   IoU Class 19: 0.0860 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 196/10000 ***
+Learning rate: 7.155e-05 
+
+Training loss: 0.0251 
+
+Validation loss: 0.9042 
+Avg validation loss: 0.9041 
+   acc_score: 0.9952 
+   f1_score: 0.9223 
+   iou_score: 0.8939 
+   mean_iou: 0.0958 
+   validCE: 0.0237 
+
+Per-class IoU:
+   IoU Class 0: 0.8355 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1565 
+   IoU Class 5: 0.0161 
+   IoU Class 6: 0.0487 
+   IoU Class 7: 0.0691 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0040 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1676 
+   IoU Class 12: 0.1522 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3497 
+   IoU Class 16: 0.0079 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1167 
+   IoU Class 19: 0.0884 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 197/10000 ***
+Learning rate: 7.129e-05 
+
+Training loss: 0.0297 
+
+Validation loss: 0.9036 
+Avg validation loss: 0.9038 
+   acc_score: 0.9955 
+   f1_score: 0.9292 
+   iou_score: 0.8988 
+   mean_iou: 0.0964 
+   validCE: 0.0224 
+
+Per-class IoU:
+   IoU Class 0: 0.8388 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1569 
+   IoU Class 5: 0.0162 
+   IoU Class 6: 0.0515 
+   IoU Class 7: 0.0713 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1698 
+   IoU Class 12: 0.1549 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3481 
+   IoU Class 16: 0.0085 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1189 
+   IoU Class 19: 0.0849 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 198/10000 ***
+Learning rate: 7.102e-05 
+
+Training loss: 0.0264 
+
+Validation loss: 0.9030 
+Avg validation loss: 0.9036 
+   acc_score: 0.9960 
+   f1_score: 0.9359 
+   iou_score: 0.9056 
+   mean_iou: 0.0970 
+   validCE: 0.0218 
+
+Per-class IoU:
+   IoU Class 0: 0.8400 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1551 
+   IoU Class 5: 0.0183 
+   IoU Class 6: 0.0486 
+   IoU Class 7: 0.0699 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0053 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1734 
+   IoU Class 12: 0.1590 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3510 
+   IoU Class 16: 0.0095 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1231 
+   IoU Class 19: 0.0839 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 199/10000 ***
+Learning rate: 7.075e-05 
+
+Training loss: 0.0327 
+
+Validation loss: 0.9038 
+Avg validation loss: 0.9035 
+   acc_score: 0.9957 
+   f1_score: 0.9332 
+   iou_score: 0.9020 
+   mean_iou: 0.0962 
+   validCE: 0.0225 
+
+Per-class IoU:
+   IoU Class 0: 0.8368 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1569 
+   IoU Class 5: 0.0172 
+   IoU Class 6: 0.0495 
+   IoU Class 7: 0.0712 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0036 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1675 
+   IoU Class 12: 0.1559 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3462 
+   IoU Class 16: 0.0060 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1209 
+   IoU Class 19: 0.0879 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 200/10000 ***
+Learning rate: 7.048e-05 
+
+Training loss: 0.0246 
+
+Validation loss: 0.9025 
+Avg validation loss: 0.9031 
+   acc_score: 0.9952 
+   f1_score: 0.9248 
+   iou_score: 0.8954 
+   mean_iou: 0.0975 
+   validCE: 0.0224 
+
+Per-class IoU:
+   IoU Class 0: 0.8414 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1574 
+   IoU Class 5: 0.0232 
+   IoU Class 6: 0.0536 
+   IoU Class 7: 0.0719 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1711 
+   IoU Class 12: 0.1543 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3505 
+   IoU Class 16: 0.0108 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1175 
+   IoU Class 19: 0.0901 
+   IoU Class 20: 0.0000 
+
+[0, 5, 15, 18][0, 5, 15, 18]
+*** Epoch 201/10000 ***
+Learning rate: 7.021e-05 
+
+Training loss: 0.0237 
+
+Validation loss: 0.9024 
+Avg validation loss: 0.9029 
+   acc_score: 0.9951 
+   f1_score: 0.9219 
+   iou_score: 0.8939 
+   mean_iou: 0.0976 
+   validCE: 0.0227 
+
+Per-class IoU:
+   IoU Class 0: 0.8436 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1574 
+   IoU Class 5: 0.0236 
+   IoU Class 6: 0.0544 
+   IoU Class 7: 0.0719 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1697 
+   IoU Class 12: 0.1543 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3523 
+   IoU Class 16: 0.0116 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1168 
+   IoU Class 19: 0.0895 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18, 19][0, 19]
+*** Epoch 202/10000 ***
+Learning rate: 6.994e-05 
+
+Training loss: 0.0256 
+
+Validation loss: 0.9030 
+Avg validation loss: 0.9026 
+   acc_score: 0.9953 
+   f1_score: 0.9259 
+   iou_score: 0.8964 
+   mean_iou: 0.0970 
+   validCE: 0.0224 
+
+Per-class IoU:
+   IoU Class 0: 0.8402 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1579 
+   IoU Class 5: 0.0190 
+   IoU Class 6: 0.0536 
+   IoU Class 7: 0.0723 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0054 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1691 
+   IoU Class 12: 0.1540 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3487 
+   IoU Class 16: 0.0107 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1174 
+   IoU Class 19: 0.0889 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 203/10000 ***
+Learning rate: 6.967e-05 
+
+Training loss: 0.0249 
+
+Validation loss: 0.9048 
+Avg validation loss: 0.9034 
+   acc_score: 0.9956 
+   f1_score: 0.9304 
+   iou_score: 0.8985 
+   mean_iou: 0.0952 
+   validCE: 0.0231 
+
+Per-class IoU:
+   IoU Class 0: 0.8317 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1566 
+   IoU Class 5: 0.0121 
+   IoU Class 6: 0.0526 
+   IoU Class 7: 0.0717 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0063 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1660 
+   IoU Class 12: 0.1506 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3422 
+   IoU Class 16: 0.0082 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1150 
+   IoU Class 19: 0.0858 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 204/10000 ***
+Learning rate: 6.940e-05 
+
+Training loss: 0.0241 
+
+Validation loss: 0.9037 
+Avg validation loss: 0.9038 
+   acc_score: 0.9957 
+   f1_score: 0.9324 
+   iou_score: 0.9012 
+   mean_iou: 0.0963 
+   validCE: 0.0223 
+
+Per-class IoU:
+   IoU Class 0: 0.8371 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1562 
+   IoU Class 5: 0.0129 
+   IoU Class 6: 0.0546 
+   IoU Class 7: 0.0701 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0066 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1680 
+   IoU Class 12: 0.1531 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3470 
+   IoU Class 16: 0.0105 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1205 
+   IoU Class 19: 0.0863 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 205/10000 ***
+Learning rate: 6.912e-05 
+
+Training loss: 0.0250 
+
+Validation loss: 0.9030 
+Avg validation loss: 0.9038 
+   acc_score: 0.9957 
+   f1_score: 0.9322 
+   iou_score: 0.9005 
+   mean_iou: 0.0970 
+   validCE: 0.0217 
+
+Per-class IoU:
+   IoU Class 0: 0.8402 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1558 
+   IoU Class 5: 0.0146 
+   IoU Class 6: 0.0551 
+   IoU Class 7: 0.0687 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0071 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1686 
+   IoU Class 12: 0.1539 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3495 
+   IoU Class 16: 0.0133 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1237 
+   IoU Class 19: 0.0861 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 206/10000 ***
+Learning rate: 6.885e-05 
+
+Training loss: 0.0256 
+
+Validation loss: 0.9035 
+Avg validation loss: 0.9034 
+   acc_score: 0.9958 
+   f1_score: 0.9348 
+   iou_score: 0.9030 
+   mean_iou: 0.0965 
+   validCE: 0.0219 
+
+Per-class IoU:
+   IoU Class 0: 0.8380 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1555 
+   IoU Class 5: 0.0124 
+   IoU Class 6: 0.0503 
+   IoU Class 7: 0.0678 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0066 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1723 
+   IoU Class 12: 0.1585 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3482 
+   IoU Class 16: 0.0116 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1210 
+   IoU Class 19: 0.0852 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 207/10000 ***
+Learning rate: 6.858e-05 
+
+Training loss: 0.0254 
+
+Validation loss: 0.9013 
+Avg validation loss: 0.9026 
+   acc_score: 0.9965 
+   f1_score: 0.9450 
+   iou_score: 0.9142 
+   mean_iou: 0.0987 
+   validCE: 0.0202 
+
+Per-class IoU:
+   IoU Class 0: 0.8426 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1545 
+   IoU Class 5: 0.0198 
+   IoU Class 6: 0.0550 
+   IoU Class 7: 0.0693 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0085 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1761 
+   IoU Class 12: 0.1608 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3555 
+   IoU Class 16: 0.0137 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1311 
+   IoU Class 19: 0.0859 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18, 19][0, 19]
+*** Epoch 208/10000 ***
+Learning rate: 6.830e-05 
+
+Training loss: 0.0238 
+
+Validation loss: 0.9026 
+Avg validation loss: 0.9024 
+   acc_score: 0.9955 
+   f1_score: 0.9282 
+   iou_score: 0.8992 
+   mean_iou: 0.0974 
+   validCE: 0.0224 
+
+Per-class IoU:
+   IoU Class 0: 0.8402 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1565 
+   IoU Class 5: 0.0198 
+   IoU Class 6: 0.0528 
+   IoU Class 7: 0.0708 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0063 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1732 
+   IoU Class 12: 0.1559 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3533 
+   IoU Class 16: 0.0127 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1187 
+   IoU Class 19: 0.0861 
+   IoU Class 20: 0.0000 
+
+[0, 4, 6, 7, 18][0, 6, 7]
+*** Epoch 209/10000 ***
+Learning rate: 6.803e-05 
+
+Training loss: 0.0249 
+
+Validation loss: 0.9032 
+Avg validation loss: 0.9023 
+   acc_score: 0.9950 
+   f1_score: 0.9215 
+   iou_score: 0.8931 
+   mean_iou: 0.0968 
+   validCE: 0.0236 
+
+Per-class IoU:
+   IoU Class 0: 0.8408 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1569 
+   IoU Class 5: 0.0150 
+   IoU Class 6: 0.0511 
+   IoU Class 7: 0.0706 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0067 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1737 
+   IoU Class 12: 0.1539 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3518 
+   IoU Class 16: 0.0132 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1130 
+   IoU Class 19: 0.0862 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 210/10000 ***
+Learning rate: 6.775e-05 
+
+Training loss: 0.0229 
+
+Validation loss: 0.9039 
+Avg validation loss: 0.9032 
+   acc_score: 0.9952 
+   f1_score: 0.9229 
+   iou_score: 0.8929 
+   mean_iou: 0.0961 
+   validCE: 0.0231 
+
+Per-class IoU:
+   IoU Class 0: 0.8343 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1587 
+   IoU Class 5: 0.0188 
+   IoU Class 6: 0.0545 
+   IoU Class 7: 0.0721 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0056 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1616 
+   IoU Class 12: 0.1518 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3453 
+   IoU Class 16: 0.0108 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1150 
+   IoU Class 19: 0.0887 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+*** Epoch 211/10000 ***
+Learning rate: 6.748e-05 
+
+Training loss: 0.0251 
+
+Validation loss: 0.9040 
+Avg validation loss: 0.9037 
+   acc_score: 0.9950 
+   f1_score: 0.9217 
+   iou_score: 0.8924 
+   mean_iou: 0.0960 
+   validCE: 0.0234 
+
+Per-class IoU:
+   IoU Class 0: 0.8380 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1594 
+   IoU Class 5: 0.0124 
+   IoU Class 6: 0.0520 
+   IoU Class 7: 0.0724 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0066 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1679 
+   IoU Class 12: 0.1493 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3472 
+   IoU Class 16: 0.0107 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1120 
+   IoU Class 19: 0.0886 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 212/10000 ***
+Learning rate: 6.720e-05 
+
+Training loss: 0.0258 
+
+Validation loss: 0.9033 
+Avg validation loss: 0.9037 
+   acc_score: 0.9958 
+   f1_score: 0.9328 
+   iou_score: 0.9011 
+   mean_iou: 0.0967 
+   validCE: 0.0218 
+
+Per-class IoU:
+   IoU Class 0: 0.8383 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1578 
+   IoU Class 5: 0.0133 
+   IoU Class 6: 0.0552 
+   IoU Class 7: 0.0721 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0065 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1688 
+   IoU Class 12: 0.1575 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3458 
+   IoU Class 16: 0.0096 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1209 
+   IoU Class 19: 0.0853 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15, 18][0, 4]
+*** Epoch 213/10000 ***
+Learning rate: 6.692e-05 
+
+Training loss: 0.0263 
+
+Validation loss: 0.9049 
+Avg validation loss: 0.9041 
+   acc_score: 0.9950 
+   f1_score: 0.9209 
+   iou_score: 0.8917 
+   mean_iou: 0.0951 
+   validCE: 0.0241 
+
+Per-class IoU:
+   IoU Class 0: 0.8314 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1591 
+   IoU Class 5: 0.0138 
+   IoU Class 6: 0.0540 
+   IoU Class 7: 0.0728 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0044 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1632 
+   IoU Class 12: 0.1514 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3438 
+   IoU Class 16: 0.0049 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1111 
+   IoU Class 19: 0.0865 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 214/10000 ***
+Learning rate: 6.665e-05 
+
+Training loss: 0.0227 
+
+Validation loss: 0.9027 
+Avg validation loss: 0.9036 
+   acc_score: 0.9953 
+   f1_score: 0.9260 
+   iou_score: 0.8960 
+   mean_iou: 0.0973 
+   validCE: 0.0221 
+
+Per-class IoU:
+   IoU Class 0: 0.8396 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1576 
+   IoU Class 5: 0.0207 
+   IoU Class 6: 0.0552 
+   IoU Class 7: 0.0718 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0050 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1707 
+   IoU Class 12: 0.1551 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3500 
+   IoU Class 16: 0.0107 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1189 
+   IoU Class 19: 0.0880 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 215/10000 ***
+Learning rate: 6.637e-05 
+
+Training loss: 0.0239 
+
+Validation loss: 0.9035 
+Avg validation loss: 0.9037 
+   acc_score: 0.9948 
+   f1_score: 0.9178 
+   iou_score: 0.8895 
+   mean_iou: 0.0965 
+   validCE: 0.0237 
+
+Per-class IoU:
+   IoU Class 0: 0.8395 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1593 
+   IoU Class 5: 0.0158 
+   IoU Class 6: 0.0580 
+   IoU Class 7: 0.0734 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1674 
+   IoU Class 12: 0.1512 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3470 
+   IoU Class 16: 0.0103 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1092 
+   IoU Class 19: 0.0896 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 216/10000 ***
+Learning rate: 6.609e-05 
+
+Training loss: 0.0240 
+
+Validation loss: 0.9030 
+Avg validation loss: 0.9031 
+   acc_score: 0.9954 
+   f1_score: 0.9272 
+   iou_score: 0.8972 
+   mean_iou: 0.0970 
+   validCE: 0.0222 
+
+Per-class IoU:
+   IoU Class 0: 0.8407 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1589 
+   IoU Class 5: 0.0176 
+   IoU Class 6: 0.0541 
+   IoU Class 7: 0.0719 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0047 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1684 
+   IoU Class 12: 0.1573 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3476 
+   IoU Class 16: 0.0123 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1171 
+   IoU Class 19: 0.0868 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 217/10000 ***
+Learning rate: 6.581e-05 
+
+Training loss: 0.0247 
+
+Validation loss: 0.9024 
+Avg validation loss: 0.9030 
+   acc_score: 0.9951 
+   f1_score: 0.9231 
+   iou_score: 0.8945 
+   mean_iou: 0.0976 
+   validCE: 0.0226 
+
+Per-class IoU:
+   IoU Class 0: 0.8431 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1597 
+   IoU Class 5: 0.0174 
+   IoU Class 6: 0.0582 
+   IoU Class 7: 0.0727 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0051 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1690 
+   IoU Class 12: 0.1581 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3501 
+   IoU Class 16: 0.0153 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1141 
+   IoU Class 19: 0.0872 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18][0, 4]
+*** Epoch 218/10000 ***
+Learning rate: 6.553e-05 
+
+Training loss: 0.0271 
+
+Validation loss: 0.9037 
+Avg validation loss: 0.9030 
+   acc_score: 0.9950 
+   f1_score: 0.9206 
+   iou_score: 0.8918 
+   mean_iou: 0.0963 
+   validCE: 0.0237 
+
+Per-class IoU:
+   IoU Class 0: 0.8392 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1591 
+   IoU Class 5: 0.0160 
+   IoU Class 6: 0.0567 
+   IoU Class 7: 0.0726 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0044 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1662 
+   IoU Class 12: 0.1530 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3454 
+   IoU Class 16: 0.0108 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1107 
+   IoU Class 19: 0.0881 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 5, 15, 18]
+*** Epoch 219/10000 ***
+Learning rate: 6.525e-05 
+
+Training loss: 0.0229 
+
+Validation loss: 0.9037 
+Avg validation loss: 0.9032 
+   acc_score: 0.9954 
+   f1_score: 0.9271 
+   iou_score: 0.8959 
+   mean_iou: 0.0963 
+   validCE: 0.0224 
+
+Per-class IoU:
+   IoU Class 0: 0.8371 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1588 
+   IoU Class 5: 0.0167 
+   IoU Class 6: 0.0561 
+   IoU Class 7: 0.0715 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0047 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1609 
+   IoU Class 12: 0.1553 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3452 
+   IoU Class 16: 0.0109 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1183 
+   IoU Class 19: 0.0876 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 220/10000 ***
+Learning rate: 6.497e-05 
+
+Training loss: 0.0265 
+
+Validation loss: 0.9028 
+Avg validation loss: 0.9034 
+   acc_score: 0.9953 
+   f1_score: 0.9247 
+   iou_score: 0.8950 
+   mean_iou: 0.0972 
+   validCE: 0.0225 
+
+Per-class IoU:
+   IoU Class 0: 0.8411 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1582 
+   IoU Class 5: 0.0173 
+   IoU Class 6: 0.0576 
+   IoU Class 7: 0.0726 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0068 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1717 
+   IoU Class 12: 0.1534 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3481 
+   IoU Class 16: 0.0124 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1139 
+   IoU Class 19: 0.0876 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 221/10000 ***
+Learning rate: 6.469e-05 
+
+Training loss: 0.0247 
+
+Validation loss: 0.9044 
+Avg validation loss: 0.9036 
+   acc_score: 0.9951 
+   f1_score: 0.9224 
+   iou_score: 0.8918 
+   mean_iou: 0.0956 
+   validCE: 0.0236 
+
+Per-class IoU:
+   IoU Class 0: 0.8358 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1570 
+   IoU Class 5: 0.0103 
+   IoU Class 6: 0.0517 
+   IoU Class 7: 0.0724 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0083 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1699 
+   IoU Class 12: 0.1517 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3448 
+   IoU Class 16: 0.0104 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1088 
+   IoU Class 19: 0.0859 
+   IoU Class 20: 0.0000 
+
+[0, 4, 15][0, 4]
+*** Epoch 222/10000 ***
+Learning rate: 6.441e-05 
+
+Training loss: 0.0234 
+
+Validation loss: 0.9040 
+Avg validation loss: 0.9037 
+   acc_score: 0.9952 
+   f1_score: 0.9236 
+   iou_score: 0.8940 
+   mean_iou: 0.0960 
+   validCE: 0.0234 
+
+Per-class IoU:
+   IoU Class 0: 0.8373 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1579 
+   IoU Class 5: 0.0117 
+   IoU Class 6: 0.0547 
+   IoU Class 7: 0.0731 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0069 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1678 
+   IoU Class 12: 0.1533 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3468 
+   IoU Class 16: 0.0113 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1096 
+   IoU Class 19: 0.0863 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15, 18][0, 11, 15]
+*** Epoch 223/10000 ***
+Learning rate: 6.413e-05 
+
+Training loss: 0.0231 
+
+Validation loss: 0.9031 
+Avg validation loss: 0.9038 
+   acc_score: 0.9956 
+   f1_score: 0.9293 
+   iou_score: 0.8991 
+   mean_iou: 0.0969 
+   validCE: 0.0222 
+
+Per-class IoU:
+   IoU Class 0: 0.8402 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1571 
+   IoU Class 5: 0.0155 
+   IoU Class 6: 0.0543 
+   IoU Class 7: 0.0715 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0062 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1702 
+   IoU Class 12: 0.1534 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3495 
+   IoU Class 16: 0.0122 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1183 
+   IoU Class 19: 0.0872 
+   IoU Class 20: 0.0000 
+
+[0, 11, 15][0, 11, 15]
+*** Epoch 224/10000 ***
+Learning rate: 6.385e-05 
+
+Training loss: 0.0225 
+
+Validation loss: 0.9034 
+Avg validation loss: 0.9035 
+   acc_score: 0.9958 
+   f1_score: 0.9330 
+   iou_score: 0.9022 
+   mean_iou: 0.0966 
+   validCE: 0.0219 
+
+Per-class IoU:
+   IoU Class 0: 0.8392 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1561 
+   IoU Class 5: 0.0120 
+   IoU Class 6: 0.0529 
+   IoU Class 7: 0.0724 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0089 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1700 
+   IoU Class 12: 0.1544 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3484 
+   IoU Class 16: 0.0119 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1198 
+   IoU Class 19: 0.0830 
+   IoU Class 20: 0.0000 
+
+[0, 15, 18][0, 5, 15, 18]
+*** Epoch 225/10000 ***
+Learning rate: 6.357e-05 
+
+Training loss: 0.0237 
+
+Validation loss: 0.9026 
+Avg validation loss: 0.9030 
+   acc_score: 0.9958 
+   f1_score: 0.9333 
+   iou_score: 0.9023 
+   mean_iou: 0.0974 
+   validCE: 0.0213 
+
+Per-class IoU:
+   IoU Class 0: 0.8419 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1581 
+   IoU Class 5: 0.0191 
+   IoU Class 6: 0.0552 
+   IoU Class 7: 0.0711 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0054 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1688 
+   IoU Class 12: 0.1581 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3497 
+   IoU Class 16: 0.0112 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1229 
+   IoU Class 19: 0.0843 
+   IoU Class 20: 0.0000 
+
+[0, 4, 18][0, 4]
+*** Epoch 226/10000 ***
+Learning rate: 6.329e-05 
+
+Training loss: 0.0224 
+
+Validation loss: 0.9027 
+Avg validation loss: 0.9029 
+   acc_score: 0.9954 
+   f1_score: 0.9268 
+   iou_score: 0.8978 
+   mean_iou: 0.0973 
+   validCE: 0.0222 
+
+Per-class IoU:
+   IoU Class 0: 0.8405 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1577 
+   IoU Class 5: 0.0206 
+   IoU Class 6: 0.0536 
+   IoU Class 7: 0.0724 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0063 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1739 
+   IoU Class 12: 0.1545 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3512 
+   IoU Class 16: 0.0108 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1169 
+   IoU Class 19: 0.0844 
+   IoU Class 20: 0.0000 
+
+[0, 6, 7, 18][0, 6, 7]
+*** Epoch 227/10000 ***
+Learning rate: 6.300e-05 
+
+Training loss: 0.0252 
+
+Validation loss: 0.9048 
+Avg validation loss: 0.9034 
+   acc_score: 0.9949 
+   f1_score: 0.9209 
+   iou_score: 0.8897 
+   mean_iou: 0.0952 
+   validCE: 0.0238 
+
+Per-class IoU:
+   IoU Class 0: 0.8373 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1587 
+   IoU Class 5: 0.0102 
+   IoU Class 6: 0.0541 
+   IoU Class 7: 0.0733 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0044 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1661 
+   IoU Class 12: 0.1550 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3427 
+   IoU Class 16: 0.0058 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1069 
+   IoU Class 19: 0.0849 
+   IoU Class 20: 0.0000 
+
+[0, 12, 18][0, 12, 18]
+*** Epoch 228/10000 ***
+Learning rate: 6.272e-05 
+
+Training loss: 0.0224 
+
+Validation loss: 0.9040 
+Avg validation loss: 0.9038 
+   acc_score: 0.9951 
+   f1_score: 0.9227 
+   iou_score: 0.8929 
+   mean_iou: 0.0960 
+   validCE: 0.0237 
+
+Per-class IoU:
+   IoU Class 0: 0.8384 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1572 
+   IoU Class 5: 0.0140 
+   IoU Class 6: 0.0524 
+   IoU Class 7: 0.0727 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0059 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1691 
+   IoU Class 12: 0.1560 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3456 
+   IoU Class 16: 0.0079 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1105 
+   IoU Class 19: 0.0857 
+   IoU Class 20: 0.0000 
+
+[0, 5, 11, 15, 18][0, 5, 15, 18]
+*** Epoch 229/10000 ***
+Learning rate: 6.244e-05 
+
+Training loss: 0.0227 
+
+Validation loss: 0.9028 
+Avg validation loss: 0.9039 
+   acc_score: 0.9951 
+   f1_score: 0.9234 
+   iou_score: 0.8937 
+   mean_iou: 0.0972 
+   validCE: 0.0226 
+
+Per-class IoU:
+   IoU Class 0: 0.8439 
+   IoU Class 1: 0.0000 
+   IoU Class 2: 0.0000 
+   IoU Class 3: 0.0000 
+   IoU Class 4: 0.1587 
+   IoU Class 5: 0.0141 
+   IoU Class 6: 0.0592 
+   IoU Class 7: 0.0746 
+   IoU Class 8: 0.0000 
+   IoU Class 9: 0.0059 
+   IoU Class 10: 0.0000 
+   IoU Class 11: 0.1690 
+   IoU Class 12: 0.1556 
+   IoU Class 13: 0.0000 
+   IoU Class 14: 0.0000 
+   IoU Class 15: 0.3491 
+   IoU Class 16: 0.0114 
+   IoU Class 17: 0.0000 
+   IoU Class 18: 0.1117 
+   IoU Class 19: 0.0873 
+   IoU Class 20: 0.0000 
+
+[0, 4, 12, 18, 19][0, 19]
+
