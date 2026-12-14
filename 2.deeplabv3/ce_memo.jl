@@ -130,17 +130,9 @@ intensity_trainpipe =
     Maybe(AdjustSharpness(2.0), 0.3) |>
     Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
 
-    intensity_validpipe = Identity()
+intensity_validpipe = Identity()
 
-geometric_trainpipe =
-    Maybe(FlipX{2}(), 0.5) |>
-    Maybe(Rotate(15), 0.5) |>
-    Maybe(WarpAffine(0.1), 0.4) |>
-    Maybe(RandomPerspective(0.2), 0.5) |>
-    RandomResizedCrop(framesize;
-                      scale = (0.4, 1.0),
-                      ratio = (0.8, 1.2))
-
+geometric_trainpipe = CenterCrop(framesize)
 geometric_validpipe = CenterCrop(framesize)
 @info "environment OK"
 
@@ -275,7 +267,7 @@ const cs_lock = ReentrantLock()
 end
 cs = cs[1:C_out]
 @assert length(cs) == C_out || error("classes are not matching")
-cs = cs[2:C_out]   # background class 0 removed
+# cs = cs[2:C_out]   # background class 0 removed
 @info "class frequencies: $cs"
 
 
@@ -387,7 +379,7 @@ loss = testfn(model, X, y)   # arguments (model, X, y) - follows Flux.train! >= 
 # loss functions
 lossfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
                         logits=true,
-                        include_background=false,
+                        include_background=true,
                         exclude_voids=true,
                         reduction=:mean,
                         # weights=train_weights,
@@ -405,7 +397,7 @@ end
 
 validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
                         logits=true,
-                        include_background=false,
+                        include_background=true,
                         exclude_voids=true,
                         reduction=:mean,
 )
@@ -446,7 +438,7 @@ acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true
 f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
 iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
 mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
-validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
+validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=true, exclude_voids=true,
                               weights=train_weights, reduction=:mean)
 metrics = [
       acc_score,
