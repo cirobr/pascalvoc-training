@@ -10,12 +10,12 @@ cd(@__DIR__)
 
 ### arguments
 envpath     = "../"
-cudadevice  = 0
+cudadevice  = 1
 epochs      = 100
 train_batch = 2
 accum_steps = 8
 valid_batch = train_batch * accum_steps
-debugflag   = true
+debugflag   = false
 
 
 ### libs
