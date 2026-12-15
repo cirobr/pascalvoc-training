@@ -468,7 +468,7 @@ metrics = [
       f1_score,
       iou_score,
       mean_iou,
-      validCE,
+      # validCE,
 ]
 
 # per-class metrics
