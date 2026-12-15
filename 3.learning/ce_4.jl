@@ -461,7 +461,7 @@ acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true
 f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
 iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
 mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
-validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
+validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=true, exclude_voids=true,
                               weights=train_weights, reduction=:mean)
 metrics = [
       acc_score,
