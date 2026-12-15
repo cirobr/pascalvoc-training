@@ -13,7 +13,7 @@ cd(@__DIR__)
 # cudadevice  = 1
 # epochs      = 500
 train_batch = 2
-accum_steps = 16
+accum_steps = 8
 valid_batch = train_batch * accum_steps
 # debugflag   = false
 
