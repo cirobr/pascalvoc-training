@@ -357,14 +357,14 @@ valid_loader = Flux.DataLoader(valid_dataset,
 
 ### model
 bb = Metalhead.create_model("timm/resnet50.tv2_in1k"; in_chans=3)
-modelcpu = DeepLabV3(C_in, C_out;
+modelcpu = DeepLabV3Plus(C_in, C_out;
     backbone=bb,
     use_aux=true,
     aspp_rates=(6,12,18),
 )
-fpfn = "models/run-1/bestmodel.jld2"
-LibFluxML.loadModelState!(fpfn, modelcpu)
-@info "model loaded from $fpfn"
+# fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
+# LibFluxML.loadModelState!(fpfn, modelcpu)
+# @info "model loaded from $fpfn"
 model = modelcpu |> MP |> dev
 @info "model OK"
 
@@ -389,7 +389,7 @@ lossfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
                         include_background=false,
                         exclude_voids=true,
                         reduction=:mean,
-                        weights=train_weights,
+                        # weights=train_weights,
 )
 
 function trainfn(model, X, y)
@@ -415,8 +415,8 @@ validfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
 ### main_idx / aux_idx contain no parameters
 # optimizer & scheduler
 lr_backbone = 1e-4
-lr_aspp     = 5e-4 #1e-3
-lr_head     = 1e-3 #3e-3   # classifier + aux_classifier
+lr_aspp     = 1e-3
+lr_head     = 3e-3   # classifier + aux_classifier
 β = (0.9, 0.999)
 λ = 5e-5
 
