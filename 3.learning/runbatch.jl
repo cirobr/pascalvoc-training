@@ -17,9 +17,10 @@ debugflag     = false
 
 ### projects
 scripts = [
-    "ce_1.jl",
-    "ce_2.jl",
-    "ce_3.jl",
+    # "ce_1.jl",
+    # "ce_2.jl",
+    # "ce_3.jl",
+    "ce_4.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 

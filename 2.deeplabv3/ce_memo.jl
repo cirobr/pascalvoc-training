@@ -406,8 +406,8 @@ validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
 
 # optimizer & scheduler
 lr  = 5e-5
-lr2 = 1e-4
-lr3 = 1e-5
+lr2 = 1e-3
+lr3 = 1e-4
 β   = (0.9, 0.999)
 λ   = 1e-4    # 5e-5 or 1e-4
 # cn = 1.0    # clip norm
@@ -494,15 +494,15 @@ reset!(logger)
 Flux.freeze!(optimizerState.backbone)
 
 validlosses = []
-# for epoch in 1:epochs
-for (eta, epoch) in zip(scheduler, 1:epochs)
+for epoch in 1:epochs
+# for (eta, epoch) in zip(scheduler, 1:epochs)
       # LibCUDA.garbage_collection()
       LibCUDA.cleangpu()
       if epoch == 21   Flux.thaw!(optimizerState)   end
 
       @printf "*** Epoch %d/%d ***\n" epoch epochs
-      Flux.adjust!(optimizerState, eta)
-      @printf "Learning rate: %.3e \n\n" eta
+      # Flux.adjust!(optimizerState, eta)
+      # @printf "Learning rate: %.3e \n\n" eta
 
       # train epoch
       trainloss = 
