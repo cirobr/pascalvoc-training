@@ -389,7 +389,7 @@ lossfn(yhat, y) = LibFluxML.ce_loss(yhat, y;
                         include_background=false,
                         exclude_voids=true,
                         reduction=:mean,
-                        # weights=train_weights,
+                        weights=train_weights,
 )
 
 function trainfn(model, X, y)

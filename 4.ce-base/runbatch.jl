@@ -17,8 +17,8 @@ debugflag     = false
 
 ### projects
 scripts = [
-    "run-1.jl",
-    "run-2.jl",
+    "run-1.jl", # baseline
+    "run-2.jl", # pre-trained, softened opt, weighted.
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 
