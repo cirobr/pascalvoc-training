@@ -325,7 +325,7 @@ function Flux.getobs(d::PascalVocDataset, i::Int)
       img  = get_image(expanduser(row.X); colorflag=colorflag)
       # mask = get_mask(expanduser(row.y))
     
-      img, mask = apply_data_augmentation(img;
+      img = apply_data_augmentation(img;
                         intensity_tfm = d.intensity_tfm,
                         geometric_tfm = d.geometric_tfm,
       )
@@ -396,40 +396,22 @@ y = y |> dev
 loss = testfn(model, X, y)   # arguments (model, X, y) - follows Flux.train! >= 0.13.9
 @assert !isnan(loss) || error("model checkpoint failure")
 @info "model checkpoint OK"
-@assert false
 
 
 # loss functions
-lossfn(yhat, y) = LibFluxML.dice_loss(yhat, y;
-                        logits=true,
-                        include_background=false,
-                        exclude_voids=true,
-                        reduction=:sum,
-                        # weights=train_weights,
-)
+"""
+NOTE: T² factor applies to log-based losses such as kldivergence and cross-entropy, but not to mse.
+The mse loss is already scaled by the temperature factor in the softmax function.
+"""
+### Distillation temperature: T=1 for encoder, T=3 or 4 for logits.
+lossfn(yhat, y; T=1) = (T^2) * LibFluxML.softloss(yhat, y, Flux.kldivergence; T=T, dims=3)
 
 function trainfn(model, X, y)
       yhat = model(X)
       return lossfn(yhat, y)
 end
 
-# for deeplab family
-# function trainfn(model, X, y)
-#       if isnothing(model.aux_classifier)
-#             yhat = model(X)
-#             return lossfn(yhat, y)
-#       else
-#             yhat, aux = model(X, Val(:aux))
-#             return lossfn(yhat, y) + 0.4f0 * lossfn(aux, y)
-#       end
-# end
-
-validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
-                        logits=true,
-                        include_background=false,
-                        exclude_voids=true,
-                        reduction=:mean,
-)
+validfn(yhat, y) = LibFluxML.softloss(yhat, y, Flux.kldivergence; T=1, dims=3)
 @info "loss functions OK"
 
 
@@ -463,22 +445,18 @@ scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
 
 
 # one-number metrics
-acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true)
-f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
-iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
-mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y;
-      logits=true, exclude_voids=true, reduction=:mean)
+soft_cos_loss(yhat, y) = LibFluxML.softloss(yhat, y, LibFluxML.cosine_loss; T=1, dims=3)
+soft_kldiv(yhat, y)    = LibFluxML.softloss(yhat, y, Flux.kldivergence; T=1, dims=3)
+const ssim_conv = LibFluxML.make_ssim_conv(1024; kernel_size=11, σ=1.5f0) |> dev
+ssim(yhat, y)          = LibFluxML.ssim(yhat, y; SSIM_CONV=ssim_conv)
 
 metrics = [
-      acc_score,
-      f1_score,
-      iou_score,
-      mean_iou,
+      Flux.mae,
+      Flux.mse,
+      soft_cos_loss,
+      soft_kldiv,
+      ssim,
 ]
-
-# per-class metrics
-per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y;
-      logits=true, exclude_voids=true, reduction=:none)
 @info "metrics OK"
 
 
@@ -558,13 +536,13 @@ for (eta, epoch) in zip(scheduler, 1:epochs)
       println()
 
       # per-class IoU
-      losses = 
-            LibFluxML.evaluatePerClassMetric(model, valid_loader, per_class_iou_score; device=dev)
-      println("Per-class IoU:")
-      for (i, loss) in enumerate(losses)
-            @printf "   IoU Class %d: %.4f \n" classnrs[i] loss
-      end
-      println()
+      # losses = 
+      #       LibFluxML.evaluatePerClassMetric(model, valid_loader, per_class_iou_score; device=dev)
+      # println("Per-class IoU:")
+      # for (i, loss) in enumerate(losses)
+      #       @printf "   IoU Class %d: %.4f \n" classnrs[i] loss
+      # end
+      # println()
 
       # log data
       Base.with_logger(logger) do
@@ -577,10 +555,10 @@ for (eta, epoch) in zip(scheduler, 1:epochs)
                   @info "Metric/Validation/$metric_name" metric=value log_step_increment=0
             end
             
-            for (i, loss) in enumerate(losses)   # log per-class IoU
-                  class_name = "Class $(classnrs[i])"
-                  @info "Metric/Validation/IoU/$class_name" metric=loss log_step_increment=0
-            end
+            # for (i, loss) in enumerate(losses)   # log per-class IoU
+            #       class_name = "Class $(classnrs[i])"
+            #       @info "Metric/Validation/IoU/$class_name" metric=loss log_step_increment=0
+            # end
       end
 
       # model checkpoint & early stopping
