@@ -1,23 +1,23 @@
 """
 Author: cirobr@GitHub
-Date: 29-Oct-2026
+Date: 16-Dec-2026
 
 Template for executing multiple scripts in series.
 """
 
 ### arguments
-envpath       = "../"
-cudadevice    = 0
-epochs        = 500
-train_batch   = 4
-accum_steps   = 4
-valid_batch   = train_batch * accum_steps
-debugflag     = true
+envpath     = "../"
+cudadevice  = 0
+epochs      = 500
+train_batch = 2
+accum_steps = 16
+valid_batch = min(train_batch * accum_steps, 16)
+debugflag   = true
 
 
 ### projects
 scripts = [
-    "train.jl",
+    # "train.jl",
     "kd.jl",
     # "train_pytorch.jl",
 ]

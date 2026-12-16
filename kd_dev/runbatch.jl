@@ -1,23 +1,23 @@
 """
 Author: cirobr@GitHub
-Date: 29-Oct-2026
+Date: 16-Dec-2026
 
 Template for executing multiple scripts in series.
 """
 
 ### arguments
-envpath       = "../"
-cudadevice    = 1
-# epochs        = 500
-train_batch   = 2
-accum_steps   = 7
-valid_batch   = 16
-debugflag     = false
+envpath     = "../"
+cudadevice  = 1
+epochs      = 500
+train_batch = 2
+accum_steps = 16
+valid_batch = min(train_batch * accum_steps, 16)
+debugflag   = false
 
 
 ### projects
 scripts = [
-    "unet-encoder.jl",
+    "unet5_fe.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 

@@ -1,6 +1,6 @@
 """
 Author: cirobr@GitHub
-Date: 10-Dec-2026
+Date: 16-Dec-2026
 
 Template for training vision models.
 """
@@ -9,13 +9,13 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-envpath     = "../"
-cudadevice  = 1
-epochs      = 100
-train_batch = 2
-accum_steps = 8
-valid_batch = train_batch * accum_steps
-debugflag   = true
+# envpath     = "../"
+# cudadevice  = 0
+# epochs      = 100
+# train_batch = 2
+# accum_steps = 16
+# valid_batch = min(train_batch * accum_steps, 16)
+# debugflag   = true
 
 
 ### libs
@@ -130,7 +130,7 @@ intensity_trainpipe =
     Maybe(AdjustSharpness(2.0), 0.3) |>
     Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
 
-    intensity_validpipe = Identity()
+intensity_validpipe = Identity()
 
 geometric_trainpipe =
     Maybe(FlipX{2}(), 0.5) |>
@@ -357,7 +357,7 @@ valid_loader = Flux.DataLoader(valid_dataset,
 
 ### model
 bb = Metalhead.create_model("timm/resnet50.tv2_in1k"; in_chans=3)
-modelcpu = DeepLabV3(C_in, C_out;
+modelcpu = DeepLabV3Plus(C_in, C_out;
     backbone=bb,
     use_aux=true,
     aspp_rates=(6,12,18),
@@ -393,14 +393,20 @@ lossfn(yhat, y) = LibFluxML.dice_loss(yhat, y;
 )
 
 function trainfn(model, X, y)
-      if isnothing(model.aux_classifier)
-            yhat = model(X)
-            return lossfn(yhat, y)
-      else
-            yhat, aux = model(X, Val(:aux))
-            return lossfn(yhat, y) + 0.4f0 * lossfn(aux, y)
-      end
+      yhat = model(X)
+      return lossfn(yhat, y)
 end
+
+# for deeplab family
+# function trainfn(model, X, y)
+#       if isnothing(model.aux_classifier)
+#             yhat = model(X)
+#             return lossfn(yhat, y)
+#       else
+#             yhat, aux = model(X, Val(:aux))
+#             return lossfn(yhat, y) + 0.4f0 * lossfn(aux, y)
+#       end
+# end
 
 validfn(yhat, y) = LibFluxML.iou_loss(yhat, y;
                         logits=true,
@@ -444,19 +450,19 @@ scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
 acc_score(yhat,y) = LibFluxML.acc_score(yhat, y; logits=true, exclude_voids=true)
 f1_score(yhat,y)  = LibFluxML.f1_score(yhat, y; logits=true, exclude_voids=true)
 iou_score(yhat,y) = LibFluxML.iou_score(yhat, y; logits=true, exclude_voids=true)
-mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true, reduction=:mean)
-validCE(yhat, y)  = LibFluxML.ce_loss(yhat, y; logits=true, include_background=false, exclude_voids=true,
-                              weights=train_weights, reduction=:mean)
+mean_iou(yhat,y)  = LibFluxML.per_class_iou(yhat, y;
+      logits=true, exclude_voids=true, reduction=:mean)
+
 metrics = [
       acc_score,
       f1_score,
       iou_score,
       mean_iou,
-      validCE,
 ]
 
 # per-class metrics
-per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y; logits=true, exclude_voids=true)
+per_class_iou_score(yhat,y) = LibFluxML.per_class_iou(yhat, y;
+      logits=true, exclude_voids=true, reduction=:none)
 @info "metrics OK"
 
 
@@ -487,12 +493,12 @@ loader = nothing
 println()
 
 # model checkpoint & early stopping
-model_monitor = LibFluxML.EarlyStopper()     # used for model saving only
-model_monitor.number_since_best = 10*epochs  # not used
-model_monitor.patience = 10*epochs           # not used
+model_monitor = LibFluxML.EarlyStopper()    # used for model saving only
+model_monitor.number_since_best = 10*epochs # not used
+model_monitor.patience = 10*epochs          # not used
 
 stop_monitor = LibFluxML.EarlyStopper()
-stop_monitor.number_since_best = 20   # to bypass noise peaks
+stop_monitor.number_since_best = 20  # to bypass noise peaks
 stop_monitor.patience = 5
 
 # training loop

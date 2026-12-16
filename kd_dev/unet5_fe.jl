@@ -1,8 +1,8 @@
 """
 Author: cirobr@GitHub
-Date: 24-Nov-2026
+Date: 16-Dec-2026
 
-Template for kd vision models.
+Template for training vision models.
 """
 
 @info "*** Project $( basename(@__FILE__) ) started ***"
@@ -11,10 +11,10 @@ cd(@__DIR__)
 ### arguments
 # envpath     = "../"
 # cudadevice  = 0
-epochs      = 500
-# train_batch = 4
-# accum_steps = 4
-# valid_batch = train_batch * accum_steps
+# epochs      = 100
+# train_batch = 2
+# accum_steps = 16
+# valid_batch = min(train_batch * accum_steps, 16)
 # debugflag   = true
 
 
@@ -34,8 +34,14 @@ else
       @warn "gpu disabled: using cpu."
 end
 
-using Metalhead
+# setup mixed precision
+include("../julia_libs/amp.jl")
+const MP = set_model_precision(dev)
+const TP = set_tensor_precision(MP)
+@info "using $MP for model precision and $TP for tensor precision"
+
 using TinyMachines
+using Metalhead
 using Images
 using DataAugmentation
 using OffsetArrays
@@ -48,42 +54,44 @@ using CSV
 using JLD2
 using TensorBoardLogger
 using Printf
-using ProgressBars; pb=ProgressBars
+using ProgressMeter
 import Statistics: mean, minimum, maximum, norm, std, median
 import StatsBase: countmap
 
 # private libs
+using DeepLab
 using LibFluxML
-using PreprocessingImages; p=PreprocessingImages
-import LibDataAug: apply_data_augmentation
+using PreprocessingImages; const p=PreprocessingImages
+import LibDataAug: apply_data_augmentation, wrap_data, unwrap_data
 using PascalVocTools; const pv=PascalVocTools
 using LibCUDA
+include("../julia_libs/class_labels.jl")
 
 
 # dataset constants
-const imagesize = (500,500)   # original size
-const framesize = (256,256)   # cropped size
+const imagesize  = (500, 500)  # original size
+const framesize  = (512, 512)
 const classnrs  = pv.class_numbers   # 0:20
-const C_out = length(classnrs)
+const C_out      = length(classnrs)
+
 C_in = 3
 # C_in = 1
 colorflag =  C_in == 3 ? true : false
 
 # imagenet constants
-const imagenet_means = Float32[0.485, 0.456, 0.406]
-const imagenet_stds  = Float32[0.229, 0.224, 0.225]
+const imagenet_means = [0.485, 0.456, 0.406] .|> Float32
+const imagenet_stds  = [0.229, 0.224, 0.225] .|> Float32
 
 
-# teacher model
-@info "loading teacher model..."
-# size(activations()[1]) = (64, 64, 64, 1)
-# size(activations()[2]) = (64, 64, 256, 1)
-# espnet encoder -> size(activations()[3]) = (32, 32, 512, 1)
-# unet encoder   -> size(activations()[4]) = (16, 16, 1024, 1)
-# size(activations()[5]) = (8, 8, 2048, 1)
-teachermodel = Metalhead.backbone(ResNet(50; pretrain=true)) |> dev
-testmode!(teachermodel)
-@info "teacher model OK"
+### teacher model
+# x = rand(Float32, (framesize...,3,1))
+modeltype = "timm/resnet50.tv2_in1k"
+teachermodel = Metalhead.create_model(modeltype; in_chans=3)
+# feature_info(teachermodel) ### run this instruction to choose proper indices
+# fm = extract_features_map(teachermodel, x)
+# @show size(fm)
+# @assert false
+###
 
 
 # custom functions
@@ -92,8 +100,16 @@ function get_image(path::String; colorflag::Bool)
       return colorflag ? RGB{N0f8}.(img) : Gray{N0f8}.(img)
 end
 
-function get_mask(x::AbstractArray)
-      return Flux.activations(teachermodel, dev(x))[4] |> cpu
+# Pascal VOC mask PNG to integers conversion
+to_ids(mask) = mask.index
+
+function get_mask(path::String)
+      return Images.load(expanduser(path)) |> mask->to_ids(mask) .|> Int16
+end
+
+function extract_features_map(model, x::AbstractArray)
+      map = forward_intermediates(model, x; indices = 4:4, intermediates_only = true)
+      return map[1]
 end
 
 function normalize_tensor(x::AbstractArray; means::AbstractVector, stds::AbstractVector)
@@ -113,6 +129,14 @@ function convert_image_to_tensor(img)
       return p.image2Float32(img) # HWC
 end
 
+function convert_mask_to_tensor(mask)
+      m = Flux.onehotbatch(mask, (classnrs..., 255), 255) |> # CHW
+            x->permutedims(x, (2,3,1)) .|>                   # HWC
+            Bool
+      return @view m[:,:,1:end-1] # remove void/255 class
+end
+
+
 # images augmentation
 intensity_trainpipe =
     ColorJitter(brightness=0.4, contrast=0.4, saturation=0.4, hue=0.15) |>
@@ -120,20 +144,20 @@ intensity_trainpipe =
     Maybe(Posterize(6), 0.1) |>
     Maybe(Solarize(0.5), 0.1) |>
     Maybe(AdjustSharpness(2.0), 0.3) |>
-    Maybe(GaussianBlur((0.1, 2.0)), 0.3)
+    Maybe(GaussianBlur((0.1, 2.0); kernel_size=(5, 9)), 0.5)
 
 intensity_validpipe = Identity()
 
 geometric_trainpipe =
     Maybe(FlipX{2}(), 0.5) |>
-    Maybe(Rotate(12), 0.5) |>
-    Maybe(WarpAffine(0.08), 0.4) |>
-    # Maybe(RandomPerspective(0.15), 0.3) |>   # uncomment if you want mild perspective
+    Maybe(Rotate(15), 0.5) |>
+    Maybe(WarpAffine(0.1), 0.4) |>
+    Maybe(RandomPerspective(0.2), 0.5) |>
     RandomResizedCrop(framesize;
                       scale = (0.4, 1.0),
-                      ratio = (0.75, 1.33))    # modest aspect variation
+                      ratio = (0.8, 1.2))
 
-geometric_validpipe = CenterResizeCrop(framesize)
+geometric_validpipe = CenterCrop(framesize)
 @info "environment OK"
 
 
@@ -170,53 +194,83 @@ Nvalid = size(dfvalid, 1)
 @info "data frames OK"
 
 
-### normalization statistics
-# normalization statistics are calculated over immutable dataset,
-# except for padding
-@info "calculating normalization statistics ..."
-Xs = Array{Float32,4}(undef, (imagesize...,C_in,Ntrain))
-mask = rand(classnrs, imagesize) .|> Int16 # dummy mask
-
-Threads.@threads for i in pb.ProgressBar(1:Ntrain)
-      img = get_image(expanduser(dftrain.X[i]); colorflag=colorflag)
-      
-      img, _= apply_data_augmentation(img, mask;
-                        intensity_tfm = Identity(),
-                        geometric_tfm = CenterCrop(imagesize),
-      )
-      Xs[:,:,:,i] = convert_image_to_tensor(img)
-end
-
-means, stds = p.get_normalization_params(Xs)
-means = means |> x->trunc.(x,digits=3) .|> Float32
-stds  = stds  |> x->trunc.(x,digits=3) .|> Float32
-# means = imagenet_means
-# stds  = imagenet_stds
-
-@show means
-@show stds
-Xs = nothing
-@info "normalization statistics OK"
-
-
-Ntrain = size(dftrain, 1)
-Nvalid = size(dfvalid, 1)
-@info "data frames OK"
-
-
 # debug mode
 if debugflag
       dftrain = first(dftrain, 3)
       dfvalid = first(dfvalid, 2)
-      Ntrain  = size(dftrain, 1)
-      Nvalid  = size(dfvalid, 1)
       train_batch = 1
       accum_steps = 1
       valid_batch = 1
       epochs  = 2
       @warn "Debug mode is ON"
 end
+Ntrain = size(dftrain, 1)
+Nvalid = size(dfvalid, 1)
 # end debug mode
+
+
+### normalization statistics (memory-lean, lock-protected)
+# normalization statistics are calculated over immutable dataset,
+# except for padding
+means_acc = zeros(Float32, C_in)
+sumsq_acc = zeros(Float32, C_in)
+n_acc     = Ref(0.0) # mutable scalar
+const stats_lock = ReentrantLock()
+@showprogress desc="norm stats" color=:white Threads.@threads for i in 1:Ntrain
+      img = get_image(expanduser(dftrain.X[i]); colorflag=colorflag)
+      img = apply_data_augmentation(img;
+                  intensity_tfm=Identity(),
+                  geometric_tfm=CenterCrop(imagesize))
+      x = convert_image_to_tensor(img) # one-hot HWC
+
+      # local moments for this image
+      local_sum   = zeros(Float32, C_in)
+      local_sumsq = zeros(Float32, C_in)
+      for c in 1:C_in
+            xc = @view x[:,:,c]
+            local_sum[c]   = sum(xc)
+            local_sumsq[c] = sum(abs2, xc)
+      end
+      npix = length(x) ÷ C_in
+
+      # protected update of the shared accumulators
+      lock(stats_lock) do
+            means_acc .+= local_sum
+            sumsq_acc .+= local_sumsq
+            n_acc[]    += npix
+      end
+end
+
+means = means_acc ./ n_acc
+stds  = sqrt.(max.(sumsq_acc ./ n_acc .- means.^2, 0))
+
+# means = means |> x->trunc.(x,digits=4) .|> Float32
+# stds  = stds  |> x->trunc.(x,digits=4) .|> Float32
+means = imagenet_means
+stds  = imagenet_stds
+@info "normalization means: $means"
+@info "normalization stds:  $stds"
+@info "normalization statistics OK"
+
+
+### (optional) re-sampling training set for regularization
+image_classes = [rarest_class(expanduser(p)) for p in dftrain.y]
+image_classes = Vector{Int}(undef, Ntrain)
+@showprogress desc="rarest classes" color=:white Threads.@threads for i in 1:Ntrain
+      image_classes[i] = rarest_class(expanduser(dftrain.y[i]))
+end
+
+# dfview, _ = oversample(dftrain, image_classes; fraction=0.4, shuffle=true)
+dfview, _ = undersample(dftrain, image_classes; shuffle=true)
+dfbal = getobs(dfview)
+@info "Original size: $(nrow(dftrain)), balanced size: $(nrow(dfbal))"
+dftrain = dfbal
+dfbal = nothing
+@info "re-sampling OK"
+
+Ntrain = size(dftrain, 1)
+Nvalid = size(dfvalid, 1)
+@info "data frames OK"
 
 
 # data loading
@@ -241,11 +295,11 @@ function Flux.getobs(d::PascalVocDataset, i::Int)
 
       img_float = convert_image_to_tensor(img)
 
-      X = normalize_tensor(img_float; means=means, stds=stds)
+      X = normalize_tensor(img_float; means=means, stds=stds) |> MP
       y = normalize_tensor(img_float; means=imagenet_means, stds=imagenet_stds) |>
-          x->get_mask( insertdims(x, dims=4) )|>
-          x->dropdims(x, dims=4)
-      
+            x -> extract_features_map(teachermodel, insertdims(x, dims=4)) |>
+            x -> dropdims(x, dims=4) |> MP
+
       return (X, y)
 end
 
@@ -265,6 +319,7 @@ valid_dataset = PascalVocDataset(dfvalid,
 )
 
 # data loaders
+Random.seed!(1234)
 train_loader = Flux.DataLoader(train_dataset,
                         batchsize=train_batch,
                         buffer=true,
@@ -295,10 +350,10 @@ valid_loader = Flux.DataLoader(valid_dataset,
 # )
 modelcpu = TinyMachines.UNet(C_in, C_out; activation=leakyrelu).encoder
 # modelcpu = Chain(studentmodel, aligner)
-# fpfn = "../2.baseline/models/dfl_2e-3_part2/bestmodel.jld2"
+# fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
 # LibFluxML.loadModelState!(fpfn, modelcpu)
 # @info "model loaded from $fpfn"
-model = modelcpu |> dev
+model = modelcpu |> MP |> dev
 @info "model OK"
 
 
@@ -335,10 +390,10 @@ validfn(yhat, y) = LibFluxML.softloss(yhat, y, Flux.kldivergence; T=1, dims=3)
 
 # optimizer & scheduler
 lr  = 1e-4
-lr2 = 2e-4
-lr3 = 5e-5
+lr2 = 3e-3
+lr3 = 1e-5
 β   = (0.9, 0.999)
-λ   = 5e-5   # or 1e-4
+λ   = 5e-5    # 5e-5 or 1e-4
 # cn = 1.0    # clip norm
 # cg = 1.0    # clip grad
 
@@ -349,17 +404,16 @@ opt = OptimiserChain(
       Flux.AdamW(lr, β, λ),
       # Flux.Adam(η, β),
 )
-# opt_mp = Optimisers.MixedPrecision(Float16, opt)
-optimizerState = Flux.setup(opt, model)
-# Flux.freeze!(optimizerState.backbone_head)
+opt_mp = Flux.MixedPrecision(opt)
+optimizerState = Flux.setup(opt_mp, model)
 
-# T1 = 8
-# T2 = 100
-# T3 = 500 - (T1+T2)
-# raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
-# cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)
-# constant_part = lr3
-# scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
+T1 = 8
+T2 = 200 - T1
+T3 = 500 - (T1+T2)
+raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
+cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)
+constant_part = lr3
+scheduler = Sequence(raising_part => T1, cosine_part => T2, constant_part => T3)
 @info "optimizer OK"
 
 
@@ -386,10 +440,15 @@ logger = TBLogger(expanduser(tblogsfolder))
 
 # warmup training
 @info "warmup training..."
+LibCUDA.cleangpu()
+
 loader = first(train_loader, 1) .|> dev
+Flux.freeze!(optimizerState)
+Flux.trainmode!(model)
 Flux.train!(model, loader, optimizerState) do m, x, y
       trainfn(m, x, y)
 end
+Flux.thaw!(optimizerState)
 loader = nothing
 @info "warmup OK"
 
@@ -401,27 +460,29 @@ loader = nothing
 println()
 
 # model checkpoint & early stopping
-model_monitor = LibFluxML.EarlyStopper()     # used for model saving only
-model_monitor.number_since_best = 10*epochs  # not used
-model_monitor.patience = 10*epochs           # not used
+model_monitor = LibFluxML.EarlyStopper()    # used for model saving only
+model_monitor.number_since_best = 10*epochs # not used
+model_monitor.patience = 10*epochs          # not used
 
 stop_monitor = LibFluxML.EarlyStopper()
-stop_monitor.number_since_best = 20   # to bypass noise peaks
+stop_monitor.number_since_best = 20  # to bypass noise peaks
 stop_monitor.patience = 5
 
 # training loop
 LibCUDA.cleangpu()
 reset!(logger)
+# Flux.freeze!(optimizerState.backbone)
 
 validlosses = []
-for epoch in 1:epochs
-# for (eta, epoch) in zip(scheduler, 1:epochs)
-      # LibCUDA.garbage_collection()
-      LibCUDA.cleangpu()
+# for epoch in 1:epochs
+for (eta, epoch) in zip(scheduler, 1:epochs)
+      LibCUDA.garbage_collection()
+      # LibCUDA.cleangpu()
+      # if epoch == 21   Flux.thaw!(optimizerState)   end
 
       @printf "*** Epoch %d/%d ***\n" epoch epochs
-      # Flux.adjust!(optimizerState, eta)
-      # @printf "Learning rate: %.3e \n\n" eta
+      Flux.adjust!(optimizerState, eta)
+      @printf "Learning rate: %.3e \n\n" eta
 
       # train epoch
       trainloss = 
@@ -447,6 +508,15 @@ for epoch in 1:epochs
       end
       println()
 
+      # per-class IoU
+      # losses = 
+      #       LibFluxML.evaluatePerClassMetric(model, valid_loader, per_class_iou_score; device=dev)
+      # println("Per-class IoU:")
+      # for (i, loss) in enumerate(losses)
+      #       @printf "   IoU Class %d: %.4f \n" classnrs[i] loss
+      # end
+      # println()
+
       # log data
       Base.with_logger(logger) do
             @info "Loss/Training" train_loss=trainloss
@@ -457,6 +527,11 @@ for epoch in 1:epochs
                   metric_name = nameof(metric)
                   @info "Metric/Validation/$metric_name" metric=value log_step_increment=0
             end
+            
+            # for (i, loss) in enumerate(losses)   # log per-class IoU
+            #       class_name = "Class $(classnrs[i])"
+            #       @info "Metric/Validation/IoU/$class_name" metric=loss log_step_increment=0
+            # end
       end
 
       # model checkpoint & early stopping
@@ -477,14 +552,14 @@ close(logger)
 
 # rename the best model state
 mv(expanduser(modelsfolder) * "model.jld2", expanduser(modelsfolder) * "bestmodel.jld2", force=true)
-LibFluxML.saveModelState(expanduser(modelsfolder) * "bestencoder.jld2", model[1])
+LibFluxML.saveModelState(expanduser(modelsfolder) * "bestencoder.jld2", model)
+# LibFluxML.saveModelState(expanduser(modelsfolder) * "bestencoder.jld2", model[1])
 @info "training OK"
 
 
 # cleanup
 teachermodel = nothing
-aligner = nothing
-studentmodel = nothing
+aligner  = nothing
 modelcpu = nothing
 model    = nothing
 LibCUDA.cleangpu()
