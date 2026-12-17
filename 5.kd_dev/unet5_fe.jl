@@ -254,23 +254,23 @@ stds  = imagenet_stds
 
 
 ### (optional) re-sampling training set for regularization
-image_classes = [rarest_class(expanduser(p)) for p in dftrain.y]
-image_classes = Vector{Int}(undef, Ntrain)
-@showprogress desc="rarest classes" color=:white Threads.@threads for i in 1:Ntrain
-      image_classes[i] = rarest_class(expanduser(dftrain.y[i]))
-end
+# image_classes = [rarest_class(expanduser(p)) for p in dftrain.y]
+# image_classes = Vector{Int}(undef, Ntrain)
+# @showprogress desc="rarest classes" color=:white Threads.@threads for i in 1:Ntrain
+#       image_classes[i] = rarest_class(expanduser(dftrain.y[i]))
+# end
 
 # dfview, _ = oversample(dftrain, image_classes; fraction=0.4, shuffle=true)
-dfview, _ = undersample(dftrain, image_classes; shuffle=true)
-dfbal = getobs(dfview)
-@info "Original size: $(nrow(dftrain)), balanced size: $(nrow(dfbal))"
-dftrain = dfbal
-dfbal = nothing
-@info "re-sampling OK"
+# dfview, _ = undersample(dftrain, image_classes; shuffle=true)
+# dfbal = getobs(dfview)
+# @info "Original size: $(nrow(dftrain)), balanced size: $(nrow(dfbal))"
+# dftrain = dfbal
+# dfbal = nothing
+# @info "re-sampling OK"
 
-Ntrain = size(dftrain, 1)
-Nvalid = size(dfvalid, 1)
-@info "data frames OK"
+# Ntrain = size(dftrain, 1)
+# Nvalid = size(dfvalid, 1)
+# @info "data frames OK"
 
 
 # data loading
