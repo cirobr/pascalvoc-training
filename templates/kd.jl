@@ -1,6 +1,6 @@
 """
 Author: cirobr@GitHub
-Date: 16-Dec-2026
+Date: 17-Dec-2026
 
 Template for training vision models.
 """
@@ -42,6 +42,7 @@ const TP = set_tensor_precision(MP)
 
 using TinyMachines
 using Metalhead
+import Metalhead: feature_info, forward_intermediates
 using Images
 using DataAugmentation
 using OffsetArrays
@@ -83,17 +84,6 @@ const imagenet_means = [0.485, 0.456, 0.406] .|> Float32
 const imagenet_stds  = [0.229, 0.224, 0.225] .|> Float32
 
 
-### teacher model
-# x = rand(Float32, (framesize...,3,1))
-modeltype = "timm/resnet50.tv2_in1k"
-teachermodel = Metalhead.create_model(modeltype; in_chans=3)
-# feature_info(teachermodel) ### run this instruction to choose proper indices
-# fm = extract_features_map(teachermodel, x)
-# @show size(fm)
-# @assert false
-###
-
-
 # custom functions
 function get_image(path::String; colorflag::Bool)
       img = Images.load(expanduser(path))
@@ -107,7 +97,8 @@ function get_mask(path::String)
       return Images.load(expanduser(path)) |> mask->to_ids(mask) .|> Int16
 end
 
-function extract_features_map(model, x::AbstractArray)
+# size(fm) = (64, 64, 512, 1)
+function get_features_map(model, x::AbstractArray)
       map = forward_intermediates(model, x; indices = 4:4, intermediates_only = true)
       return map[1]
 end
@@ -135,6 +126,17 @@ function convert_mask_to_tensor(mask)
             Bool
       return @view m[:,:,1:end-1] # remove void/255 class
 end
+
+
+### teacher model
+# x = rand(Float32, (framesize...,3,1))
+modeltype = "timm/resnet50.tv2_in1k"
+teachermodel = Metalhead.create_model(modeltype; in_chans=3)
+# feature_info(teachermodel) ### run this instruction to choose proper indices
+# fm = get_features_map(teachermodel, x)
+# @show size(fm)
+# @assert false
+###
 
 
 # images augmentation
@@ -297,7 +299,7 @@ function Flux.getobs(d::PascalVocDataset, i::Int)
 
       X = normalize_tensor(img_float; means=means, stds=stds) |> MP
       y = normalize_tensor(img_float; means=imagenet_means, stds=imagenet_stds) |>
-            x -> extract_features_map(teachermodel, insertdims(x, dims=4)) |>
+            x -> get_features_map(teachermodel, insertdims(x, dims=4)) |>
             x -> dropdims(x, dims=4) |> MP
 
       return (X, y)
