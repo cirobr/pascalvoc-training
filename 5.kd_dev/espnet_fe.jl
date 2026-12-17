@@ -9,13 +9,13 @@ Template for training vision models.
 cd(@__DIR__)
 
 ### arguments
-envpath     = "../"
-cudadevice  = 0
-epochs      = 100
-train_batch = 2
-accum_steps = 16
-valid_batch = min(train_batch * accum_steps, 16)
-debugflag   = true
+# envpath     = "../"
+# cudadevice  = 0
+# epochs      = 100
+# train_batch = 2
+# accum_steps = 16
+# valid_batch = min(train_batch * accum_steps, 16)
+# debugflag   = true
 
 
 ### libs
@@ -341,12 +341,12 @@ valid_loader = Flux.DataLoader(valid_dataset,
 
 
 ### model
+studentmodelcpu = TinyMachines.espnet(C_in, C_out; activation=leakyrelu, alpha2=5, alpha3=8).encoder
 aligner = Chain(
       Conv((1,1), 256=>512, init=Flux.kaiming_normal()),
       BatchNorm(512,leakyrelu),
       Conv((1,1), 512=>512,  init=Flux.kaiming_normal()),
 )
-studentmodelcpu = TinyMachines.espnet(C_in, C_out; activation=leakyrelu, alpha2=5, alpha3=8).encoder
 modelcpu = Chain(studentmodelcpu, aligner)
 # fpfn = "../1.baseline/models/deeplabv3_m/bestmodel.jld2"
 # LibFluxML.loadModelState!(fpfn, modelcpu)

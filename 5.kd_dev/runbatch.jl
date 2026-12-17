@@ -18,7 +18,8 @@ debugflag   = false
 ### projects
 scripts = [
     # "unet5_fe.jl",
-    
+    "unet5_be_dice.jl",
+    "espnet_fe.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 

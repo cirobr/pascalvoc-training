@@ -388,7 +388,7 @@ lossfn(yhat, y) = LibFluxML.dice_loss(yhat, y;
                         logits=true,
                         include_background=false,
                         exclude_voids=true,
-                        reduction=:sum,
+                        reduction=:mean,
                         # weights=train_weights,
 )
 
