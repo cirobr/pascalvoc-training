@@ -1,6 +1,6 @@
 """
 Author: cirobr@GitHub
-Date: 16-Dec-2026
+Date: 18-Dec-2026
 
 Template for training vision models.
 """
@@ -422,7 +422,7 @@ lr  = 5e-5
 lr2 = 1e-4
 lr3 = 1e-5
 β   = (0.9, 0.999)
-λ   = 1e-4    # 5e-5 or 1e-4
+λ   = 5e-5    # 5e-5 or 1e-4
 # cn = 1.0    # clip norm
 # cg = 1.0    # clip grad
 
@@ -437,7 +437,7 @@ opt_mp = Flux.MixedPrecision(opt)
 optimizerState = Flux.setup(opt_mp, model)
 
 T1 = 8
-T2 = 500 - T1
+T2 = 200 - T1
 T3 = 1000 - (T1+T2)
 raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
 cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)

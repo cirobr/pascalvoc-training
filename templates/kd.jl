@@ -1,21 +1,21 @@
 """
 Author: cirobr@GitHub
-Date: 17-Dec-2026
+Date: 18-Dec-2026
 
-Template for training vision models.
+Template for kd vision models.
 """
 
 @info "*** Project $( basename(@__FILE__) ) started ***"
 cd(@__DIR__)
 
 ### arguments
-envpath     = "../"
-cudadevice  = 0
-epochs      = 100
-train_batch = 2
-accum_steps = 16
-valid_batch = min(train_batch * accum_steps, 16)
-debugflag   = true
+# envpath     = "../"
+# cudadevice  = 0
+# epochs      = 100
+# train_batch = 2
+# accum_steps = 16
+# valid_batch = min(train_batch * accum_steps, 16)
+# debugflag   = true
 
 
 ### libs
@@ -411,7 +411,7 @@ optimizerState = Flux.setup(opt_mp, model)
 
 T1 = 8
 T2 = 200 - T1
-T3 = 500 - (T1+T2)
+T3 = 1000 - (T1+T2)
 raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
 cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)
 constant_part = lr3

@@ -433,7 +433,7 @@ optimizerState = Flux.setup(opt_mp, model)
 
 T1 = 8
 T2 = 200 - T1
-T3 = 500 - (T1+T2)
+T3 = 1000 - (T1+T2)
 raising_part  = Triangle(l0=lr, l1=lr2, period=2*T1) # 1/2 period triangle
 cosine_part   = CosAnneal(l0=lr2, l1=lr3, period=T2, restart=false)
 constant_part = lr3
