@@ -21,6 +21,7 @@ scripts = [
     "unet5_be_dice.jl",
     "unet5_be_gdl.jl",
     "unet5_be_ce.jl",
+    "unet5_be_focal.jl",
     # "espnet_fe.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
