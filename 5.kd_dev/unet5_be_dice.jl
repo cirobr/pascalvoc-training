@@ -12,9 +12,9 @@ cd(@__DIR__)
 # envpath     = "../"
 # cudadevice  = 0
 # epochs      = 100
-# train_batch = 2
-# accum_steps = 16
-# valid_batch = min(train_batch * accum_steps, 16)
+train_batch = 2
+accum_steps = 16
+valid_batch = min(train_batch * accum_steps, 4)
 # debugflag   = true
 
 
@@ -357,7 +357,7 @@ valid_loader = Flux.DataLoader(valid_dataset,
 
 ### model
 modelcpu = TinyMachines.UNet(C_in, C_out; activation=leakyrelu)
-fpfn = "models/unet5_fe/bestencodermodel.jld2"
+fpfn = "models/unet5_fe/bestencoder.jld2"
 LibFluxML.loadModelState!(fpfn, modelcpu.encoder)
 @info "encoder loaded from $fpfn"
 model = modelcpu |> MP |> dev
@@ -510,7 +510,7 @@ for (eta, epoch) in zip(scheduler, 1:epochs)
       if fe_frozen
             if (epoch > T1) & (eta <= lr2 / 10)
                   Flux.thaw!(optimizerState)
-                  fe_frozen = false
+                  global fe_frozen = false
                   @warn "model front-end has been unfrozen at epoch $epoch"
             end
       end

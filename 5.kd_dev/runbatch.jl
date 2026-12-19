@@ -9,9 +9,9 @@ Template for executing multiple scripts in series.
 envpath     = "../"
 cudadevice  = 1
 epochs      = 500
-train_batch = 2
-accum_steps = 16
-valid_batch = min(train_batch * accum_steps, 16)
+# train_batch = 2
+# accum_steps = 16
+# valid_batch = min(train_batch * accum_steps, 16)
 debugflag   = false
 
 
@@ -19,7 +19,9 @@ debugflag   = false
 scripts = [
     # "unet5_fe.jl",
     "unet5_be_dice.jl",
-    "espnet_fe.jl",
+    "unet5_be_gdl.jl",
+    "unet5_be_ce.jl",
+    # "espnet_fe.jl",
 ]
 scriptfolders = [s[1:end-3] for s in scripts]
 
